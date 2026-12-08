@@ -1,13 +1,13 @@
 # Actividades DUCT 2026
-Autora: María Paz Manzone Rodriguez
-## ACTIVIDADES PRÁCTICAS
 
-Módulos I y II: Inteligencia Artificial Generativa
+**Autora:** María Paz Manzone Rodríguez
 
-Módulo III: Análisis de datos
+Repositorio de actividades prácticas realizadas en el marco de la Diplomatura Universitaria en Ciencia de Datos y Tecnologías (DUCT), edición 2026.
 
-Módulo IV: Python
+## Actividades prácticas
 
-Módulo V: Proyecto 
+- **Módulos I y II – Inteligencia Artificial Generativa**
+- **Módulo III – Análisis de datos**
+- **Módulo IV – Python**
+- **Módulo V – Proyecto integrador**
 
-Silabación, acentuación e identificación de la sílaba pretónica (Pyhton y LLM)
