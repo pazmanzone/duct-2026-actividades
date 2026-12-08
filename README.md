@@ -8,6 +8,5 @@ Repositorio de actividades prácticas realizadas en el marco de la Diplomatura U
 
 - **Módulos I y II – Inteligencia Artificial Generativa**
 - **Módulo III – Análisis de datos**
-- **Módulo IV – Python**
-- **Módulo V – Proyecto integrador**
-
+- **[Módulo IV – Python](./Modulo_IV/)**
+- **[Módulo V – Proyecto integrador](./Modulo_V/)**
