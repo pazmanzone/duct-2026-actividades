@@ -2,7 +2,7 @@
 
 **Autora:** María Paz Manzone Rodríguez
 
-Repositorio de actividades prácticas realizadas en el marco de la Diplomatura Universitaria en Ciencia de Datos y Tecnologías (DUCT), edición 2026.
+Repositorio de actividades prácticas realizadas en el marco de la Diplomatura Universitaria en Competencias Técnicas para Profesionales de Idiomas: GenIA, Data y Programación, edición 2026.
 
 ## Actividades prácticas
 
