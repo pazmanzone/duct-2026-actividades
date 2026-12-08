@@ -1,0 +1,70 @@
+Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica.
+
+La entrada está en formato JSON. Cada palabra tiene un identificador único (id). Conservá exactamente el id correspondiente a cada palabra en la respuesta.
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones. Cada línea debe tener estos cinco campos:
+{"id": "...", "palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Seguí la convención ortográfica de la RAE para separar sílabas. Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+RESTRICCIÓN SOBRE LAS PALABRAS DE ENTRADA
+
+Debés procesar exactamente las palabras proporcionadas en la entrada. Tu tarea es analizar las palabras tal como fueron recibidas, no corregirlas. No corrijas, reformules, normalices, sustituyas ni modifiques ninguna palabra, independientemente de cómo esté escrita.
+
+En el campo `"palabra"` de cada objeto de salida, copiá literalmente la palabra original de la entrada, respetando todas sus letras, tildes y grafías.
+
+No agregues palabras ni omitas ninguna. Cada identificador (`id`) debe corresponder exclusivamente a la palabra que tiene ese mismo identificador en la entrada.
+
+Entrada:
+[
+  {"id": "P086", "palabra": "aemofuerbo"},
+  {"id": "P020", "palabra": "groy"},
+  {"id": "P082", "palabra": "ulucuay"},
+  {"id": "P055", "palabra": "pahoba"},
+  {"id": "P069", "palabra": "fahía"},
+  {"id": "P042", "palabra": "baíz"},
+  {"id": "P085", "palabra": "aefotuerso"},
+  {"id": "P067", "palabra": "fehén"},
+  {"id": "P030", "palabra": "tuir"},
+  {"id": "P061", "palabra": "tehúma"},
+  {"id": "P019", "palabra": "teuloma"},
+  {"id": "P035", "palabra": "moebor"},
+  {"id": "P036", "palabra": "feanbro"},
+  {"id": "P012", "palabra": "leuba"},
+  {"id": "P044", "palabra": "oíño"},
+  {"id": "P010", "palabra": "pluel"},
+  {"id": "P097", "palabra": "eufobeo"},
+  {"id": "P049", "palabra": "esoísfa"},
+  {"id": "P046", "palabra": "zío"},
+  {"id": "P045", "palabra": "peír"},
+  {"id": "P033", "palabra": "taefa"},
+  {"id": "P051", "palabra": "ahofa"},
+  {"id": "P027", "palabra": "griundo"},
+  {"id": "P099", "palabra": "fúho"},
+  {"id": "P087", "palabra": "tohefio"},
+  {"id": "P002", "palabra": "liemo"},
+  {"id": "P058", "palabra": "soheñe"},
+  {"id": "P013", "palabra": "foima"},
+  {"id": "P037", "palabra": "peofalto"},
+  {"id": "P015", "palabra": "aufende"},
+  {"id": "P011", "palabra": "meinde"},
+  {"id": "P079", "palabra": "espubiéis"},
+  {"id": "P001", "palabra": "tiafo"},
+  {"id": "P031", "palabra": "nead"},
+  {"id": "P057", "palabra": "artohol"},
+  {"id": "P076", "palabra": "mehunar"},
+  {"id": "P063", "palabra": "tohín"},
+  {"id": "P071", "palabra": "ahibato"},
+  {"id": "P074", "palabra": "grohifil"},
+  {"id": "P054", "palabra": "ahoso"},
+  {"id": "P072", "palabra": "ahimafo"},
+  {"id": "P080", "palabra": "enfupiéis"},
+  {"id": "P077", "palabra": "fuey"},
+  {"id": "P029", "palabra": "nefuima"},
+  {"id": "P014", "palabra": "laifán"},
+  {"id": "P083", "palabra": "froapia"},
+  {"id": "P066", "palabra": "behípuro"},
+  {"id": "P065", "palabra": "mehítubo"},
+  {"id": "P041", "palabra": "faís"},
+  {"id": "P016", "palabra": "naubo"}
+]

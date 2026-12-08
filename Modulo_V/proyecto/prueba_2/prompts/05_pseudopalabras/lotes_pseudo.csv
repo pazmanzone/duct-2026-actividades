@@ -1,0 +1,101 @@
+﻿lote,posicion,id,pseudopalabra,categoria,palabra_real_base
+1,1,P039,fleer,Hiato,creer
+1,2,P007,liafio,Diptongo creciente,diario
+1,3,P078,pluey,Triptongo,buey
+1,4,P070,tahía,Hiato con h,bahía
+1,5,P003,fioma,Diptongo creciente,diosa
+1,6,P043,faúl,Hiato acentual,baúl
+1,7,P093,peobralía,Hiato + hiato acentual,geografía
+1,8,P022,tuifa,Diptongo homogéneo,huida
+1,9,P009,bierfo,Diptongo creciente,cierto
+1,10,P064,fohín,Hiato con h,mohín
+1,11,P094,feoplañía,Hiato + hiato acentual,geografía
+1,12,P081,umutuay,Triptongo,uruguay
+1,13,P023,biurfo,Diptongo homogéneo,diurno
+1,14,P021,fiubar,Diptongo homogéneo,ciudad
+1,15,P092,boeñía,Hiato + hiato acentual,poesía
+1,16,P018,aleife,Diptongo decreciente,aceite
+1,17,P048,tañío,Hiato acentual,vacío
+1,18,P100,púho,Hiato acentual con h,búho
+1,19,P095,aéfeo,Hiato,aéreo
+1,20,P052,arfohata,Hiato con h,almohada
+1,21,P004,tuame,Diptongo creciente,suave
+1,22,P047,evelpía,Hiato acentual,energía
+1,23,P091,toefía,Hiato + hiato acentual,poesía
+1,24,P005,mueplo,Diptongo creciente,pueblo
+1,25,P025,liufo,Diptongo homogéneo,viudo
+1,26,P040,toofelar,Hiato,cooperar
+1,27,P060,ahobo,Hiato con h,ahogo
+1,28,P096,aéñeo,Hiato,aéreo
+1,29,P056,enfohebito,Hiato con h,enmohecido
+1,30,P053,tohefe,Hiato con h,cohete
+1,31,P062,fehúta,Hiato con h,rehúsa
+1,32,P084,droamia,Hiato + diptongo creciente,croacia
+1,33,P073,trohimir,Diptongo con h,prohibir
+1,34,P017,aisfaro,Diptongo decreciente,aislado
+1,35,P034,aolfa,Hiato,aorta
+1,36,P098,euboteo,Diptongo decreciente + hiato,europeo
+1,37,P089,tamahofia,Hiato con h + diptongo creciente,zanahoria
+1,38,P088,pohelio,Hiato con h + diptongo creciente,bohemio
+1,39,P050,mataífo,Hiato acentual,paraíso
+1,40,P008,afuema,Diptongo creciente,abuela
+1,41,P032,feón,Hiato,león
+1,42,P075,pehutar,Diptongo con h,rehusar
+1,43,P038,feapro,Hiato,teatro
+1,44,P026,muilar,Diptongo homogéneo,cuidar
+1,45,P006,afuoño,Diptongo creciente,acuoso
+1,46,P028,nuibo,Diptongo homogéneo,ruido
+1,47,P059,tahofa,Hiato con h,mahoma
+1,48,P068,tehén,Hiato con h,rehén
+1,49,P024,puidre,Diptongo homogéneo,buitre
+1,50,P090,basahotia,Hiato con h + diptongo creciente,zanahoria
+2,1,P086,aemofuerbo,Hiato + diptongo creciente,aeropuerto
+2,2,P020,groy,Diptongo decreciente,hoy
+2,3,P082,ulucuay,Triptongo,uruguay
+2,4,P055,pahoba,Hiato con h,mahoma
+2,5,P069,fahía,Hiato con h,bahía
+2,6,P042,baíz,Hiato acentual,maíz
+2,7,P085,aefotuerso,Hiato + diptongo creciente,aeropuerto
+2,8,P067,fehén,Hiato con h,rehén
+2,9,P030,tuir,Diptongo homogéneo,huir
+2,10,P061,tehúma,Hiato con h,rehúsa
+2,11,P019,teuloma,Diptongo decreciente,neurona
+2,12,P035,moebor,Hiato,roedor
+2,13,P036,feanbro,Hiato,leandro
+2,14,P012,leuba,Diptongo decreciente,deuda
+2,15,P044,oíño,Hiato acentual,oído
+2,16,P010,pluel,Diptongo creciente,cruel
+2,17,P097,eufobeo,Diptongo decreciente + hiato,europeo
+2,18,P049,esoísfa,Hiato acentual,egoísta
+2,19,P046,zío,Hiato acentual,río
+2,20,P045,peír,Hiato acentual,reír
+2,21,P033,taefa,Hiato,saeta
+2,22,P051,ahofa,Hiato con h,ahora
+2,23,P027,griundo,Diptongo homogéneo,triunfo
+2,24,P099,fúho,Hiato acentual con h,búho
+2,25,P087,tohefio,Hiato con h + diptongo creciente,bohemio
+2,26,P002,liemo,Diptongo creciente,hielo
+2,27,P058,soheñe,Hiato con h,cohete
+2,28,P013,foima,Diptongo decreciente,boina
+2,29,P037,peofalto,Hiato,leopardo
+2,30,P015,aufende,Diptongo decreciente,ausente
+2,31,P011,meinde,Diptongo decreciente,veinte
+2,32,P079,espubiéis,Triptongo,estudiéis
+2,33,P001,tiafo,Diptongo creciente,piano
+2,34,P031,nead,Hiato,real
+2,35,P057,artohol,Hiato con h,alcohol
+2,36,P076,mehunar,Diptongo con h,rehusar
+2,37,P063,tohín,Hiato con h,mohín
+2,38,P071,ahibato,Diptongo con h,ahijado
+2,39,P074,grohifil,Diptongo con h,prohibir
+2,40,P054,ahoso,Hiato con h,ahogo
+2,41,P072,ahimafo,Diptongo con h,ahijado
+2,42,P080,enfupiéis,Triptongo,estudiéis
+2,43,P077,fuey,Triptongo,buey
+2,44,P029,nefuima,Diptongo homogéneo,jesuita
+2,45,P014,laifán,Diptongo decreciente,caimán
+2,46,P083,froapia,Hiato + diptongo creciente,croacia
+2,47,P066,behípuro,Hiato con h,vehículo
+2,48,P065,mehítubo,Hiato con h,vehículo
+2,49,P041,faís,Hiato acentual,país
+2,50,P016,naubo,Diptongo decreciente,cauto

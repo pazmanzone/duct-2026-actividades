@@ -1,0 +1,130 @@
+EXACTITUD EN PALABRAS REALES VS PSEUDOPALABRAS
+Fecha: 2026-12-08 20:15
+Palabras reales: comparacion_detalle_corrida_06_20261208_172255.csv
+Pseudopalabras:  comparacion_detalle_corrida_07_20261208_201431.csv
+Métrica: silabeo (silabeo_ok)
+Remuestreos bootstrap: 2000 | semilla: 1
+Palabras reales únicas: 200 | pseudopalabras: 100 | bases distintas: 77
+
+Categorías (palabras reales / pseudopalabras):
+  Diptongo con h                              3    6
+  Diptongo creciente                         64   10
+  Diptongo decreciente                       42   10
+  Diptongo decreciente + hiato                1    2
+  Diptongo homogéneo                         15   10
+  Hiato                                      40   12
+  Hiato + diptongo creciente                  2    4
+  Hiato + hiato acentual                      2    4
+  Hiato acentual                             13   10
+  Hiato acentual con h                        1    2
+  Hiato con h                                12   20
+  Hiato con h + diptongo creciente            2    4
+  Triptongo                                   3    6
+
+==============================================================================================================
+RESUMEN POR SISTEMA (exactitud en %, Delta en puntos porcentuales)
+==============================================================================================================
+Sistema             Cond.     Reales  Pseudo   Delta  Real base  Delta emp.             IC 95 %  Solo real  Solo pseudo  p McNemar
+gemma4-26b          minima      96.2    74.0   -22.2       93.0       -19.0      [-28.9, -10.4]         20            1     0.0000
+gemma4-26b          reglas      95.3    86.7    -8.7       91.7        -5.0        [-11.0, 0.0]          5            1     0.2188
+qwen4-35b           minima      90.2    89.7    -0.5       89.7         0.0         [-4.0, 4.5]          1            3     0.6250
+qwen4-35b           reglas      92.3    88.3    -4.0       89.0        -0.7         [-6.3, 5.5]          3            6     0.5078
+silabeador-reglas   base       100.0   100.0     0.0      100.0         0.0          [0.0, 0.0]          0            0     1.0000
+
+==============================================================================================================
+DETALLE POR CATEGORÍA
+==============================================================================================================
+
+gemma4-26b | minima
+                       Categoría  n reales  Exactitud real  n pseudo  Exactitud pseudo  Δ pseudo − real (pp)  n pares  Exactitud real (bases)  Δ emparejado (pp)
+                  Diptongo con h         3             0.0         6               0.0                   0.0        6                     0.0                0.0
+              Diptongo creciente        64            94.3        10              86.7                  -7.6       10                   100.0              -13.3
+            Diptongo decreciente        42            97.6        10             100.0                   2.4       10                    90.0               10.0
+    Diptongo decreciente + hiato         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+              Diptongo homogéneo        15           100.0        10              90.0                 -10.0       10                   100.0              -10.0
+                           Hiato        40           100.0        12              33.3                 -66.7       12                   100.0              -66.7
+      Hiato + diptongo creciente         2           100.0         4              33.3                 -66.7        4                   100.0              -66.7
+          Hiato + hiato acentual         2           100.0         4               0.0                -100.0        4                   100.0             -100.0
+                  Hiato acentual        13           100.0        10              70.0                 -30.0       10                   100.0              -30.0
+            Hiato acentual con h         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+                     Hiato con h        12           100.0        20             100.0                   0.0       20                   100.0                0.0
+Hiato con h + diptongo creciente         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                       Triptongo         3           100.0         6             100.0                   0.0        6                   100.0                0.0
+                           TODAS       200            96.2       100              74.0                 -22.2      100                    93.0              -19.0
+
+gemma4-26b | reglas
+                       Categoría  n reales  Exactitud real  n pseudo  Exactitud pseudo  Δ pseudo − real (pp)  n pares  Exactitud real (bases)  Δ emparejado (pp)
+                  Diptongo con h         3             0.0         6               0.0                   0.0        6                     0.0                0.0
+              Diptongo creciente        64            93.8        10             100.0                   6.2       10                   100.0                0.0
+            Diptongo decreciente        42            97.6        10             100.0                   2.4       10                    90.0               10.0
+    Diptongo decreciente + hiato         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+              Diptongo homogéneo        15            95.6        10             100.0                   4.4       10                   100.0                0.0
+                           Hiato        40           100.0        12              91.7                  -8.3       12                   100.0               -8.3
+      Hiato + diptongo creciente         2            66.7         4              50.0                 -16.7        4                    66.7              -16.7
+          Hiato + hiato acentual         2           100.0         4              41.7                 -58.3        4                   100.0              -58.3
+                  Hiato acentual        13           100.0        10              80.0                 -20.0       10                   100.0              -20.0
+            Hiato acentual con h         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+                     Hiato con h        12           100.0        20             100.0                   0.0       20                   100.0                0.0
+Hiato con h + diptongo creciente         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                       Triptongo         3           100.0         6             100.0                   0.0        6                   100.0                0.0
+                           TODAS       200            95.3       100              86.7                  -8.7      100                    91.7               -5.0
+
+qwen4-35b | minima
+                       Categoría  n reales  Exactitud real  n pseudo  Exactitud pseudo  Δ pseudo − real (pp)  n pares  Exactitud real (bases)  Δ emparejado (pp)
+                  Diptongo con h         3             0.0         6               0.0                   0.0        6                     0.0                0.0
+              Diptongo creciente        64            90.1        10              86.7                  -3.4       10                    93.3               -6.7
+            Diptongo decreciente        42            86.5        10             100.0                  13.5       10                    90.0               10.0
+    Diptongo decreciente + hiato         1           100.0         2              66.7                 -33.3        2                   100.0              -33.3
+              Diptongo homogéneo        15            86.7        10             100.0                  13.3       10                   100.0                0.0
+                           Hiato        40            94.2        12              91.7                  -2.5       12                    83.3                8.3
+      Hiato + diptongo creciente         2            83.3         4             100.0                  16.7        4                    83.3               16.7
+          Hiato + hiato acentual         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                  Hiato acentual        13           100.0        10              96.7                  -3.3       10                   100.0               -3.3
+            Hiato acentual con h         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+                     Hiato con h        12           100.0        20             100.0                   0.0       20                   100.0                0.0
+Hiato con h + diptongo creciente         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                       Triptongo         3           100.0         6              83.3                 -16.7        6                   100.0              -16.7
+                           TODAS       200            90.2       100              89.7                  -0.5      100                    89.7                0.0
+
+qwen4-35b | reglas
+                       Categoría  n reales  Exactitud real  n pseudo  Exactitud pseudo  Δ pseudo − real (pp)  n pares  Exactitud real (bases)  Δ emparejado (pp)
+                  Diptongo con h         3            33.3         6               0.0                 -33.3        6                    33.3              -33.3
+              Diptongo creciente        64            90.6        10              86.7                  -4.0       10                    73.3               13.3
+            Diptongo decreciente        42            93.7        10              93.3                  -0.3       10                    93.3                0.0
+    Diptongo decreciente + hiato         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+              Diptongo homogéneo        15            93.3        10              83.3                 -10.0       10                   100.0              -16.7
+                           Hiato        40            95.0        12              94.4                  -0.6       12                    94.4                0.0
+      Hiato + diptongo creciente         2            50.0         4              91.7                  41.7        4                    50.0               41.7
+          Hiato + hiato acentual         2            83.3         4             100.0                  16.7        4                    83.3               16.7
+                  Hiato acentual        13            97.4        10              96.7                  -0.8       10                    96.7                0.0
+            Hiato acentual con h         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+                     Hiato con h        12           100.0        20             100.0                   0.0       20                   100.0                0.0
+Hiato con h + diptongo creciente         2           100.0         4              91.7                  -8.3        4                   100.0               -8.3
+                       Triptongo         3           100.0         6              94.4                  -5.6        6                   100.0               -5.6
+                           TODAS       200            92.3       100              88.3                  -4.0      100                    89.0               -0.7
+
+silabeador-reglas | base
+                       Categoría  n reales  Exactitud real  n pseudo  Exactitud pseudo  Δ pseudo − real (pp)  n pares  Exactitud real (bases)  Δ emparejado (pp)
+                  Diptongo con h         3           100.0         6             100.0                   0.0        6                   100.0                0.0
+              Diptongo creciente        64           100.0        10             100.0                   0.0       10                   100.0                0.0
+            Diptongo decreciente        42           100.0        10             100.0                   0.0       10                   100.0                0.0
+    Diptongo decreciente + hiato         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+              Diptongo homogéneo        15           100.0        10             100.0                   0.0       10                   100.0                0.0
+                           Hiato        40           100.0        12             100.0                   0.0       12                   100.0                0.0
+      Hiato + diptongo creciente         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+          Hiato + hiato acentual         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                  Hiato acentual        13           100.0        10             100.0                   0.0       10                   100.0                0.0
+            Hiato acentual con h         1           100.0         2             100.0                   0.0        2                   100.0                0.0
+                     Hiato con h        12           100.0        20             100.0                   0.0       20                   100.0                0.0
+Hiato con h + diptongo creciente         2           100.0         4             100.0                   0.0        4                   100.0                0.0
+                       Triptongo         3           100.0         6             100.0                   0.0        6                   100.0                0.0
+                           TODAS       200           100.0       100             100.0                   0.0      100                   100.0                0.0
+
+==============================================================================================================
+NOTAS
+==============================================================================================================
+- Delta = pseudopalabras − palabras reales. Si el Delta de los modelos es claramente más negativo que el de la fila silabeador-reglas/base (que no memoriza), una parte del rendimiento en palabras reales viene de silabeos vistos en el entrenamiento.
+- Delta emparejado: cada pseudopalabra contra su palabra real base. El IC es un bootstrap que remuestrea las palabras base, porque las pseudopalabras de una misma base no son independientes.
+- McNemar exacto sobre el voto mayoritario de las repeticiones (empate = incorrecto). 'Solo real': acierta la base y falla su pseudopalabra; 'Solo pseudo': al revés. Como las pseudopalabras de una misma base se cuentan por separado, el p es orientativo.
+- Las categorías con pocas palabras (1 a 3) son solo descriptivas. No se aplica corrección por comparaciones múltiples.
+- Una caída en pseudopalabras también puede venir de que el texto inventado se tokeniza peor, no solo de la falta de memorización.

@@ -1,0 +1,71 @@
+﻿sistema,condicion,categoria,n_real,exacta_real,n_pseudo,exacta_pseudo,delta_pp,n_pares,exacta_real_base,delta_emparejado_pp
+gemma4-26b,minima,Diptongo con h,3,0.0,6,0.0,0.0,6,0.0,0.0
+gemma4-26b,minima,Diptongo creciente,64,94.27,10,86.67,-7.6,10,100.0,-13.33
+gemma4-26b,minima,Diptongo decreciente,42,97.62,10,100.0,2.38,10,90.0,10.0
+gemma4-26b,minima,Diptongo decreciente + hiato,1,100.0,2,100.0,0.0,2,100.0,0.0
+gemma4-26b,minima,Diptongo homogéneo,15,100.0,10,90.0,-10.0,10,100.0,-10.0
+gemma4-26b,minima,Hiato,40,100.0,12,33.33,-66.67,12,100.0,-66.67
+gemma4-26b,minima,Hiato + diptongo creciente,2,100.0,4,33.33,-66.67,4,100.0,-66.67
+gemma4-26b,minima,Hiato + hiato acentual,2,100.0,4,0.0,-100.0,4,100.0,-100.0
+gemma4-26b,minima,Hiato acentual,13,100.0,10,70.0,-30.0,10,100.0,-30.0
+gemma4-26b,minima,Hiato acentual con h,1,100.0,2,100.0,0.0,2,100.0,0.0
+gemma4-26b,minima,Hiato con h,12,100.0,20,100.0,0.0,20,100.0,0.0
+gemma4-26b,minima,Hiato con h + diptongo creciente,2,100.0,4,100.0,0.0,4,100.0,0.0
+gemma4-26b,minima,Triptongo,3,100.0,6,100.0,0.0,6,100.0,0.0
+gemma4-26b,minima,TODAS,200,96.17,100,74.0,-22.17,100,93.0,-19.0
+gemma4-26b,reglas,Diptongo con h,3,0.0,6,0.0,0.0,6,0.0,0.0
+gemma4-26b,reglas,Diptongo creciente,64,93.75,10,100.0,6.25,10,100.0,0.0
+gemma4-26b,reglas,Diptongo decreciente,42,97.62,10,100.0,2.38,10,90.0,10.0
+gemma4-26b,reglas,Diptongo decreciente + hiato,1,100.0,2,100.0,0.0,2,100.0,0.0
+gemma4-26b,reglas,Diptongo homogéneo,15,95.56,10,100.0,4.44,10,100.0,0.0
+gemma4-26b,reglas,Hiato,40,100.0,12,91.67,-8.33,12,100.0,-8.33
+gemma4-26b,reglas,Hiato + diptongo creciente,2,66.67,4,50.0,-16.67,4,66.67,-16.67
+gemma4-26b,reglas,Hiato + hiato acentual,2,100.0,4,41.67,-58.33,4,100.0,-58.33
+gemma4-26b,reglas,Hiato acentual,13,100.0,10,80.0,-20.0,10,100.0,-20.0
+gemma4-26b,reglas,Hiato acentual con h,1,100.0,2,100.0,0.0,2,100.0,0.0
+gemma4-26b,reglas,Hiato con h,12,100.0,20,100.0,0.0,20,100.0,0.0
+gemma4-26b,reglas,Hiato con h + diptongo creciente,2,100.0,4,100.0,0.0,4,100.0,0.0
+gemma4-26b,reglas,Triptongo,3,100.0,6,100.0,0.0,6,100.0,0.0
+gemma4-26b,reglas,TODAS,200,95.33,100,86.67,-8.67,100,91.67,-5.0
+qwen4-35b,minima,Diptongo con h,3,0.0,6,0.0,0.0,6,0.0,0.0
+qwen4-35b,minima,Diptongo creciente,64,90.1,10,86.67,-3.44,10,93.33,-6.67
+qwen4-35b,minima,Diptongo decreciente,42,86.51,10,100.0,13.49,10,90.0,10.0
+qwen4-35b,minima,Diptongo decreciente + hiato,1,100.0,2,66.67,-33.33,2,100.0,-33.33
+qwen4-35b,minima,Diptongo homogéneo,15,86.67,10,100.0,13.33,10,100.0,0.0
+qwen4-35b,minima,Hiato,40,94.17,12,91.67,-2.5,12,83.33,8.33
+qwen4-35b,minima,Hiato + diptongo creciente,2,83.33,4,100.0,16.67,4,83.33,16.67
+qwen4-35b,minima,Hiato + hiato acentual,2,100.0,4,100.0,0.0,4,100.0,0.0
+qwen4-35b,minima,Hiato acentual,13,100.0,10,96.67,-3.33,10,100.0,-3.33
+qwen4-35b,minima,Hiato acentual con h,1,100.0,2,100.0,0.0,2,100.0,0.0
+qwen4-35b,minima,Hiato con h,12,100.0,20,100.0,0.0,20,100.0,0.0
+qwen4-35b,minima,Hiato con h + diptongo creciente,2,100.0,4,100.0,0.0,4,100.0,0.0
+qwen4-35b,minima,Triptongo,3,100.0,6,83.33,-16.67,6,100.0,-16.67
+qwen4-35b,minima,TODAS,200,90.17,100,89.67,-0.5,100,89.67,0.0
+qwen4-35b,reglas,Diptongo con h,3,33.33,6,0.0,-33.33,6,33.33,-33.33
+qwen4-35b,reglas,Diptongo creciente,64,90.62,10,86.67,-3.96,10,73.33,13.33
+qwen4-35b,reglas,Diptongo decreciente,42,93.65,10,93.33,-0.32,10,93.33,0.0
+qwen4-35b,reglas,Diptongo decreciente + hiato,1,100.0,2,100.0,0.0,2,100.0,0.0
+qwen4-35b,reglas,Diptongo homogéneo,15,93.33,10,83.33,-10.0,10,100.0,-16.67
+qwen4-35b,reglas,Hiato,40,95.0,12,94.44,-0.56,12,94.44,0.0
+qwen4-35b,reglas,Hiato + diptongo creciente,2,50.0,4,91.67,41.67,4,50.0,41.67
+qwen4-35b,reglas,Hiato + hiato acentual,2,83.33,4,100.0,16.67,4,83.33,16.67
+qwen4-35b,reglas,Hiato acentual,13,97.44,10,96.67,-0.77,10,96.67,0.0
+qwen4-35b,reglas,Hiato acentual con h,1,100.0,2,100.0,0.0,2,100.0,0.0
+qwen4-35b,reglas,Hiato con h,12,100.0,20,100.0,0.0,20,100.0,0.0
+qwen4-35b,reglas,Hiato con h + diptongo creciente,2,100.0,4,91.67,-8.33,4,100.0,-8.33
+qwen4-35b,reglas,Triptongo,3,100.0,6,94.44,-5.56,6,100.0,-5.56
+qwen4-35b,reglas,TODAS,200,92.33,100,88.33,-4.0,100,89.0,-0.67
+silabeador-reglas,base,Diptongo con h,3,100.0,6,100.0,0.0,6,100.0,0.0
+silabeador-reglas,base,Diptongo creciente,64,100.0,10,100.0,0.0,10,100.0,0.0
+silabeador-reglas,base,Diptongo decreciente,42,100.0,10,100.0,0.0,10,100.0,0.0
+silabeador-reglas,base,Diptongo decreciente + hiato,1,100.0,2,100.0,0.0,2,100.0,0.0
+silabeador-reglas,base,Diptongo homogéneo,15,100.0,10,100.0,0.0,10,100.0,0.0
+silabeador-reglas,base,Hiato,40,100.0,12,100.0,0.0,12,100.0,0.0
+silabeador-reglas,base,Hiato + diptongo creciente,2,100.0,4,100.0,0.0,4,100.0,0.0
+silabeador-reglas,base,Hiato + hiato acentual,2,100.0,4,100.0,0.0,4,100.0,0.0
+silabeador-reglas,base,Hiato acentual,13,100.0,10,100.0,0.0,10,100.0,0.0
+silabeador-reglas,base,Hiato acentual con h,1,100.0,2,100.0,0.0,2,100.0,0.0
+silabeador-reglas,base,Hiato con h,12,100.0,20,100.0,0.0,20,100.0,0.0
+silabeador-reglas,base,Hiato con h + diptongo creciente,2,100.0,4,100.0,0.0,4,100.0,0.0
+silabeador-reglas,base,Triptongo,3,100.0,6,100.0,0.0,6,100.0,0.0
+silabeador-reglas,base,TODAS,200,100.0,100,100.0,0.0,100,100.0,0.0
