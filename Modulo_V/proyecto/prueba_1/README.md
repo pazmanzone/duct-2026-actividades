@@ -34,24 +34,25 @@ El experimento comprende 200 palabras, 4 lotes, 2 modelos, 2 condiciones y 3 rep
 - [`src/analysis/errores.py`](src/analysis/errores.py): analiza y clasifica los errores.
 - [`src/analysis/silabeador_compacto.py`](src/analysis/silabeador_compacto.py): implementa el silabeador por reglas utilizado como línea de base.
 
-Para ejecutar los análisis desde la carpeta raíz `proyecto`:
+Para ejecutar los análisis, ir a la carpeta raíz `proyecto`:
 
 ```powershell
 python .\prueba_1\src\analysis\comparar.py
-python .\prueba_1\src\analysis\errores.py
+```
 
-## 6. Requisitos
+## 5. Requisitos
 
-Se requiere Python 3 y las bibliotecas utilizadas por los scripts de análisis. Consultar el archivo `requirements.txt` de esta carpeta (`prueba_1`).
+Se requiere Python 3 y las bibliotecas utilizadas por los scripts de análisis, especificadas en [`requirements.txt`](requirements.txt).
 
-Para instalar la dependencia:
+Para instalar las dependencias desde la carpeta raíz `proyecto`:
 
 ```powershell
 pip install -r .\prueba_1\requirements.txt
 ```
 
-## 7. Alcance
+## 6. Alcance
 
-Esta carpeta documenta la primera etapa experimental, realizada mediante la interfaz de chat de CCAD. Las pruebas posteriores mediante API se encuentran documentadas en `prueba_2`.
+Esta carpeta documenta la primera etapa experimental, realizada mediante la interfaz de chat de CCAD. La segunda etapa, basada en consultas mediante API, se encuentra documentada en [`../prueba_2/`](../prueba_2/).
 
-Los archivos originales de respuestas y los resultados se conservan para permitir la trazabilidad del análisis.
+Se conservan las respuestas originales y los resultados para permitir la trazabilidad del análisis.
+python .\prueba_1\src\analysis\errores.py
