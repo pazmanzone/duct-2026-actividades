@@ -9,4 +9,5 @@ Módulo III: Análisis de datos
 Módulo IV: Python
 
 Módulo V: Proyecto 
+
 Silabación, acentuación e identificación de la sílaba pretónica (Pyhton y LLM)
