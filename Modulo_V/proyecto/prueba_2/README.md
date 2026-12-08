@@ -1,251 +1,102 @@
-# Proyecto de análisis de respuestas de modelos de lenguaje
+# Prueba 2. Evaluación de modelos de lenguaje mediante API
 
 ## 1. Descripción
 
-Proyecto desarrollado en el marco de la Diplomatura en Inteligencia Artificial.
+Segunda etapa experimental del proyecto, orientada al análisis de errores de modelos de lenguaje (LLM) en tareas de silabeo e identificación de la sílaba pretónica en palabras del español rioplatense.
 
-El objetivo es analizar los errores de modelos de lenguaje (LLM) en dos tareas de procesamiento fonológico del español rioplatense:
-
-- Silabeo de palabras.
-- Identificación de la sílaba pretónica.
-
-Se trabaja con un corpus de 204 registros, correspondientes a 200 palabras únicas, y se comparan las respuestas de los modelos con una referencia de anotación.
-
-El proyecto contempla distintas versiones de prompts, condiciones de consulta y formatos de respuesta.
+Se utiliza un corpus de 204 registros, correspondientes a 200 palabras únicas, y se comparan las respuestas de los modelos con una referencia de anotación.
 
 ## 2. Modelos y condiciones
 
-### Modelos
+**Modelos evaluados:**
+- Gemma 4 26B (`gemma4-26b`)
+- Qwen 3.8 (corridas iniciales)
+- Qwen 4 35B (corridas posteriores)
 
-- Gemma 4 26B.
-- Qwen 3.8 (corridas iniciales).
-- Qwen 4 35B (corridas posteriores).
+**Condiciones de prompting:**
+- **Mínima:** instrucciones básicas.
+- **Reglas:** instrucciones con criterios explícitos de silabeo.
 
-### Condiciones
+## 3. Prompts y corridas
 
-- **Mínima:** instrucciones básicas para realizar la tarea.
-- **Reglas:** instrucciones que incorporan criterios explícitos para realizar el análisis.
+Los prompts se organizan en cuatro versiones:
 
-## 3. Versiones de prompts
+- [Prompts originales](prompts/01_originales/)
+- [Prompts con corrección de la regla de la H](prompts/02_rae_h_corregida/)
+- [Prompts con salida JSON e identificación por ID](prompts/03_json_id/)
+- [Prompts con salida JSON y restricción de no alterar la palabra](prompts/04_json_id_no_alterar/)
 
-Los prompts se encuentran organizados en cuatro directorios:
+Las respuestas originales se conservan en `outputs/api/`, organizadas en seis corridas:
 
-| Directorio | Descripción |
-|---|---|
-| `01_originales` | Prompts originales |
-| `02_rae_h_corregida` | Prompts con corrección de criterios relacionados con la H |
-| `03_json_id` | Respuestas en formato JSON con identificadores |
-| `04_json_id_no_alterar` | Formato JSON con identificadores y preservación de la palabra original |
+- [Corrida 01: inicial](outputs/api/corrida_01_inicial/)
+- [Corrida 02: Qwen no disponible](outputs/api/corrida_02_qwen_no_disponible/)
+- [Corrida 03: prompts originales](outputs/api/corrida_03_prompts_originales/)
+- [Corrida 04: prompts corregidos](outputs/api/corrida_04_prompts_corregidos/)
+- [Corrida 05: JSON con ID](outputs/api/corrida_05_json_id/)
+- [Corrida 06: JSON con ID y sin alterar la palabra](outputs/api/corrida_06_json_id_no_alterar/)
 
-## 4. Corridas experimentales
+Los análisis comparativos y estadísticos actuales se aplican a las corridas 03, 04, 05 y 06.
 
-Las corridas se conservan en `outputs/api/`.
+## 4. Estructura del proyecto
 
-| Corrida | Descripción |
-|---|---|
-| 01 | Corrida inicial |
-| 02 | Corrida con Qwen no disponible |
-| 03 | Prompts originales |
-| 04 | Prompts corregidos |
-| 05 | JSON con identificadores |
-| 06 | JSON con identificadores y sin alterar la palabra |
+- [`data/raw/`](data/raw/): corpus de referencia.
+- [`data/processed/`](data/processed/): resultados de procesamiento y análisis en formato CSV.
+- [`outputs/api/`](outputs/api/): respuestas originales obtenidas mediante API.
+- [`outputs/chat/`](outputs/chat/): respuestas obtenidas mediante la interfaz de chat.
+- [`prompts/`](prompts/): versiones de las instrucciones experimentales.
+- [`reports/figures/`](reports/figures/): figuras generadas.
+- [`reports/tables/`](reports/tables/): tablas de resultados.
+- [`src/analysis/`](src/analysis/): scripts de comparación, análisis de errores y significancia estadística.
+- [`src/api/`](src/api/): scripts de consulta y recuperación de respuestas.
+- [`src/utils/`](src/utils/): herramientas auxiliares.
+- [`archive/`](archive/): versiones anteriores de scripts y resultados.
 
-Las corridas 01 y 02 corresponden a etapas iniciales y técnicas del proyecto. Los análisis comparativos y estadísticos implementados actualmente se aplican a las corridas 03, 04, 05 y 06.
+## 5. Instalación
 
-Los archivos JSONL originales y los archivos de recuperación se conservan para mantener la trazabilidad de las respuestas.
-
-## 5. Estructura del proyecto
-
-```text
-prueba_2/
-│
-├── archive/
-│   ├── legacy_root/
-│   └── legacy_processed/
-│
-├── data/
-│   ├── raw/
-│   │   └── prueba_2/
-│   │       └── corpus_silabeo_204_prueba2_rae_h.xlsx
-│   │
-│   └── processed/
-│
-├── outputs/
-│   ├── api/
-│   │   ├── corrida_01_inicial/
-│   │   ├── corrida_02_qwen_no_disponible/
-│   │   ├── corrida_03_prompts_originales/
-│   │   ├── corrida_04_prompts_corregidos/
-│   │   ├── corrida_05_json_id/
-│   │   └── corrida_06_json_id_no_alterar/
-│   │
-│   └── chat/
-│
-├── prompts/
-│   ├── 01_originales/
-│   ├── 02_rae_h_corregida/
-│   ├── 03_json_id/
-│   └── 04_json_id_no_alterar/
-│
-├── reports/
-│   ├── figures/
-│   └── tables/
-│
-├── scripts/
-│
-├── src/
-│   ├── analysis/
-│   │   ├── comparar.py
-│   │   ├── errores.py
-│   │   ├── significancia.py
-│   │   └── silabeador_compacto.py
-│   │
-│   ├── api/
-│   │   ├── cliente_api.py
-│   │   ├── enviar.py
-│   │   ├── recuperar_tercera.py
-│   │   ├── recuperar_cuarta.py
-│   │   └── recuperar_quinta.py
-│   │
-│   └── utils/
-│       └── jsonl_a_txt.py
-│
-├── .env
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
-
-## 6. Instalación y entorno
-
-Se utiliza Python 3 y un entorno virtual para gestionar las dependencias.
-
-Desde la raíz del proyecto:
+Se requiere Python 3. Desde la raíz del proyecto:
 
 ```powershell
 python -m venv .venv
-```
-
-Activar el entorno:
-
-```powershell
 .\.venv\Scripts\Activate.ps1
-```
-
-Instalar las dependencias:
-
-```powershell
 python -m pip install -r requirements.txt
 ```
 
-Las credenciales de acceso a la API se almacenan en `.env`, mediante las variables:
+Las credenciales de acceso a la API deben configurarse localmente en un archivo `.env`. Este archivo no debe compartirse ni incluirse en Git.
 
-```text
-CCAD_BASE_URL
-CCAD_API_KEY
-```
+## 6. Ejecución de los análisis
 
-No compartir ni versionar el archivo `.env`.
+Todos los comandos se ejecutan desde la raíz del proyecto.
 
-## 7. Procesamiento y análisis
-
-Todos los comandos siguientes se ejecutan desde la raíz del proyecto.
-
-### 7.1. Comparación con el corpus
-
-El script `comparar.py` procesa las respuestas de una corrida y las compara con el corpus de referencia.
-
-El corpus se encuentra en:
-
-```text
-data/raw/prueba_2/corpus_silabeo_204_prueba2_rae_h.xlsx
-```
-
-Ejemplo:
+**Comparación con el corpus de referencia:**
 
 ```powershell
 python .\src\analysis\comparar.py --corrida 06
 ```
 
-Corridas disponibles: `03`, `04`, `05` y `06`.
-
-El script genera archivos de comparación detallada en:
-
-```text
-data/processed/
-```
-
-### 7.2. Análisis de errores
-
-El script `errores.py` analiza los tipos de error presentes en las respuestas.
-
-Ejemplo:
+**Análisis de errores:**
 
 ```powershell
 python .\src\analysis\errores.py --corrida 06
 ```
 
-También permite indicar un archivo de comparación específico:
+Para generar o consultar un análisis detallado a partir de un archivo específico:
 
 ```powershell
 python .\src\analysis\errores.py --corrida 06 --detalle "data/processed/archivo.csv"
 ```
 
-### 7.3. Análisis de significancia
-
-El script `significancia.py` implementa procedimientos de bootstrap y pruebas de McNemar.
-
-Ejemplo:
+**Análisis estadístico:**
 
 ```powershell
 python .\src\analysis\significancia.py --corrida 06
 ```
 
-Parámetros opcionales:
+El análisis estadístico incluye procedimientos de bootstrap y pruebas de McNemar. Los parámetros de remuestreo y la semilla pueden modificarse mediante `--boot` y `--semilla`.
 
-- `--boot`: cantidad de remuestreos bootstrap. Valor predeterminado: 2000.
-- `--semilla`: semilla para reproducibilidad. Valor predeterminado: 1.
-- `--detalle`: ruta a un CSV de comparación específico.
+Los resultados se guardan en [`data/processed/`](data/processed/).
 
-Ejemplo:
+## 7. Trazabilidad y reproducibilidad
 
-```powershell
-python .\src\analysis\significancia.py --corrida 06 --boot 5000 --semilla 1234
-```
+Se conservan los prompts, las respuestas originales, los resultados procesados y las distintas versiones de los scripts para documentar las etapas experimentales y permitir la trazabilidad del análisis.
 
-Los informes se generan en `data/processed/`.
-
-### 7.4. Silabeador de referencia
-
-El módulo `silabeador_compacto.py` contiene funciones auxiliares para el procesamiento y la comparación de las respuestas con la referencia.
-
-## 8. Scripts auxiliares
-
-El directorio `scripts/` contiene herramientas para:
-
-- Consultar los modelos disponibles en la API.
-- Comprobar la conexión.
-- Probar modelos individuales.
-- Evaluar parámetros de consulta.
-
-Algunos de estos scripts realizan consultas reales a la API y pueden generar consumo de recursos. No deben ejecutarse como parte de los análisis locales.
-
-## 9. Conservación y trazabilidad de los datos
-
-Se mantienen separadas las siguientes categorías:
-
-- **Datos originales:** corpus de referencia y respuestas originales de los modelos.
-- **Prompts:** instrucciones utilizadas en cada versión experimental.
-- **Resultados procesados:** archivos CSV y TXT generados por los análisis, almacenados en `data/processed/`.
-- **Código fuente:** scripts de procesamiento, consulta y análisis.
-- **Archivo histórico:** versiones anteriores de scripts y resultados procesados conservados en `archive/legacy_root/` y `archive/legacy_processed/`, respectivamente.
-
-Los archivos originales no deben sobrescribirse durante el procesamiento. Los resultados generados deben conservar su identificación de corrida y fecha de procesamiento.
-
-## 10. Consideraciones
-
-- Ejecutar los comandos desde la raíz del proyecto.
-- Mantener las credenciales fuera del código fuente.
-- No modificar las respuestas originales de los modelos.
-- Diferenciar las corridas exploratorias iniciales de las corridas analizadas estadísticamente.
-- Registrar cualquier modificación de prompts, criterios de anotación o procedimientos de análisis.
+Las corridas exploratorias iniciales se distinguen de aquellas utilizadas en las comparaciones y evaluaciones estadísticas.
