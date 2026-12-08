@@ -2,10 +2,9 @@
 
 ## 1. Descripción
 
-Este experimento evalúa el desempeño de dos modelos de lenguaje en tareas de silabeo, identificación de la sílaba tónica e identificación de la sílaba pretónica en palabras del español rioplatense.
+Experimento que evalúa dos modelos de lenguaje en tareas de silabeo, identificación de la sílaba tónica e identificación de la sílaba pretónica en palabras del español rioplatense.
 
-Se trabajó con dos modelos:
-
+**Modelos evaluados:**
 - Gemma 4 26B (`gemma4-26b`)
 - Qwen 3.8 (`qwen3.8`)
 
@@ -15,88 +14,31 @@ Las respuestas se obtuvieron mediante la interfaz de chat de CCAD.
 
 Se compararon dos condiciones de prompting:
 
-- **Mínima:** instrucciones breves para realizar las tareas solicitadas.
-- **Reglas:** instrucciones que incorporan reglas explícitas de silabeo.
+- **Mínima:** instrucciones breves.
+- **Reglas:** instrucciones con reglas explícitas de silabeo.
 
-El experimento comprende:
-
-- 200 palabras.
-- 4 lotes de palabras.
-- 2 condiciones de prompting.
-- 2 modelos.
-- 3 repeticiones por combinación de modelo y condición.
-- 12 archivos de respuestas en total.
+El experimento comprende 200 palabras, 4 lotes, 2 modelos, 2 condiciones y 3 repeticiones por combinación.
 
 ## 3. Estructura del proyecto
 
-```text
-prueba_1/
-├── archive/
-│   └── backup_antes_ajuste/
-├── data/
-│   ├── raw/
-│   │   └── corpus_silabeo_204.xlsx
-│   └── processed/
-│       ├── comparacion_detalle.csv
-│       ├── comparacion_detalle_nueva.csv
-│       ├── errores_detalle.csv
-│       └── errores_detalle_nueva.csv
-├── outputs/
-│   └── chat/
-├── prompts/
-├── src/
-│   └── analysis/
-│       ├── comparar.py
-│       ├── errores.py
-│       └── silabeador_compacto.py
-└── requirements.txt
-```
-
-## 4. Datos y resultados
-
-- `data/raw/`: corpus original utilizado como referencia.
-- `data/processed/`: archivos CSV generados por los análisis.
+- `data/raw/corpus_silabeo_204.xlsx`: corpus original.
+- `data/processed/`: resultados de comparación y análisis en formato CSV.
 - `outputs/chat/`: respuestas originales de los modelos.
-- `prompts/`: instrucciones utilizadas en cada lote y condición.
-- `archive/`: copias de seguridad de los archivos de resultados anteriores.
+- `prompts/`: instrucciones utilizadas en los experimentos.
+- `archive/backup_antes_ajuste/`: copias de seguridad de resultados anteriores.
+- `src/analysis/`: scripts de procesamiento y análisis.
 
-Los archivos terminados en `_nueva` corresponden a las salidas generadas después de reorganizar y adaptar las rutas de los scripts. Se conservan también los CSV anteriores como respaldo y referencia.
+## 4. Scripts de análisis
 
-## 5. Scripts
+- [`src/analysis/comparar.py`](src/analysis/comparar.py): compara las respuestas de los modelos con el patrón de oro y el silabeador por reglas.
+- [`src/analysis/errores.py`](src/analysis/errores.py): analiza y clasifica los errores.
+- [`src/analysis/silabeador_compacto.py`](src/analysis/silabeador_compacto.py): implementa el silabeador por reglas utilizado como línea de base.
 
-Los scripts de análisis se encuentran en `src/analysis/`.
-
-### `comparar.py`
-
-Compara las respuestas de los modelos con el patrón de oro y con el silabeador por reglas. Genera un archivo de comparación detallado.
-
-Ejecución desde la carpeta raíz `proyecto`:
+Para ejecutar los análisis desde la carpeta raíz `proyecto`:
 
 ```powershell
 python .\prueba_1\src\analysis\comparar.py
-```
-
-Salida predeterminada:
-
-`prueba_1/data/processed/comparacion_detalle_nueva.csv`
-
-### `errores.py`
-
-Analiza y clasifica los errores de silabeo, identificación de la sílaba tónica e identificación de la pretónica.
-
-Ejecución desde la carpeta raíz `proyecto`:
-
-```powershell
 python .\prueba_1\src\analysis\errores.py
-```
-
-Salida predeterminada:
-
-`prueba_1/data/processed/errores_detalle_nueva.csv`
-
-### `silabeador_compacto.py`
-
-Implementa el silabeador por reglas utilizado como línea de base.
 
 ## 6. Requisitos
 
