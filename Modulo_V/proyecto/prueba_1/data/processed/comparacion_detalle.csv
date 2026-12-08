@@ -1,0 +1,2601 @@
+﻿sistema,condicion,repeticion,palabra,categoria,respondida,silabeo_llm,tonica_llm,pretonica_llm,silabeo_ok,tonica_ok,pretonica_ok
+silabeador-reglas,-,1,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+silabeador-reglas,-,1,aire,diptongo,1,ai-re,ai,—,1,1,1
+silabeador-reglas,-,1,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+silabeador-reglas,-,1,auto,diptongo,1,au-to,au,—,1,1,1
+silabeador-reglas,-,1,real,hiato,1,re-al,al,re,1,1,1
+silabeador-reglas,-,1,veinte,diptongo,1,vein-te,vein,—,1,1,1
+silabeador-reglas,-,1,león,hiato,1,le-ón,ón,le,1,1,1
+silabeador-reglas,-,1,deuda,diptongo,1,deu-da,deu,—,1,1,1
+silabeador-reglas,-,1,piano,diptongo,1,pia-no,pia,—,1,1,1
+silabeador-reglas,-,1,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+silabeador-reglas,-,1,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+silabeador-reglas,-,1,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+silabeador-reglas,-,1,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+silabeador-reglas,-,1,cohete,hiato con h,1,co-he-te,he,co,1,1,1
+silabeador-reglas,-,1,boina,diptongo,1,boi-na,boi,—,1,1,1
+silabeador-reglas,-,1,suave,diptongo,1,sua-ve,sua,—,1,1,1
+silabeador-reglas,-,1,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+silabeador-reglas,-,1,huida,diptongo,1,hui-da,hui,—,1,1,1
+silabeador-reglas,-,1,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+silabeador-reglas,-,1,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+silabeador-reglas,-,1,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+silabeador-reglas,-,1,aorta,hiato,1,a-or-ta,or,a,1,1,1
+silabeador-reglas,-,1,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+silabeador-reglas,-,1,fea,hiato,1,fe-a,fe,—,1,1,1
+silabeador-reglas,-,1,seis,diptongo,1,seis,seis,—,1,1,1
+silabeador-reglas,-,1,reo,hiato,1,re-o,re,—,1,1,1
+silabeador-reglas,-,1,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+silabeador-reglas,-,1,diario,diptongo,1,dia-rio,dia,—,1,1,1
+silabeador-reglas,-,1,viola,diptongo,1,vio-la,vio,—,1,1,1
+silabeador-reglas,-,1,diurno,diptongo,1,diur-no,diur,—,1,1,1
+silabeador-reglas,-,1,proa,hiato,1,pro-a,pro,—,1,1,1
+silabeador-reglas,-,1,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+silabeador-reglas,-,1,oigo,diptongo,1,oi-go,oi,—,1,1,1
+silabeador-reglas,-,1,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+silabeador-reglas,-,1,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+silabeador-reglas,-,1,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+silabeador-reglas,-,1,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+silabeador-reglas,-,1,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+silabeador-reglas,-,1,baile,diptongo,1,bai-le,bai,—,1,1,1
+silabeador-reglas,-,1,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+silabeador-reglas,-,1,cauto,diptongo,1,cau-to,cau,—,1,1,1
+silabeador-reglas,-,1,leal,hiato,1,le-al,al,le,1,1,1
+silabeador-reglas,-,1,reina,diptongo,1,rei-na,rei,—,1,1,1
+silabeador-reglas,-,1,peón,hiato,1,pe-ón,ón,pe,1,1,1
+silabeador-reglas,-,1,seudo,diptongo,1,seu-do,seu,—,1,1,1
+silabeador-reglas,-,1,viaje,diptongo,1,via-je,via,—,1,1,1
+silabeador-reglas,-,1,miedo,diptongo,1,mie-do,mie,—,1,1,1
+silabeador-reglas,-,1,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+silabeador-reglas,-,1,viudo,diptongo,1,viu-do,viu,—,1,1,1
+silabeador-reglas,-,1,boato,hiato,1,bo-a-to,a,bo,1,1,1
+silabeador-reglas,-,1,poeta,hiato,1,po-e-ta,e,po,1,1,1
+silabeador-reglas,-,1,troica,diptongo,1,troi-ca,troi,—,1,1,1
+silabeador-reglas,-,1,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+silabeador-reglas,-,1,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+silabeador-reglas,-,1,duodeno,diptongo,1,duo-de-no,de,duo,1,1,1
+silabeador-reglas,-,1,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+silabeador-reglas,-,1,braile,diptongo,1,brai-le,brai,—,1,1,1
+silabeador-reglas,-,1,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+silabeador-reglas,-,1,paula,diptongo,1,pau-la,pau,—,1,1,1
+silabeador-reglas,-,1,leandro,hiato,1,le-an-dro,an,le,1,1,1
+silabeador-reglas,-,1,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+silabeador-reglas,-,1,meollo,hiato,1,me-o-llo,o,me,1,1,1
+silabeador-reglas,-,1,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+silabeador-reglas,-,1,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+silabeador-reglas,-,1,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+silabeador-reglas,-,1,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+silabeador-reglas,-,1,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+silabeador-reglas,-,1,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+silabeador-reglas,-,1,moira,diptongo,1,moi-ra,moi,—,1,1,1
+silabeador-reglas,-,1,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+silabeador-reglas,-,1,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+silabeador-reglas,-,1,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+silabeador-reglas,-,1,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+silabeador-reglas,-,1,aislado,diptongo,1,ais-la-do,la,ais,1,1,1
+silabeador-reglas,-,1,caos,hiato,1,ca-os,ca,—,1,1,1
+silabeador-reglas,-,1,audaz,diptongo,1,au-daz,daz,au,1,1,1
+silabeador-reglas,-,1,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+silabeador-reglas,-,1,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+silabeador-reglas,-,1,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+silabeador-reglas,-,1,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+silabeador-reglas,-,1,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+silabeador-reglas,-,1,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+silabeador-reglas,-,1,piola,diptongo,1,pio-la,pio,—,1,1,1
+silabeador-reglas,-,1,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+silabeador-reglas,-,1,boa,hiato,1,bo-a,bo,—,1,1,1
+silabeador-reglas,-,1,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+silabeador-reglas,-,1,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+silabeador-reglas,-,1,guante,diptongo,1,guan-te,guan,—,1,1,1
+silabeador-reglas,-,1,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+silabeador-reglas,-,1,ruido,diptongo,1,rui-do,rui,—,1,1,1
+silabeador-reglas,-,1,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+silabeador-reglas,-,1,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+silabeador-reglas,-,1,zaino,diptongo,1,zai-no,zai,—,1,1,1
+silabeador-reglas,-,1,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+silabeador-reglas,-,1,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+silabeador-reglas,-,1,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+silabeador-reglas,-,1,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+silabeador-reglas,-,1,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+silabeador-reglas,-,1,europa,diptongo,1,eu-ro-pa,ro,eu,1,1,1
+silabeador-reglas,-,1,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+silabeador-reglas,-,1,cierto,diptongo,1,cier-to,cier,—,1,1,1
+silabeador-reglas,-,1,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+silabeador-reglas,-,1,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+silabeador-reglas,-,1,loa,hiato,1,lo-a,lo,—,1,1,1
+silabeador-reglas,-,1,poema,hiato,1,po-e-ma,e,po,1,1,1
+silabeador-reglas,-,1,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+silabeador-reglas,-,1,guapo,diptongo,1,gua-po,gua,—,1,1,1
+silabeador-reglas,-,1,juego,diptongo,1,jue-go,jue,—,1,1,1
+silabeador-reglas,-,1,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+silabeador-reglas,-,1,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+silabeador-reglas,-,1,novia,diptongo,1,no-via,no,—,1,1,1
+silabeador-reglas,-,1,aula,diptongo,1,au-la,au,—,1,1,1
+silabeador-reglas,-,1,buey,triptongo,1,buey,buey,—,1,1,1
+silabeador-reglas,-,1,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+silabeador-reglas,-,1,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+silabeador-reglas,-,1,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+silabeador-reglas,-,1,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+silabeador-reglas,-,1,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+silabeador-reglas,-,1,causa,diptongo,1,cau-sa,cau,—,1,1,1
+silabeador-reglas,-,1,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+silabeador-reglas,-,1,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+silabeador-reglas,-,1,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+silabeador-reglas,-,1,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+silabeador-reglas,-,1,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+silabeador-reglas,-,1,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+silabeador-reglas,-,1,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+silabeador-reglas,-,1,jaula,diptongo,1,jau-la,jau,—,1,1,1
+silabeador-reglas,-,1,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+silabeador-reglas,-,1,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+silabeador-reglas,-,1,viento,diptongo,1,vien-to,vien,—,1,1,1
+silabeador-reglas,-,1,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+silabeador-reglas,-,1,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+silabeador-reglas,-,1,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+silabeador-reglas,-,1,pie,diptongo,1,pie,pie,—,1,1,1
+silabeador-reglas,-,1,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+silabeador-reglas,-,1,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+silabeador-reglas,-,1,feudo,diptongo,1,feu-do,feu,—,1,1,1
+silabeador-reglas,-,1,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+silabeador-reglas,-,1,río,hiato acentual,1,rí-o,rí,—,1,1,1
+silabeador-reglas,-,1,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+silabeador-reglas,-,1,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+silabeador-reglas,-,1,premio,diptongo,1,pre-mio,pre,—,1,1,1
+silabeador-reglas,-,1,reino,diptongo,1,rei-no,rei,—,1,1,1
+silabeador-reglas,-,1,peine,diptongo,1,pei-ne,pei,—,1,1,1
+silabeador-reglas,-,1,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+silabeador-reglas,-,1,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+silabeador-reglas,-,1,día,hiato acentual,1,dí-a,dí,—,1,1,1
+silabeador-reglas,-,1,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+silabeador-reglas,-,1,teatro,hiato,1,te-a-tro,a,te,1,1,1
+silabeador-reglas,-,1,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+silabeador-reglas,-,1,serio,diptongo,1,se-rio,se,—,1,1,1
+silabeador-reglas,-,1,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+silabeador-reglas,-,1,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+silabeador-reglas,-,1,creer,hiato,1,cre-er,er,cre,1,1,1
+silabeador-reglas,-,1,agua,diptongo,1,a-gua,a,—,1,1,1
+silabeador-reglas,-,1,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+silabeador-reglas,-,1,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+silabeador-reglas,-,1,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,gra,1,1,1
+silabeador-reglas,-,1,leer,hiato,1,le-er,er,le,1,1,1
+silabeador-reglas,-,1,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+silabeador-reglas,-,1,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+silabeador-reglas,-,1,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+silabeador-reglas,-,1,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+silabeador-reglas,-,1,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+silabeador-reglas,-,1,ateo,hiato,1,a-te-o,te,a,1,1,1
+silabeador-reglas,-,1,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+silabeador-reglas,-,1,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+silabeador-reglas,-,1,fuego,diptongo,1,fue-go,fue,—,1,1,1
+silabeador-reglas,-,1,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+silabeador-reglas,-,1,oasis,hiato,1,o-a-sis,a,o,1,1,1
+silabeador-reglas,-,1,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+silabeador-reglas,-,1,puerto,diptongo,1,puer-to,puer,—,1,1,1
+silabeador-reglas,-,1,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+silabeador-reglas,-,1,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+silabeador-reglas,-,1,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+silabeador-reglas,-,1,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+silabeador-reglas,-,1,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+silabeador-reglas,-,1,individuo,diptongo,1,in-di-vi-duo,vi,di,1,1,1
+silabeador-reglas,-,1,huir,diptongo,1,huir,huir,—,1,1,1
+silabeador-reglas,-,1,fluido,diptongo,1,flui-do,flui,—,1,1,1
+silabeador-reglas,-,1,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+silabeador-reglas,-,1,poseer,hiato,1,po-se-er,er,se,1,1,1
+silabeador-reglas,-,1,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+silabeador-reglas,-,1,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+silabeador-reglas,-,1,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+silabeador-reglas,-,1,oblicuo,diptongo,1,o-bli-cuo,bli,o,1,1,1
+silabeador-reglas,-,1,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+silabeador-reglas,-,1,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+silabeador-reglas,-,1,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+silabeador-reglas,-,1,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+silabeador-reglas,-,1,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+silabeador-reglas,-,1,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+silabeador-reglas,-,1,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+silabeador-reglas,-,1,hoy,diptongo,1,hoy,hoy,—,1,1,1
+silabeador-reglas,-,1,idea,hiato,1,i-de-a,de,i,1,1,1
+silabeador-reglas,-,1,área,hiato,1,á-re-a,á,—,1,1,1
+silabeador-reglas,-,1,toalla,hiato,1,to-a-lla,a,to,1,1,1
+silabeador-reglas,-,1,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+silabeador-reglas,-,1,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+silabeador-reglas,-,1,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,minima,1,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+gemma4-26b,minima,1,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,minima,1,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,minima,1,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,minima,1,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,minima,1,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,minima,1,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,minima,1,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,minima,1,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,minima,1,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,minima,1,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,minima,1,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,minima,1,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,minima,1,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,minima,1,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,minima,1,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,minima,1,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,minima,1,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,minima,1,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,minima,1,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+gemma4-26b,minima,1,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,minima,1,aorta,hiato,1,a-or-ta,or,a,1,1,1
+gemma4-26b,minima,1,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,minima,1,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,minima,1,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,minima,1,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,minima,1,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,minima,1,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,minima,1,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,minima,1,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,minima,1,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,minima,1,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,minima,1,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,minima,1,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,minima,1,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,minima,1,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,minima,1,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+gemma4-26b,minima,1,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,minima,1,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,minima,1,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,minima,1,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,minima,1,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,minima,1,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,minima,1,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,minima,1,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,minima,1,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,minima,1,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,minima,1,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,minima,1,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,minima,1,boato,hiato,1,bo-a-to,a,bo,1,1,1
+gemma4-26b,minima,1,poeta,hiato,1,po-e-ta,e,po,1,1,1
+gemma4-26b,minima,1,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,minima,1,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,minima,1,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,minima,1,duodeno,diptongo,1,duo-de-no,de,duo,1,1,1
+gemma4-26b,minima,1,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+gemma4-26b,minima,1,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,minima,1,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+gemma4-26b,minima,1,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,minima,1,leandro,hiato,1,le-an-dro,an,le,1,1,1
+gemma4-26b,minima,1,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,minima,1,meollo,hiato,1,me-o-llo,o,me,1,1,1
+gemma4-26b,minima,1,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,minima,1,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,minima,1,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,minima,1,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,minima,1,croacia,hiato,1,croa-cia,croa,—,0,0,0
+gemma4-26b,minima,1,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+gemma4-26b,minima,1,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,minima,1,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,minima,1,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,minima,1,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,minima,1,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+gemma4-26b,minima,1,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,minima,1,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,minima,1,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,minima,1,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+gemma4-26b,minima,1,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,minima,1,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,minima,1,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+gemma4-26b,minima,1,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,minima,1,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+gemma4-26b,minima,1,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,minima,1,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,minima,1,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,minima,1,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,minima,1,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,minima,1,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,minima,1,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,minima,1,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,minima,1,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+gemma4-26b,minima,1,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+gemma4-26b,minima,1,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,minima,1,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,minima,1,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,minima,1,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,minima,1,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,minima,1,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,minima,1,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,minima,1,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,minima,1,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,minima,1,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,minima,1,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+gemma4-26b,minima,1,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,minima,1,poema,hiato,1,po-e-ma,e,po,1,1,1
+gemma4-26b,minima,1,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,minima,1,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,minima,1,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,minima,1,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,minima,1,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,minima,1,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,minima,1,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,minima,1,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,minima,1,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,minima,1,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,minima,1,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,minima,1,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+gemma4-26b,minima,1,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,minima,1,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,minima,1,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,minima,1,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,minima,1,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,minima,1,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,minima,1,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,minima,1,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,minima,1,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,minima,1,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,minima,1,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,minima,1,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,minima,1,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,minima,1,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,minima,1,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,minima,1,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,minima,1,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,minima,1,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,minima,1,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,minima,1,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,minima,1,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,minima,1,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,minima,1,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,minima,1,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,minima,1,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,minima,1,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,minima,1,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,minima,1,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,minima,1,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,minima,1,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,minima,1,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,minima,1,teatro,hiato,1,te-a-tro,a,te,1,1,1
+gemma4-26b,minima,1,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,minima,1,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,minima,1,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,minima,1,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,minima,1,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,minima,1,agua,diptongo,1,a-gua,gua,a,1,0,0
+gemma4-26b,minima,1,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,minima,1,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,minima,1,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,gra,1,1,1
+gemma4-26b,minima,1,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,minima,1,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,minima,1,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,minima,1,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,minima,1,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,minima,1,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,minima,1,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,minima,1,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,minima,1,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,minima,1,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,minima,1,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,minima,1,oasis,hiato,1,o-a-sis,sis,a,1,0,0
+gemma4-26b,minima,1,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,minima,1,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,minima,1,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,minima,1,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,minima,1,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,minima,1,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,minima,1,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,minima,1,individuo,diptongo,1,in-di-vi-duo,vi,di,1,1,1
+gemma4-26b,minima,1,huir,diptongo,1,huir,huir,—,1,1,1
+gemma4-26b,minima,1,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,minima,1,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,minima,1,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,minima,1,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,minima,1,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+gemma4-26b,minima,1,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,minima,1,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,minima,1,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,minima,1,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,minima,1,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,minima,1,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,minima,1,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,minima,1,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,minima,1,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,minima,1,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,minima,1,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,minima,1,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,minima,1,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,minima,1,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,minima,1,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,minima,1,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,minima,2,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+gemma4-26b,minima,2,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,minima,2,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,minima,2,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,minima,2,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,minima,2,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,minima,2,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,minima,2,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,minima,2,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,minima,2,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,minima,2,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,minima,2,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,minima,2,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,minima,2,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,minima,2,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,minima,2,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,minima,2,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,minima,2,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,minima,2,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,minima,2,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+gemma4-26b,minima,2,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,minima,2,aorta,hiato,1,a-or-ta,or,a,1,1,1
+gemma4-26b,minima,2,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,minima,2,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,minima,2,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,minima,2,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,minima,2,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,minima,2,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,minima,2,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,minima,2,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,minima,2,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,minima,2,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,minima,2,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,minima,2,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,minima,2,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,minima,2,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,minima,2,ambiguo,diptongo,1,am-bi-guo,guo,bi,1,0,0
+gemma4-26b,minima,2,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,minima,2,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,minima,2,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,minima,2,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,minima,2,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,minima,2,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,minima,2,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,minima,2,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,minima,2,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,minima,2,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,minima,2,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,minima,2,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,minima,2,boato,hiato,1,bo-a-to,a,bo,1,1,1
+gemma4-26b,minima,2,poeta,hiato,1,po-e-ta,e,po,1,1,1
+gemma4-26b,minima,2,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,minima,2,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,minima,2,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,minima,2,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+gemma4-26b,minima,2,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+gemma4-26b,minima,2,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,minima,2,mahoma,hiato con h,0,,,,0,0,0
+gemma4-26b,minima,2,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,minima,2,leandro,hiato,1,le-an-dro,an,le,1,1,1
+gemma4-26b,minima,2,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,minima,2,meollo,hiato,1,me-o-llo,o,me,1,1,1
+gemma4-26b,minima,2,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,minima,2,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,minima,2,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,minima,2,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,minima,2,croacia,hiato,1,croa-cia,croa,—,0,0,0
+gemma4-26b,minima,2,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+gemma4-26b,minima,2,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,minima,2,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,minima,2,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,minima,2,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,minima,2,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+gemma4-26b,minima,2,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,minima,2,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,minima,2,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,minima,2,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+gemma4-26b,minima,2,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,minima,2,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,minima,2,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+gemma4-26b,minima,2,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,minima,2,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+gemma4-26b,minima,2,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,minima,2,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,minima,2,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,minima,2,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,minima,2,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,minima,2,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,minima,2,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,minima,2,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,minima,2,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+gemma4-26b,minima,2,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+gemma4-26b,minima,2,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,minima,2,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,minima,2,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,minima,2,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,minima,2,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,minima,2,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,minima,2,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,minima,2,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,minima,2,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,minima,2,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,minima,2,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+gemma4-26b,minima,2,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,minima,2,poema,hiato,1,po-e-ma,e,po,1,1,1
+gemma4-26b,minima,2,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,minima,2,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,minima,2,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,minima,2,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,minima,2,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,minima,2,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,minima,2,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,minima,2,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,minima,2,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,minima,2,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,minima,2,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,minima,2,jesuita,diptongo,1,je-su-i-ta,i,su,0,0,0
+gemma4-26b,minima,2,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,minima,2,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,minima,2,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,minima,2,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,minima,2,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,minima,2,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,minima,2,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,minima,2,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,minima,2,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,minima,2,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,minima,2,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,minima,2,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,minima,2,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,minima,2,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,minima,2,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,minima,2,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,minima,2,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,minima,2,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,minima,2,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,minima,2,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,minima,2,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,minima,2,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,minima,2,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,minima,2,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,minima,2,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,minima,2,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,minima,2,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,minima,2,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,minima,2,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,minima,2,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,minima,2,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,minima,2,teatro,hiato,1,te-a-tro,a,te,1,1,1
+gemma4-26b,minima,2,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,minima,2,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,minima,2,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,minima,2,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,minima,2,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,minima,2,agua,diptongo,1,a-gua,gua,a,1,0,0
+gemma4-26b,minima,2,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,minima,2,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,minima,2,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,a,1,1,0
+gemma4-26b,minima,2,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,minima,2,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,minima,2,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,minima,2,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,minima,2,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,minima,2,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,minima,2,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,minima,2,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,minima,2,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,minima,2,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,minima,2,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,minima,2,oasis,hiato,1,o-a-sis,sis,a,1,0,0
+gemma4-26b,minima,2,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,minima,2,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,minima,2,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,minima,2,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,minima,2,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,minima,2,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,minima,2,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,minima,2,individuo,diptongo,1,in-di-vi-duo,duo,vi,1,0,0
+gemma4-26b,minima,2,huir,diptongo,1,hu-ir,ir,hu,0,0,0
+gemma4-26b,minima,2,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,minima,2,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,minima,2,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,minima,2,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,minima,2,estatua,diptongo,1,es-ta-tua,tua,ta,1,0,0
+gemma4-26b,minima,2,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,minima,2,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,minima,2,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,minima,2,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,minima,2,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,minima,2,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,minima,2,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,minima,2,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,minima,2,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,minima,2,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,minima,2,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,minima,2,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,minima,2,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,minima,2,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,minima,2,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,minima,2,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,minima,3,aéreo,hiato,1,a-é-re-o,é,—,1,1,0
+gemma4-26b,minima,3,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,minima,3,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,minima,3,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,minima,3,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,minima,3,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,minima,3,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,minima,3,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,minima,3,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,minima,3,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,minima,3,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,minima,3,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,minima,3,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,minima,3,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,minima,3,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,minima,3,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,minima,3,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,minima,3,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,minima,3,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,minima,3,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+gemma4-26b,minima,3,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,minima,3,aorta,hiato,1,a-or-ta,or,a,1,1,1
+gemma4-26b,minima,3,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,minima,3,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,minima,3,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,minima,3,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,minima,3,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,minima,3,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,minima,3,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,minima,3,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,minima,3,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,minima,3,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,minima,3,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,minima,3,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,minima,3,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,minima,3,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,minima,3,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+gemma4-26b,minima,3,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,minima,3,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,minima,3,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,minima,3,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,minima,3,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,minima,3,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,minima,3,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,minima,3,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,minima,3,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,minima,3,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,minima,3,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,minima,3,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,minima,3,boato,hiato,1,bo-a-to,a,bo,1,1,1
+gemma4-26b,minima,3,poeta,hiato,1,po-e-ta,e,po,1,1,1
+gemma4-26b,minima,3,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,minima,3,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,minima,3,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,minima,3,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+gemma4-26b,minima,3,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+gemma4-26b,minima,3,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,minima,3,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+gemma4-26b,minima,3,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,minima,3,leandro,hiato,1,le-an-dro,an,le,1,1,1
+gemma4-26b,minima,3,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,minima,3,meollo,hiato,1,me-o-llo,o,me,1,1,1
+gemma4-26b,minima,3,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,minima,3,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,minima,3,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,minima,3,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,minima,3,croacia,hiato,1,croa-cia,croa,—,0,0,0
+gemma4-26b,minima,3,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+gemma4-26b,minima,3,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,minima,3,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,minima,3,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,minima,3,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,minima,3,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+gemma4-26b,minima,3,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,minima,3,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,minima,3,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,minima,3,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+gemma4-26b,minima,3,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,minima,3,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,minima,3,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+gemma4-26b,minima,3,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,minima,3,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+gemma4-26b,minima,3,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,minima,3,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,minima,3,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,minima,3,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,minima,3,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,minima,3,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,minima,3,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,minima,3,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,minima,3,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+gemma4-26b,minima,3,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+gemma4-26b,minima,3,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,minima,3,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,minima,3,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,minima,3,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,minima,3,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,minima,3,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,minima,3,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,minima,3,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,minima,3,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,minima,3,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,minima,3,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+gemma4-26b,minima,3,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,minima,3,poema,hiato,1,po-e-ma,e,po,1,1,1
+gemma4-26b,minima,3,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,minima,3,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,minima,3,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,minima,3,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,minima,3,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,minima,3,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,minima,3,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,minima,3,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,minima,3,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,minima,3,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,minima,3,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,minima,3,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+gemma4-26b,minima,3,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,minima,3,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,minima,3,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,minima,3,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,minima,3,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,minima,3,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,minima,3,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,minima,3,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,minima,3,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,minima,3,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,minima,3,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,minima,3,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,minima,3,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,minima,3,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,minima,3,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,minima,3,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,minima,3,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,minima,3,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,minima,3,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,minima,3,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,minima,3,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,minima,3,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,minima,3,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,minima,3,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,minima,3,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,minima,3,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,minima,3,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,minima,3,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,minima,3,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,minima,3,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,minima,3,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,minima,3,teatro,hiato,1,te-a-tro,a,te,1,1,1
+gemma4-26b,minima,3,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,minima,3,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,minima,3,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,minima,3,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,minima,3,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,minima,3,agua,diptongo,1,a-gua,gua,a,1,0,0
+gemma4-26b,minima,3,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,minima,3,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,minima,3,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,gra,1,1,1
+gemma4-26b,minima,3,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,minima,3,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,minima,3,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,minima,3,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,minima,3,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,minima,3,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,minima,3,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,minima,3,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,minima,3,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,minima,3,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,minima,3,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,minima,3,oasis,hiato,1,o-a-sis,sis,a,1,0,0
+gemma4-26b,minima,3,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,minima,3,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,minima,3,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,minima,3,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,minima,3,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,minima,3,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,minima,3,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,minima,3,individuo,diptongo,1,in-di-vi-duo,vi,di,1,1,1
+gemma4-26b,minima,3,huir,diptongo,1,hu-ir,ir,hu,0,0,0
+gemma4-26b,minima,3,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,minima,3,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,minima,3,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,minima,3,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,minima,3,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+gemma4-26b,minima,3,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,minima,3,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,minima,3,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,minima,3,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,minima,3,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,minima,3,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,minima,3,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,minima,3,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,minima,3,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,minima,3,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,minima,3,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,minima,3,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,minima,3,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,minima,3,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,minima,3,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,minima,3,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,reglas,1,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+gemma4-26b,reglas,1,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,reglas,1,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,reglas,1,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,reglas,1,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,reglas,1,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,reglas,1,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,reglas,1,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,reglas,1,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,reglas,1,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,reglas,1,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,reglas,1,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,reglas,1,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,reglas,1,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,reglas,1,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,reglas,1,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,reglas,1,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,reglas,1,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,reglas,1,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,reglas,1,saeta,hiato,1,sa-e-ta,sa,—,1,0,0
+gemma4-26b,reglas,1,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,reglas,1,aorta,hiato,1,a-or-ta,a,—,1,0,0
+gemma4-26b,reglas,1,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,reglas,1,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,reglas,1,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,reglas,1,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,reglas,1,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,reglas,1,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,reglas,1,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,reglas,1,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,reglas,1,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,reglas,1,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,reglas,1,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,reglas,1,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,reglas,1,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,reglas,1,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,reglas,1,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+gemma4-26b,reglas,1,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,reglas,1,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,reglas,1,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,reglas,1,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,reglas,1,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,reglas,1,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,reglas,1,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,reglas,1,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,reglas,1,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,reglas,1,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,reglas,1,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,reglas,1,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,reglas,1,boato,hiato,1,bo-a-to,bo,—,1,0,0
+gemma4-26b,reglas,1,poeta,hiato,1,po-e-ta,po,—,1,0,0
+gemma4-26b,reglas,1,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,reglas,1,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,reglas,1,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,reglas,1,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+gemma4-26b,reglas,1,maestra,hiato,1,ma-es-tra,ma,—,1,0,0
+gemma4-26b,reglas,1,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,reglas,1,mahoma,hiato con h,0,,,,0,0,0
+gemma4-26b,reglas,1,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,reglas,1,leandro,hiato,1,le-an-dro,le,—,1,0,0
+gemma4-26b,reglas,1,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,reglas,1,meollo,hiato,1,me-o-llo,me,—,1,0,0
+gemma4-26b,reglas,1,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,reglas,1,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,reglas,1,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,reglas,1,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,reglas,1,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+gemma4-26b,reglas,1,bohemio,hiato con h,1,bo-he-mio,mio,he,1,0,0
+gemma4-26b,reglas,1,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,reglas,1,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,reglas,1,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,reglas,1,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,reglas,1,maestro,hiato,1,ma-es-tro,ma,—,1,0,0
+gemma4-26b,reglas,1,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,reglas,1,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,reglas,1,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,reglas,1,peaje,hiato,1,pe-a-je,pe,—,1,0,0
+gemma4-26b,reglas,1,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,reglas,1,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,reglas,1,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+gemma4-26b,reglas,1,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,reglas,1,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+gemma4-26b,reglas,1,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,reglas,1,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,reglas,1,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,reglas,1,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,reglas,1,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,reglas,1,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,reglas,1,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,reglas,1,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,reglas,1,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+gemma4-26b,reglas,1,aeropuerto,hiato,1,a-e-ro-pu-er-to,pu,ro,0,0,1
+gemma4-26b,reglas,1,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,reglas,1,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,reglas,1,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,reglas,1,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,reglas,1,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,reglas,1,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,reglas,1,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,reglas,1,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,reglas,1,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,reglas,1,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,reglas,1,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+gemma4-26b,reglas,1,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,reglas,1,poema,hiato,1,po-e-ma,po,—,1,0,0
+gemma4-26b,reglas,1,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,reglas,1,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,reglas,1,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,reglas,1,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,reglas,1,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,reglas,1,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,reglas,1,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,reglas,1,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,reglas,1,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,reglas,1,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,reglas,1,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,reglas,1,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+gemma4-26b,reglas,1,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,reglas,1,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,reglas,1,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,reglas,1,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,reglas,1,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,reglas,1,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,reglas,1,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,reglas,1,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,reglas,1,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,reglas,1,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,reglas,1,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,reglas,1,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,reglas,1,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,reglas,1,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,reglas,1,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,reglas,1,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,reglas,1,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,reglas,1,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,reglas,1,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,reglas,1,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,reglas,1,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,reglas,1,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,reglas,1,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,reglas,1,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,reglas,1,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,reglas,1,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,reglas,1,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,reglas,1,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,reglas,1,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,reglas,1,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,reglas,1,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,reglas,1,teatro,hiato,1,te-a-tro,te,—,1,0,0
+gemma4-26b,reglas,1,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,reglas,1,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,reglas,1,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,reglas,1,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,reglas,1,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,reglas,1,agua,diptongo,1,a-gua,a,—,1,1,1
+gemma4-26b,reglas,1,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,reglas,1,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,reglas,1,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,a,1,1,0
+gemma4-26b,reglas,1,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,reglas,1,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,reglas,1,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,reglas,1,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,reglas,1,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,reglas,1,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,reglas,1,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,reglas,1,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,reglas,1,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,reglas,1,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,reglas,1,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,reglas,1,oasis,hiato,1,o-a-sis,o,—,1,0,0
+gemma4-26b,reglas,1,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,reglas,1,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,reglas,1,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,reglas,1,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,reglas,1,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,reglas,1,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,reglas,1,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,reglas,1,individuo,diptongo,1,in-di-vi-duo,vi,di,1,1,1
+gemma4-26b,reglas,1,huir,diptongo,1,huir,huir,—,1,1,1
+gemma4-26b,reglas,1,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,reglas,1,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,reglas,1,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,reglas,1,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,reglas,1,estatua,diptongo,1,es-ta-tua,tua,ta,1,0,0
+gemma4-26b,reglas,1,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,reglas,1,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,reglas,1,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,reglas,1,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,reglas,1,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,reglas,1,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,reglas,1,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,reglas,1,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,reglas,1,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,reglas,1,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,reglas,1,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,reglas,1,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,reglas,1,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,reglas,1,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,reglas,1,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,reglas,1,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,reglas,2,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+gemma4-26b,reglas,2,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,reglas,2,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,reglas,2,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,reglas,2,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,reglas,2,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,reglas,2,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,reglas,2,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,reglas,2,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,reglas,2,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,reglas,2,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,reglas,2,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,reglas,2,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,reglas,2,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,reglas,2,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,reglas,2,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,reglas,2,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,reglas,2,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,reglas,2,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,reglas,2,saeta,hiato,1,sa-e-ta,sa,—,1,0,0
+gemma4-26b,reglas,2,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,reglas,2,aorta,hiato,1,a-or-ta,a,—,1,0,0
+gemma4-26b,reglas,2,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,reglas,2,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,reglas,2,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,reglas,2,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,reglas,2,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,reglas,2,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,reglas,2,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,reglas,2,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,reglas,2,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,reglas,2,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,reglas,2,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,reglas,2,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,reglas,2,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,reglas,2,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,reglas,2,ambiguo,diptongo,1,am-bi-guo,guo,bi,1,0,0
+gemma4-26b,reglas,2,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,reglas,2,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,reglas,2,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,reglas,2,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,reglas,2,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,reglas,2,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,reglas,2,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,reglas,2,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,reglas,2,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,reglas,2,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,reglas,2,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,reglas,2,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,reglas,2,boato,hiato,1,bo-a-to,bo,—,1,0,0
+gemma4-26b,reglas,2,poeta,hiato,1,po-e-ta,po,—,1,0,0
+gemma4-26b,reglas,2,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,reglas,2,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,reglas,2,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,reglas,2,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+gemma4-26b,reglas,2,maestra,hiato,1,ma-es-tra,ma,—,1,0,0
+gemma4-26b,reglas,2,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,reglas,2,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+gemma4-26b,reglas,2,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,reglas,2,leandro,hiato,1,le-an-dro,le,—,1,0,0
+gemma4-26b,reglas,2,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,reglas,2,meollo,hiato,1,me-o-llo,me,—,1,0,0
+gemma4-26b,reglas,2,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,reglas,2,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,reglas,2,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,reglas,2,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,reglas,2,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+gemma4-26b,reglas,2,bohemio,hiato con h,1,bo-he-mio,mio,he,1,0,0
+gemma4-26b,reglas,2,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,reglas,2,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,reglas,2,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,reglas,2,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,reglas,2,maestro,hiato,1,ma-es-tro,ma,—,1,0,0
+gemma4-26b,reglas,2,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,reglas,2,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,reglas,2,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,reglas,2,peaje,hiato,1,pe-a-je,pe,—,1,0,0
+gemma4-26b,reglas,2,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,reglas,2,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,reglas,2,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+gemma4-26b,reglas,2,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,reglas,2,cierre,diptongo,1,cier-re,cier,—,0,0,1
+gemma4-26b,reglas,2,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,reglas,2,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,reglas,2,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,reglas,2,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,reglas,2,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,reglas,2,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,reglas,2,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,reglas,2,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,reglas,2,amortiguo,diptongo,1,a-mor-ti-guo,guo,ti,1,0,0
+gemma4-26b,reglas,2,aeropuerto,hiato,1,a-e-ro-pu-er-to,er,pu,0,0,0
+gemma4-26b,reglas,2,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,reglas,2,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,reglas,2,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,reglas,2,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,reglas,2,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,reglas,2,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,reglas,2,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,reglas,2,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,reglas,2,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,reglas,2,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,reglas,2,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+gemma4-26b,reglas,2,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,reglas,2,poema,hiato,1,po-e-ma,po,—,1,0,0
+gemma4-26b,reglas,2,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,reglas,2,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,reglas,2,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,reglas,2,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,reglas,2,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,reglas,2,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,reglas,2,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,reglas,2,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,reglas,2,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,reglas,2,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,reglas,2,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,reglas,2,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+gemma4-26b,reglas,2,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,reglas,2,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,reglas,2,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,reglas,2,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,reglas,2,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,reglas,2,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,reglas,2,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,reglas,2,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,reglas,2,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,reglas,2,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,reglas,2,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,reglas,2,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,reglas,2,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,reglas,2,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,reglas,2,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,reglas,2,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,reglas,2,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,reglas,2,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,reglas,2,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,reglas,2,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,reglas,2,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,reglas,2,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,reglas,2,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,reglas,2,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,reglas,2,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,reglas,2,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,reglas,2,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,reglas,2,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,reglas,2,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,reglas,2,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,reglas,2,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,reglas,2,teatro,hiato,1,te-a-tro,te,—,1,0,0
+gemma4-26b,reglas,2,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,reglas,2,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,reglas,2,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,reglas,2,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,reglas,2,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,reglas,2,agua,diptongo,1,a-gua,gua,a,1,0,0
+gemma4-26b,reglas,2,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,reglas,2,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,reglas,2,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,gra,1,1,1
+gemma4-26b,reglas,2,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,reglas,2,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,reglas,2,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,reglas,2,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,reglas,2,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,reglas,2,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,reglas,2,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,reglas,2,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,reglas,2,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,reglas,2,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,reglas,2,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,reglas,2,oasis,hiato,1,o-a-sis,a,o,1,1,1
+gemma4-26b,reglas,2,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,reglas,2,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,reglas,2,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,reglas,2,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,reglas,2,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,reglas,2,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,reglas,2,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,reglas,2,individuo,diptongo,1,in-di-vi-duo,duo,vi,1,0,0
+gemma4-26b,reglas,2,huir,diptongo,1,huir,huir,—,1,1,1
+gemma4-26b,reglas,2,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,reglas,2,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,reglas,2,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,reglas,2,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,reglas,2,estatua,diptongo,1,es-ta-tua,tua,ta,1,0,0
+gemma4-26b,reglas,2,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,reglas,2,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,reglas,2,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,reglas,2,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,reglas,2,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,reglas,2,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,reglas,2,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,reglas,2,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,reglas,2,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,reglas,2,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,reglas,2,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,reglas,2,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,reglas,2,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,reglas,2,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,reglas,2,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,reglas,2,cruel,diptongo,1,cruel,cruel,—,1,1,1
+gemma4-26b,reglas,3,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+gemma4-26b,reglas,3,aire,diptongo,1,ai-re,ai,—,1,1,1
+gemma4-26b,reglas,3,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+gemma4-26b,reglas,3,auto,diptongo,1,au-to,au,—,1,1,1
+gemma4-26b,reglas,3,real,hiato,1,re-al,al,re,1,1,1
+gemma4-26b,reglas,3,veinte,diptongo,1,vein-te,vein,—,1,1,1
+gemma4-26b,reglas,3,león,hiato,1,le-ón,ón,le,1,1,1
+gemma4-26b,reglas,3,deuda,diptongo,1,deu-da,deu,—,1,1,1
+gemma4-26b,reglas,3,piano,diptongo,1,pia-no,pia,—,1,1,1
+gemma4-26b,reglas,3,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+gemma4-26b,reglas,3,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+gemma4-26b,reglas,3,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+gemma4-26b,reglas,3,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+gemma4-26b,reglas,3,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+gemma4-26b,reglas,3,boina,diptongo,1,boi-na,boi,—,1,1,1
+gemma4-26b,reglas,3,suave,diptongo,1,sua-ve,sua,—,1,1,1
+gemma4-26b,reglas,3,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+gemma4-26b,reglas,3,huida,diptongo,1,hui-da,hui,—,1,1,1
+gemma4-26b,reglas,3,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+gemma4-26b,reglas,3,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+gemma4-26b,reglas,3,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+gemma4-26b,reglas,3,aorta,hiato,1,a-or-ta,or,a,1,1,1
+gemma4-26b,reglas,3,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+gemma4-26b,reglas,3,fea,hiato,1,fe-a,fe,—,1,1,1
+gemma4-26b,reglas,3,seis,diptongo,1,seis,seis,—,1,1,1
+gemma4-26b,reglas,3,reo,hiato,1,re-o,re,—,1,1,1
+gemma4-26b,reglas,3,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+gemma4-26b,reglas,3,diario,diptongo,1,dia-rio,dia,—,1,1,1
+gemma4-26b,reglas,3,viola,diptongo,1,vio-la,vio,—,1,1,1
+gemma4-26b,reglas,3,diurno,diptongo,1,diur-no,diur,—,1,1,1
+gemma4-26b,reglas,3,proa,hiato,1,pro-a,pro,—,1,1,1
+gemma4-26b,reglas,3,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+gemma4-26b,reglas,3,oigo,diptongo,1,oi-go,oi,—,1,1,1
+gemma4-26b,reglas,3,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+gemma4-26b,reglas,3,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+gemma4-26b,reglas,3,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+gemma4-26b,reglas,3,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+gemma4-26b,reglas,3,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+gemma4-26b,reglas,3,baile,diptongo,1,bai-le,bai,—,1,1,1
+gemma4-26b,reglas,3,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+gemma4-26b,reglas,3,cauto,diptongo,1,cau-to,cau,—,1,1,1
+gemma4-26b,reglas,3,leal,hiato,1,le-al,al,le,1,1,1
+gemma4-26b,reglas,3,reina,diptongo,1,rei-na,rei,—,1,1,1
+gemma4-26b,reglas,3,peón,hiato,1,pe-ón,ón,pe,1,1,1
+gemma4-26b,reglas,3,seudo,diptongo,1,seu-do,seu,—,1,1,1
+gemma4-26b,reglas,3,viaje,diptongo,1,via-je,via,—,1,1,1
+gemma4-26b,reglas,3,miedo,diptongo,1,mie-do,mie,—,1,1,1
+gemma4-26b,reglas,3,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+gemma4-26b,reglas,3,viudo,diptongo,1,viu-do,viu,—,1,1,1
+gemma4-26b,reglas,3,boato,hiato,1,bo-a-to,bo,—,1,0,0
+gemma4-26b,reglas,3,poeta,hiato,1,po-e-ta,po,—,1,0,0
+gemma4-26b,reglas,3,troica,diptongo,1,troi-ca,troi,—,1,1,1
+gemma4-26b,reglas,3,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+gemma4-26b,reglas,3,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+gemma4-26b,reglas,3,duodeno,diptongo,1,duo-de-no,de,duo,1,1,1
+gemma4-26b,reglas,3,maestra,hiato,1,ma-es-tra,ma,—,1,0,0
+gemma4-26b,reglas,3,braile,diptongo,1,brai-le,brai,—,1,1,1
+gemma4-26b,reglas,3,mahoma,hiato con h,0,,,,0,0,0
+gemma4-26b,reglas,3,paula,diptongo,1,pau-la,pau,—,1,1,1
+gemma4-26b,reglas,3,leandro,hiato,1,le-an-dro,an,le,1,1,1
+gemma4-26b,reglas,3,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+gemma4-26b,reglas,3,meollo,hiato,1,me-o-llo,me,—,1,0,0
+gemma4-26b,reglas,3,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+gemma4-26b,reglas,3,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+gemma4-26b,reglas,3,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+gemma4-26b,reglas,3,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+gemma4-26b,reglas,3,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+gemma4-26b,reglas,3,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+gemma4-26b,reglas,3,moira,diptongo,1,moi-ra,moi,—,1,1,1
+gemma4-26b,reglas,3,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+gemma4-26b,reglas,3,cuidar,diptongo,1,cui-dar,dar,cui,1,1,1
+gemma4-26b,reglas,3,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+gemma4-26b,reglas,3,maestro,hiato,1,ma-es-tro,ma,—,1,0,0
+gemma4-26b,reglas,3,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+gemma4-26b,reglas,3,caos,hiato,1,ca-os,ca,—,1,1,1
+gemma4-26b,reglas,3,audaz,diptongo,1,au-daz,daz,au,1,1,1
+gemma4-26b,reglas,3,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+gemma4-26b,reglas,3,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+gemma4-26b,reglas,3,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+gemma4-26b,reglas,3,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+gemma4-26b,reglas,3,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+gemma4-26b,reglas,3,cierre,diptongo,1,cie-rre,cie,—,1,1,1
+gemma4-26b,reglas,3,piola,diptongo,1,pio-la,pio,—,1,1,1
+gemma4-26b,reglas,3,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+gemma4-26b,reglas,3,boa,hiato,1,bo-a,bo,—,1,1,1
+gemma4-26b,reglas,3,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+gemma4-26b,reglas,3,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+gemma4-26b,reglas,3,guante,diptongo,1,guan-te,guan,—,1,1,1
+gemma4-26b,reglas,3,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+gemma4-26b,reglas,3,ruido,diptongo,1,rui-do,rui,—,1,1,1
+gemma4-26b,reglas,3,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+gemma4-26b,reglas,3,aeropuerto,hiato,1,a-e-ro-pu-er-to,pu,ro,0,0,1
+gemma4-26b,reglas,3,zaino,diptongo,1,zai-no,zai,—,1,1,1
+gemma4-26b,reglas,3,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+gemma4-26b,reglas,3,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+gemma4-26b,reglas,3,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+gemma4-26b,reglas,3,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+gemma4-26b,reglas,3,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+gemma4-26b,reglas,3,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+gemma4-26b,reglas,3,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+gemma4-26b,reglas,3,cierto,diptongo,1,cier-to,cier,—,1,1,1
+gemma4-26b,reglas,3,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+gemma4-26b,reglas,3,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+gemma4-26b,reglas,3,loa,hiato,1,lo-a,lo,—,1,1,1
+gemma4-26b,reglas,3,poema,hiato,1,po-e-ma,e,po,1,1,1
+gemma4-26b,reglas,3,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+gemma4-26b,reglas,3,guapo,diptongo,1,gua-po,gua,—,1,1,1
+gemma4-26b,reglas,3,juego,diptongo,1,jue-go,jue,—,1,1,1
+gemma4-26b,reglas,3,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+gemma4-26b,reglas,3,infructuoso,diptongo,1,in-fruc-tuo-so,tuo,fruc,1,1,1
+gemma4-26b,reglas,3,novia,diptongo,1,no-via,no,—,1,1,1
+gemma4-26b,reglas,3,aula,diptongo,1,au-la,au,—,1,1,1
+gemma4-26b,reglas,3,buey,triptongo,1,buey,buey,—,1,1,1
+gemma4-26b,reglas,3,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+gemma4-26b,reglas,3,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+gemma4-26b,reglas,3,heroico,diptongo,1,he-roi-co,roi,he,1,1,1
+gemma4-26b,reglas,3,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+gemma4-26b,reglas,3,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+gemma4-26b,reglas,3,causa,diptongo,1,cau-sa,cau,—,1,1,1
+gemma4-26b,reglas,3,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+gemma4-26b,reglas,3,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+gemma4-26b,reglas,3,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+gemma4-26b,reglas,3,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+gemma4-26b,reglas,3,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+gemma4-26b,reglas,3,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+gemma4-26b,reglas,3,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+gemma4-26b,reglas,3,jaula,diptongo,1,jau-la,jau,—,1,1,1
+gemma4-26b,reglas,3,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+gemma4-26b,reglas,3,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+gemma4-26b,reglas,3,viento,diptongo,1,vien-to,vien,—,1,1,1
+gemma4-26b,reglas,3,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+gemma4-26b,reglas,3,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+gemma4-26b,reglas,3,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+gemma4-26b,reglas,3,pie,diptongo,1,pie,pie,—,1,1,1
+gemma4-26b,reglas,3,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+gemma4-26b,reglas,3,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+gemma4-26b,reglas,3,feudo,diptongo,1,feu-do,feu,—,1,1,1
+gemma4-26b,reglas,3,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+gemma4-26b,reglas,3,río,hiato acentual,1,rí-o,rí,—,1,1,1
+gemma4-26b,reglas,3,tío,hiato acentual,1,tí-o,tí,—,1,1,1
+gemma4-26b,reglas,3,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+gemma4-26b,reglas,3,premio,diptongo,1,pre-mio,pre,—,1,1,1
+gemma4-26b,reglas,3,reino,diptongo,1,rei-no,rei,—,1,1,1
+gemma4-26b,reglas,3,peine,diptongo,1,pei-ne,pei,—,1,1,1
+gemma4-26b,reglas,3,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+gemma4-26b,reglas,3,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+gemma4-26b,reglas,3,día,hiato acentual,1,dí-a,dí,—,1,1,1
+gemma4-26b,reglas,3,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+gemma4-26b,reglas,3,teatro,hiato,1,te-a-tro,te,—,1,0,0
+gemma4-26b,reglas,3,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+gemma4-26b,reglas,3,serio,diptongo,1,se-rio,se,—,1,1,1
+gemma4-26b,reglas,3,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+gemma4-26b,reglas,3,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+gemma4-26b,reglas,3,creer,hiato,1,cre-er,er,cre,1,1,1
+gemma4-26b,reglas,3,agua,diptongo,1,a-gua,gua,a,1,0,0
+gemma4-26b,reglas,3,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+gemma4-26b,reglas,3,construir,diptongo,1,cons-truir,truir,cons,1,1,1
+gemma4-26b,reglas,3,geografía,hiato acentual,1,ge-o-gra-fí-a,fí,gra,1,1,1
+gemma4-26b,reglas,3,leer,hiato,1,le-er,er,le,1,1,1
+gemma4-26b,reglas,3,zoológico,hiato,1,zo-o-ló-gi-co,ló,o,1,1,1
+gemma4-26b,reglas,3,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+gemma4-26b,reglas,3,prohibir,hiato con h,1,pro-hi-bir,bir,hi,1,1,1
+gemma4-26b,reglas,3,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+gemma4-26b,reglas,3,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+gemma4-26b,reglas,3,ateo,hiato,1,a-te-o,te,a,1,1,1
+gemma4-26b,reglas,3,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+gemma4-26b,reglas,3,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+gemma4-26b,reglas,3,fuego,diptongo,1,fue-go,fue,—,1,1,1
+gemma4-26b,reglas,3,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+gemma4-26b,reglas,3,oasis,hiato,1,o-a-sis,a,o,1,1,1
+gemma4-26b,reglas,3,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+gemma4-26b,reglas,3,puerto,diptongo,1,puer-to,puer,—,1,1,1
+gemma4-26b,reglas,3,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+gemma4-26b,reglas,3,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+gemma4-26b,reglas,3,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+gemma4-26b,reglas,3,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+gemma4-26b,reglas,3,continuo,diptongo,1,con-ti-nuo,nuo,ti,1,0,0
+gemma4-26b,reglas,3,individuo,diptongo,1,in-di-vi-duo,vi,di,1,1,1
+gemma4-26b,reglas,3,huir,diptongo,1,huir,huir,—,1,1,1
+gemma4-26b,reglas,3,fluido,diptongo,1,flui-do,flui,—,1,1,1
+gemma4-26b,reglas,3,coordinar,hiato,1,co-or-di-nar,nar,di,1,1,1
+gemma4-26b,reglas,3,poseer,hiato,1,po-se-er,er,se,1,1,1
+gemma4-26b,reglas,3,cooperar,hiato,1,co-o-pe-rar,rar,pe,1,1,1
+gemma4-26b,reglas,3,estatua,diptongo,1,es-ta-tua,tua,ta,1,0,0
+gemma4-26b,reglas,3,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+gemma4-26b,reglas,3,oblicuo,diptongo,1,ob-li-cuo,cuo,li,0,0,0
+gemma4-26b,reglas,3,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+gemma4-26b,reglas,3,rehusar,hiato con h,1,re-hu-sar,sar,hu,1,1,1
+gemma4-26b,reglas,3,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+gemma4-26b,reglas,3,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+gemma4-26b,reglas,3,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+gemma4-26b,reglas,3,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+gemma4-26b,reglas,3,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+gemma4-26b,reglas,3,hoy,diptongo,1,hoy,hoy,—,1,1,1
+gemma4-26b,reglas,3,idea,hiato,1,i-de-a,de,i,1,1,1
+gemma4-26b,reglas,3,área,hiato,1,á-re-a,á,—,1,1,1
+gemma4-26b,reglas,3,toalla,hiato,1,to-a-lla,a,to,1,1,1
+gemma4-26b,reglas,3,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+gemma4-26b,reglas,3,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+gemma4-26b,reglas,3,cruel,diptongo,1,cruel,cruel,—,1,1,1
+qwen3.8,minima,1,aéreo,hiato,1,aé-reo,ré,a,0,0,1
+qwen3.8,minima,1,aire,diptongo,1,ai-re,ai,—,1,1,1
+qwen3.8,minima,1,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,minima,1,auto,diptongo,1,au-to,au,—,1,1,1
+qwen3.8,minima,1,real,hiato,1,re-al,al,re,1,1,1
+qwen3.8,minima,1,veinte,diptongo,1,vei-n-te,tei,—,0,0,1
+qwen3.8,minima,1,león,hiato,1,le-ón,ón,le,1,1,1
+qwen3.8,minima,1,deuda,diptongo,1,deu-da,deu,—,1,1,1
+qwen3.8,minima,1,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,minima,1,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+qwen3.8,minima,1,diosa,diptongo,1,di-o-sa,o,di,0,0,0
+qwen3.8,minima,1,ciudad,diptongo,1,ciu-dad,ciu,—,1,0,0
+qwen3.8,minima,1,almohada,hiato con h,1,al-mo-ha-da,mo,al,1,0,0
+qwen3.8,minima,1,cohete,hiato con h,1,co-he-te,he,co,1,1,1
+qwen3.8,minima,1,boina,diptongo,1,bo-i-na,bo,—,0,0,1
+qwen3.8,minima,1,suave,diptongo,1,su-a-ve,a,su,0,0,0
+qwen3.8,minima,1,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,minima,1,huida,diptongo,1,hui-da,hui,—,1,1,1
+qwen3.8,minima,1,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+qwen3.8,minima,1,saeta,hiato,1,sa-e-ta,sa,—,1,0,0
+qwen3.8,minima,1,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+qwen3.8,minima,1,aorta,hiato,1,ao-rta,ao,—,0,0,0
+qwen3.8,minima,1,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+qwen3.8,minima,1,fea,hiato,1,fe-a,fe,—,1,1,1
+qwen3.8,minima,1,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,minima,1,reo,hiato,1,reo,reo,—,0,0,1
+qwen3.8,minima,1,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,minima,1,diario,diptongo,1,di-a-rio,di,—,0,0,1
+qwen3.8,minima,1,viola,diptongo,1,vio-la,vio,—,1,1,1
+qwen3.8,minima,1,diurno,diptongo,1,diur-no,diur,—,1,1,1
+qwen3.8,minima,1,proa,hiato,1,pro-a,pro,—,1,1,1
+qwen3.8,minima,1,roedor,hiato,1,ro-e-dor,ro,—,1,0,0
+qwen3.8,minima,1,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,minima,1,cuatro,diptongo,1,cu-a-tro,tro,a,0,0,0
+qwen3.8,minima,1,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,minima,1,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+qwen3.8,minima,1,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+qwen3.8,minima,1,paella,hiato,1,pa-el-la,pa,—,0,0,0
+qwen3.8,minima,1,baile,diptongo,1,bai-le,bai,—,1,1,1
+qwen3.8,minima,1,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,minima,1,cauto,diptongo,1,cau-to,cau,—,1,1,1
+qwen3.8,minima,1,leal,hiato,1,le-al,al,le,1,1,1
+qwen3.8,minima,1,reina,diptongo,1,rei-na,rei,—,1,1,1
+qwen3.8,minima,1,peón,hiato,1,pe-ón,ón,pe,1,1,1
+qwen3.8,minima,1,seudo,diptongo,1,seu-do,seu,—,1,1,1
+qwen3.8,minima,1,viaje,diptongo,1,via-je,via,—,1,1,1
+qwen3.8,minima,1,miedo,diptongo,1,mie-do,mie,—,1,1,1
+qwen3.8,minima,1,rioja,diptongo,1,ri-o-ja,o,ri,0,0,0
+qwen3.8,minima,1,viudo,diptongo,1,vi-u-do,vi,—,0,0,1
+qwen3.8,minima,1,boato,hiato,1,bo-a-to,a,bo,1,1,1
+qwen3.8,minima,1,poeta,hiato,1,po-e-ta,po,—,1,0,0
+qwen3.8,minima,1,troica,diptongo,1,tro-i-ca,tro,—,0,0,1
+qwen3.8,minima,1,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+qwen3.8,minima,1,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+qwen3.8,minima,1,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+qwen3.8,minima,1,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+qwen3.8,minima,1,braile,diptongo,1,brai-le,brai,—,1,1,1
+qwen3.8,minima,1,mahoma,hiato con h,1,mo-ha-ma,ha,mo,0,0,0
+qwen3.8,minima,1,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,minima,1,leandro,hiato,1,le-an-dro,an,le,1,1,1
+qwen3.8,minima,1,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+qwen3.8,minima,1,meollo,hiato,1,me-o-llo,o,me,1,1,1
+qwen3.8,minima,1,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+qwen3.8,minima,1,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+qwen3.8,minima,1,quiero,diptongo,1,quie-ro,ro,quie,1,0,0
+qwen3.8,minima,1,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+qwen3.8,minima,1,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+qwen3.8,minima,1,bohemio,hiato con h,1,bo-he-mi-o,he,bo,0,1,1
+qwen3.8,minima,1,moira,diptongo,1,moi-ra,moi,—,1,1,1
+qwen3.8,minima,1,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+qwen3.8,minima,1,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,minima,1,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+qwen3.8,minima,1,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+qwen3.8,minima,1,aislado,diptongo,1,ai-slado,ai,—,0,0,0
+qwen3.8,minima,1,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,minima,1,audaz,diptongo,1,au-daz,daz,au,1,1,1
+qwen3.8,minima,1,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+qwen3.8,minima,1,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+qwen3.8,minima,1,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+qwen3.8,minima,1,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+qwen3.8,minima,1,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,minima,1,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,minima,1,piola,diptongo,1,pio-la,pio,—,1,1,1
+qwen3.8,minima,1,triunfo,diptongo,1,tri-un-fos,tri,—,0,0,1
+qwen3.8,minima,1,boa,hiato,1,bo-a,bo,—,1,1,1
+qwen3.8,minima,1,enmohecido,hiato con h,1,en-mo-he-ci-do,he,mo,1,0,0
+qwen3.8,minima,1,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,minima,1,guante,diptongo,1,guan-te,guan,—,1,1,1
+qwen3.8,minima,1,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+qwen3.8,minima,1,ruido,diptongo,1,ru-i-do,ru,—,0,0,1
+qwen3.8,minima,1,amortiguo,diptongo,1,a-mor-ti-guo,mor,a,1,0,0
+qwen3.8,minima,1,aeropuerto,hiato,1,a-e-ro-puer-to,ro,e,1,0,0
+qwen3.8,minima,1,zaino,diptongo,1,zai-no,zai,—,1,1,1
+qwen3.8,minima,1,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,minima,1,austral,diptongo,1,aus-tral,aus,—,1,0,0
+qwen3.8,minima,1,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,minima,1,treinta,diptongo,1,trein-ta,trei,—,1,0,1
+qwen3.8,minima,1,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+qwen3.8,minima,1,europa,diptongo,1,eu-ro-pa,ro,eu,1,1,1
+qwen3.8,minima,1,siamesa,diptongo,1,sia-me-sa,sia,—,1,0,0
+qwen3.8,minima,1,cierto,diptongo,1,cier-to,cier,—,1,1,1
+qwen3.8,minima,1,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+qwen3.8,minima,1,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+qwen3.8,minima,1,loa,hiato,1,lo-a,lo,—,1,1,1
+qwen3.8,minima,1,poema,hiato,1,po-e-ma,po,—,1,0,0
+qwen3.8,minima,1,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+qwen3.8,minima,1,guapo,diptongo,1,gu-a-po,gu,—,0,0,1
+qwen3.8,minima,1,juego,diptongo,1,jue-go,jue,—,1,1,1
+qwen3.8,minima,1,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,minima,1,infructuoso,diptongo,1,in-fruc-tuo-so,fruc,in,1,0,0
+qwen3.8,minima,1,novia,diptongo,1,no-via,no,—,1,1,1
+qwen3.8,minima,1,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,minima,1,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,minima,1,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+qwen3.8,minima,1,ahijado,hiato con h,1,a-hi-ja-do,hi,a,1,0,0
+qwen3.8,minima,1,heroico,diptongo,1,he-ro-i-co,ro,he,0,0,1
+qwen3.8,minima,1,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+qwen3.8,minima,1,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+qwen3.8,minima,1,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,minima,1,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+qwen3.8,minima,1,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+qwen3.8,minima,1,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,minima,1,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,minima,1,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,minima,1,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+qwen3.8,minima,1,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+qwen3.8,minima,1,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,minima,1,baúl,hiato acentual,1,bau-úl,úl,bau,0,1,0
+qwen3.8,minima,1,hierro,diptongo,1,hier-ro,hier,—,0,0,1
+qwen3.8,minima,1,viento,diptongo,1,vien-to,vien,—,1,1,1
+qwen3.8,minima,1,claustro,diptongo,1,claus-tro,tro,claus,1,0,0
+qwen3.8,minima,1,oído,hiato acentual,1,oi-do,oi,—,0,0,0
+qwen3.8,minima,1,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+qwen3.8,minima,1,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,minima,1,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,minima,1,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+qwen3.8,minima,1,feudo,diptongo,1,feu-do,feu,—,1,1,1
+qwen3.8,minima,1,europeo,hiato,1,eu-ro-pe-o,ro,eu,1,0,0
+qwen3.8,minima,1,río,hiato acentual,1,río,río,—,0,0,1
+qwen3.8,minima,1,tío,hiato acentual,1,tío,tío,—,0,0,1
+qwen3.8,minima,1,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,minima,1,premio,diptongo,1,pre-mi-o,pre,—,0,1,1
+qwen3.8,minima,1,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,minima,1,peine,diptongo,1,pei-ne,pei,—,1,1,1
+qwen3.8,minima,1,estoico,diptongo,1,es-to-i-co,to,es,0,0,1
+qwen3.8,minima,1,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+qwen3.8,minima,1,día,hiato acentual,1,día,día,—,0,0,1
+qwen3.8,minima,1,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+qwen3.8,minima,1,teatro,hiato,1,te-a-tro,a,te,1,1,1
+qwen3.8,minima,1,idioma,diptongo,1,i-di-o-ma,di,i,0,0,1
+qwen3.8,minima,1,serio,diptongo,1,se-rio,se,—,1,1,1
+qwen3.8,minima,1,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+qwen3.8,minima,1,energía,hiato acentual,1,e-ne-r-gí-a,gí,ne,0,1,0
+qwen3.8,minima,1,creer,hiato,1,cre-er,er,cre,1,1,1
+qwen3.8,minima,1,agua,diptongo,1,a-gua,a,—,1,1,1
+qwen3.8,minima,1,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+qwen3.8,minima,1,construir,diptongo,1,con-strui-r,strui,con,0,0,0
+qwen3.8,minima,1,geografía,hiato acentual,1,geo-gra-fí-a,fí,gra,0,1,1
+qwen3.8,minima,1,leer,hiato,1,le-er,er,le,1,1,1
+qwen3.8,minima,1,zoológico,hiato,1,zoo-ló-gi-co,ló,zoo,0,1,0
+qwen3.8,minima,1,alcohol,hiato con h,1,al-co-hol,co,al,1,0,0
+qwen3.8,minima,1,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,minima,1,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,minima,1,aeronave,hiato,1,a-e-ro-nave,ro,e,0,0,0
+qwen3.8,minima,1,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,minima,1,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+qwen3.8,minima,1,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,minima,1,fuego,diptongo,1,fue-go,fue,—,1,1,1
+qwen3.8,minima,1,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+qwen3.8,minima,1,oasis,hiato,1,o-a-sis,o,—,1,0,0
+qwen3.8,minima,1,puerta,diptongo,1,puer-ta,pue,—,1,0,1
+qwen3.8,minima,1,puerto,diptongo,1,puer-to,pue,—,1,0,1
+qwen3.8,minima,1,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+qwen3.8,minima,1,cuota,diptongo,1,cu-o-ta,o,cu,0,0,0
+qwen3.8,minima,1,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+qwen3.8,minima,1,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+qwen3.8,minima,1,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+qwen3.8,minima,1,individuo,diptongo,1,in-di-viduo,vi,di,0,1,1
+qwen3.8,minima,1,huir,diptongo,1,hu-ir,ir,hu,0,0,0
+qwen3.8,minima,1,fluido,diptongo,1,flu-i-do,flu,—,0,0,1
+qwen3.8,minima,1,coordinar,hiato,1,co-or-di-nar,na,di,1,0,1
+qwen3.8,minima,1,poseer,hiato,1,po-se-er,er,se,1,1,1
+qwen3.8,minima,1,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,minima,1,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,minima,1,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,minima,1,oblicuo,diptongo,1,o-bli-cuo,bli,o,1,1,1
+qwen3.8,minima,1,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+qwen3.8,minima,1,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,minima,1,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+qwen3.8,minima,1,oriundo,diptongo,1,o-ri-un-do,ri,o,0,0,1
+qwen3.8,minima,1,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+qwen3.8,minima,1,paisaje,diptongo,1,pai-sa-je,sai,—,1,0,0
+qwen3.8,minima,1,aceituna,diptongo,1,a-cei-tu-na,ceu,a,1,0,0
+qwen3.8,minima,1,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,minima,1,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,minima,1,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,minima,1,toalla,hiato,1,to-al-la,to,—,0,0,0
+qwen3.8,minima,1,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+qwen3.8,minima,1,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,minima,1,cruel,diptongo,1,cru-el,cru,—,0,0,1
+qwen3.8,minima,2,aéreo,hiato,1,a-é-reo,é,a,0,1,1
+qwen3.8,minima,2,aire,diptongo,1,ai-re,ai,—,1,1,1
+qwen3.8,minima,2,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,minima,2,auto,diptongo,1,au-to,au,—,1,1,1
+qwen3.8,minima,2,real,hiato,1,re-al,al,—,1,1,0
+qwen3.8,minima,2,veinte,diptongo,1,vei-n-te,tei,ve,0,0,0
+qwen3.8,minima,2,león,hiato,1,le-ón,ón,—,1,1,0
+qwen3.8,minima,2,deuda,diptongo,1,deu-da,deu,—,1,1,1
+qwen3.8,minima,2,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,minima,2,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+qwen3.8,minima,2,diosa,diptongo,1,di-o-sa,di,—,0,0,1
+qwen3.8,minima,2,ciudad,diptongo,1,ciu-dad,ciu,—,1,0,0
+qwen3.8,minima,2,almohada,hiato con h,1,al-mo-ha-da,mo,al,1,0,0
+qwen3.8,minima,2,cohete,hiato con h,1,co-he-te,he,co,1,1,1
+qwen3.8,minima,2,boina,diptongo,1,boi-na,boi,—,1,1,1
+qwen3.8,minima,2,suave,diptongo,1,sua-ve,sua,—,1,1,1
+qwen3.8,minima,2,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,minima,2,huida,diptongo,1,hui-da,hui,—,1,1,1
+qwen3.8,minima,2,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+qwen3.8,minima,2,saeta,hiato,1,sae-ta,sae,—,0,0,0
+qwen3.8,minima,2,caimán,diptongo,1,cai-mán,mán,—,1,1,0
+qwen3.8,minima,2,aorta,hiato,1,ao-rta,ao,—,0,0,0
+qwen3.8,minima,2,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+qwen3.8,minima,2,fea,hiato,1,fea,fea,—,0,0,1
+qwen3.8,minima,2,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,minima,2,reo,hiato,1,reo,reo,—,0,0,1
+qwen3.8,minima,2,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,minima,2,diario,diptongo,1,di-a-rio,a,di,0,0,0
+qwen3.8,minima,2,viola,diptongo,1,vi-o-la,la,o,0,0,0
+qwen3.8,minima,2,diurno,diptongo,1,diur-no,no,diur,1,0,0
+qwen3.8,minima,2,proa,hiato,1,pro-a,pro,—,1,1,1
+qwen3.8,minima,2,roedor,hiato,1,roe-dor,roe,—,0,0,0
+qwen3.8,minima,2,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,minima,2,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+qwen3.8,minima,2,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,minima,2,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+qwen3.8,minima,2,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+qwen3.8,minima,2,paella,hiato,1,pa-e-lla,pa,—,1,0,0
+qwen3.8,minima,2,baile,diptongo,1,bai-le,bai,—,1,1,1
+qwen3.8,minima,2,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,minima,2,cauto,diptongo,1,cau-to,cau,—,1,1,1
+qwen3.8,minima,2,leal,hiato,1,le-al,al,—,1,1,0
+qwen3.8,minima,2,reina,diptongo,1,rei-na,rei,—,1,1,1
+qwen3.8,minima,2,peón,hiato,1,pe-ón,ón,—,1,1,0
+qwen3.8,minima,2,seudo,diptongo,1,seu-do,seu,—,1,1,1
+qwen3.8,minima,2,viaje,diptongo,1,via-je,via,—,1,1,1
+qwen3.8,minima,2,miedo,diptongo,1,mien-do,mien,—,0,0,1
+qwen3.8,minima,2,rioja,diptongo,1,ri-o-ja,ri,—,0,0,1
+qwen3.8,minima,2,viudo,diptongo,1,vieu-do,vieu,—,0,0,1
+qwen3.8,minima,2,boato,hiato,1,bo-a-to,a,bo,1,1,1
+qwen3.8,minima,2,poeta,hiato,1,po-e-ta,po,—,1,0,0
+qwen3.8,minima,2,troica,diptongo,1,troi-ca,troi,—,1,1,1
+qwen3.8,minima,2,cuadro,diptongo,1,cu-a-dro,a,cu,0,0,0
+qwen3.8,minima,2,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+qwen3.8,minima,2,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+qwen3.8,minima,2,maestra,hiato,1,ma-es-tra,ma,—,1,0,0
+qwen3.8,minima,2,braile,diptongo,1,brai-le,brai,—,1,1,1
+qwen3.8,minima,2,mahoma,hiato con h,1,mo-ha-ma,ha,mo,0,0,0
+qwen3.8,minima,2,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,minima,2,leandro,hiato,1,le-an-dro,an,le,1,1,1
+qwen3.8,minima,2,habéis,diptongo,1,ha-béis,béis,—,1,1,0
+qwen3.8,minima,2,meollo,hiato,1,me-o-llo,me,—,1,0,0
+qwen3.8,minima,2,rehúsa,hiato con h,1,re-hú-sa,hú,—,1,1,0
+qwen3.8,minima,2,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+qwen3.8,minima,2,quiero,diptongo,1,quie-ro,ro,quie,1,0,0
+qwen3.8,minima,2,camión,diptongo,1,ca-mión,mión,—,1,1,0
+qwen3.8,minima,2,croacia,hiato,1,cro-a-cia,cro,—,1,0,0
+qwen3.8,minima,2,bohemio,hiato con h,1,bo-he-mio,bo,—,1,0,0
+qwen3.8,minima,2,moira,diptongo,1,moi-ra,moi,—,1,1,1
+qwen3.8,minima,2,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+qwen3.8,minima,2,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,minima,2,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+qwen3.8,minima,2,maestro,hiato,1,ma-es-tro,ma,—,1,0,0
+qwen3.8,minima,2,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+qwen3.8,minima,2,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,minima,2,audaz,diptongo,1,au-daz,daz,—,1,1,0
+qwen3.8,minima,2,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+qwen3.8,minima,2,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+qwen3.8,minima,2,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+qwen3.8,minima,2,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+qwen3.8,minima,2,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,minima,2,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,minima,2,piola,diptongo,1,pio-la,pio,—,1,1,1
+qwen3.8,minima,2,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+qwen3.8,minima,2,boa,hiato,1,boa,boa,—,0,0,1
+qwen3.8,minima,2,enmohecido,hiato con h,1,en-mo-he-ci-do,he,mo,1,0,0
+qwen3.8,minima,2,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,minima,2,guante,diptongo,1,guan-te,guan,—,1,1,1
+qwen3.8,minima,2,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+qwen3.8,minima,2,ruido,diptongo,1,rui-do,rui,—,1,1,1
+qwen3.8,minima,2,amortiguo,diptongo,1,a-mor-ti-guo,mor,a,1,0,0
+qwen3.8,minima,2,aeropuerto,hiato,1,a-e-ro-puer-to,pue,ro,1,0,1
+qwen3.8,minima,2,zaino,diptongo,1,zai-no,zai,—,1,1,1
+qwen3.8,minima,2,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,minima,2,austral,diptongo,1,aus-tral,aus,—,1,0,0
+qwen3.8,minima,2,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,minima,2,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+qwen3.8,minima,2,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+qwen3.8,minima,2,europa,diptongo,1,eu-rop-a,rop,eu,0,0,1
+qwen3.8,minima,2,siamesa,diptongo,1,siam-e-sa,siam,—,0,0,0
+qwen3.8,minima,2,cierto,diptongo,1,ciér-to,ciér,—,0,0,1
+qwen3.8,minima,2,silencio,diptongo,1,si-len-cio,si,—,1,0,0
+qwen3.8,minima,2,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+qwen3.8,minima,2,loa,hiato,1,loa,loa,—,0,0,1
+qwen3.8,minima,2,poema,hiato,1,po-e-ma,po,—,1,0,0
+qwen3.8,minima,2,mohín,hiato con h,1,mo-hín,hín,—,1,1,0
+qwen3.8,minima,2,guapo,diptongo,1,gu-a-po,gu,—,0,0,1
+qwen3.8,minima,2,juego,diptongo,1,jue-go,jue,—,1,1,1
+qwen3.8,minima,2,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,minima,2,infructuoso,diptongo,1,in-fruc-tu-o-so,tu,fruc,0,0,1
+qwen3.8,minima,2,novia,diptongo,1,no-via,no,—,1,1,1
+qwen3.8,minima,2,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,minima,2,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,minima,2,país,hiato acentual,1,pa-ís,ís,—,1,1,0
+qwen3.8,minima,2,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+qwen3.8,minima,2,heroico,diptongo,1,he-rói-co,rói,he,0,0,1
+qwen3.8,minima,2,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+qwen3.8,minima,2,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+qwen3.8,minima,2,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,minima,2,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+qwen3.8,minima,2,maíz,hiato acentual,1,ma-íz,íz,—,1,1,0
+qwen3.8,minima,2,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,minima,2,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,minima,2,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,minima,2,raíz,hiato acentual,1,ra-íz,íz,—,1,1,0
+qwen3.8,minima,2,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+qwen3.8,minima,2,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,minima,2,baúl,hiato acentual,1,ba-úl,úl,—,1,1,0
+qwen3.8,minima,2,hierro,diptongo,1,hier-ro,hier,—,0,0,1
+qwen3.8,minima,2,viento,diptongo,1,vien-to,vien,—,1,1,1
+qwen3.8,minima,2,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+qwen3.8,minima,2,oído,hiato acentual,1,oi-do,oi,—,0,0,0
+qwen3.8,minima,2,reír,hiato acentual,1,re-ír,ír,—,1,1,0
+qwen3.8,minima,2,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,minima,2,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,minima,2,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+qwen3.8,minima,2,feudo,diptongo,1,feu-do,feu,—,1,1,1
+qwen3.8,minima,2,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+qwen3.8,minima,2,río,hiato acentual,1,río,río,—,0,0,1
+qwen3.8,minima,2,tío,hiato acentual,1,tío,tío,—,0,0,1
+qwen3.8,minima,2,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,minima,2,premio,diptongo,1,pre-mio,pre,—,1,1,1
+qwen3.8,minima,2,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,minima,2,peine,diptongo,1,pei-ne,pei,—,1,1,1
+qwen3.8,minima,2,estoico,diptongo,1,es-tói-co,tóí,es,0,0,1
+qwen3.8,minima,2,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+qwen3.8,minima,2,día,hiato acentual,1,día,día,—,0,0,1
+qwen3.8,minima,2,poesía,hiato acentual,1,po-e-sía,sía,e,0,0,1
+qwen3.8,minima,2,teatro,hiato,1,tea-tro,tea,—,0,0,0
+qwen3.8,minima,2,idioma,diptongo,1,i-di-o-ma,di,i,0,0,1
+qwen3.8,minima,2,serio,diptongo,1,se-rio,se,—,1,1,1
+qwen3.8,minima,2,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+qwen3.8,minima,2,energía,hiato acentual,1,e-ner-gía,gía,ner,0,0,1
+qwen3.8,minima,2,creer,hiato,1,cre-er,er,—,1,1,0
+qwen3.8,minima,2,agua,diptongo,1,a-gua,a,—,1,1,1
+qwen3.8,minima,2,cuando,diptongo,1,cu-an-do,cu,—,0,0,1
+qwen3.8,minima,2,construir,diptongo,1,con-stru-ir,ir,stru,0,0,0
+qwen3.8,minima,2,geografía,hiato acentual,1,geo-gra-fía,fía,gra,0,0,1
+qwen3.8,minima,2,leer,hiato,1,le-er,er,—,1,1,0
+qwen3.8,minima,2,zoológico,hiato,1,zoo-ló-gi-co,ló,oo,0,1,0
+qwen3.8,minima,2,alcohol,hiato con h,1,al-co-hol,co,al,1,0,0
+qwen3.8,minima,2,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,minima,2,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,minima,2,aeronave,hiato,1,a-e-ro-na-ve,ro,e,1,0,0
+qwen3.8,minima,2,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,minima,2,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+qwen3.8,minima,2,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,minima,2,fuego,diptongo,1,fue-go,fue,—,1,1,1
+qwen3.8,minima,2,abuelo,diptongo,1,a-bue-lo,lo,bue,1,0,0
+qwen3.8,minima,2,oasis,hiato,1,o-a-sis,o,—,1,0,0
+qwen3.8,minima,2,puerta,diptongo,1,pue-rta,pue,—,0,0,1
+qwen3.8,minima,2,puerto,diptongo,1,pue-rto,pue,—,0,0,1
+qwen3.8,minima,2,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+qwen3.8,minima,2,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+qwen3.8,minima,2,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+qwen3.8,minima,2,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+qwen3.8,minima,2,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+qwen3.8,minima,2,individuo,diptongo,1,in-di-vi-du-o,vi,di,0,1,1
+qwen3.8,minima,2,huir,diptongo,1,hu-ir,hu,—,0,0,1
+qwen3.8,minima,2,fluido,diptongo,1,flui-do,flui,—,1,1,1
+qwen3.8,minima,2,coordinar,hiato,1,co-or-di-nar,di,or,1,0,0
+qwen3.8,minima,2,poseer,hiato,1,po-se-er,er,se,1,1,1
+qwen3.8,minima,2,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,minima,2,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,minima,2,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,minima,2,oblicuo,diptongo,1,o-bli-cuo,bli,o,1,1,1
+qwen3.8,minima,2,rehén,hiato con h,1,re-hén,hén,—,1,1,0
+qwen3.8,minima,2,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,minima,2,bahía,hiato con h,1,ba-hía,hía,—,0,0,0
+qwen3.8,minima,2,oriundo,diptongo,1,o-rhun-do,rhun,o,0,0,1
+qwen3.8,minima,2,farmacia,diptongo,1,far-ma-cia,far,—,1,0,0
+qwen3.8,minima,2,paisaje,diptongo,1,pai-sa-je,sai,pai,1,0,1
+qwen3.8,minima,2,aceituna,diptongo,1,a-cei-tu-na,cei,a,1,0,0
+qwen3.8,minima,2,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,minima,2,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,minima,2,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,minima,2,toalla,hiato,1,to-a-lla,to,—,1,0,0
+qwen3.8,minima,2,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+qwen3.8,minima,2,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,minima,2,cruel,diptongo,1,cru-el,cru,—,0,0,1
+qwen3.8,minima,3,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+qwen3.8,minima,3,aire,diptongo,1,ai-re,ai,—,1,1,1
+qwen3.8,minima,3,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,minima,3,auto,diptongo,1,au-to,au,—,1,1,1
+qwen3.8,minima,3,real,hiato,1,re-al,al,re,1,1,1
+qwen3.8,minima,3,veinte,diptongo,1,vei-nte,tei,—,0,0,1
+qwen3.8,minima,3,león,hiato,1,le-ón,ón,le,1,1,1
+qwen3.8,minima,3,deuda,diptongo,1,deu-da,deu,—,1,1,1
+qwen3.8,minima,3,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,minima,3,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+qwen3.8,minima,3,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+qwen3.8,minima,3,ciudad,diptongo,1,ciu-dad,ciu,—,1,0,0
+qwen3.8,minima,3,almohada,hiato con h,1,al-mo-ha-da,mo,al,1,0,0
+qwen3.8,minima,3,cohete,hiato con h,1,co-ho-te,ho,co,0,0,1
+qwen3.8,minima,3,boina,diptongo,1,bo-i-na,i,bo,0,0,0
+qwen3.8,minima,3,suave,diptongo,1,sua-ve,sua,—,1,1,1
+qwen3.8,minima,3,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,minima,3,huida,diptongo,1,hui-da,hui,—,1,1,1
+qwen3.8,minima,3,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+qwen3.8,minima,3,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+qwen3.8,minima,3,caimán,diptongo,1,ca-i-mán,mán,i,0,1,0
+qwen3.8,minima,3,aorta,hiato,1,ao-rt-a,rt,ao,0,0,0
+qwen3.8,minima,3,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+qwen3.8,minima,3,fea,hiato,1,fea,fea,—,0,0,1
+qwen3.8,minima,3,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,minima,3,reo,hiato,1,re-o,re,—,1,1,1
+qwen3.8,minima,3,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,minima,3,diario,diptongo,1,di-a-rio,rio,a,0,0,0
+qwen3.8,minima,3,viola,diptongo,1,vio-la,vio,—,1,1,1
+qwen3.8,minima,3,diurno,diptongo,1,diur-no,diur,—,1,1,1
+qwen3.8,minima,3,proa,hiato,1,pro-a,pro,—,1,1,1
+qwen3.8,minima,3,roedor,hiato,1,ro-e-dor,e,ro,1,0,0
+qwen3.8,minima,3,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,minima,3,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+qwen3.8,minima,3,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,minima,3,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+qwen3.8,minima,3,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+qwen3.8,minima,3,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+qwen3.8,minima,3,baile,diptongo,1,bai-le,bai,—,1,1,1
+qwen3.8,minima,3,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,minima,3,cauto,diptongo,1,cau-to,cau,—,1,1,1
+qwen3.8,minima,3,leal,hiato,1,le-al,al,le,1,1,1
+qwen3.8,minima,3,reina,diptongo,1,rei-na,rei,—,1,1,1
+qwen3.8,minima,3,peón,hiato,1,pe-ón,ón,pe,1,1,1
+qwen3.8,minima,3,seudo,diptongo,1,seu-do,seu,—,1,1,1
+qwen3.8,minima,3,viaje,diptongo,1,via-je,via,—,1,1,1
+qwen3.8,minima,3,miedo,diptongo,1,miedo,miedo,—,0,0,1
+qwen3.8,minima,3,rioja,diptongo,1,ri-o-ja,o,ri,0,0,0
+qwen3.8,minima,3,viudo,diptongo,1,viu-do,viu,—,1,1,1
+qwen3.8,minima,3,boato,hiato,1,boa-to,boa,—,0,0,0
+qwen3.8,minima,3,poeta,hiato,1,po-e-ta,e,po,1,1,1
+qwen3.8,minima,3,troica,diptongo,1,troid-ca,troid,—,0,0,1
+qwen3.8,minima,3,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+qwen3.8,minima,3,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+qwen3.8,minima,3,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+qwen3.8,minima,3,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+qwen3.8,minima,3,braile,diptongo,1,brai-le,brai,—,1,1,1
+qwen3.8,minima,3,mahoma,hiato con h,1,mo-ha-ma,ha,mo,0,0,0
+qwen3.8,minima,3,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,minima,3,leandro,hiato,1,le-an-dro,an,le,1,1,1
+qwen3.8,minima,3,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+qwen3.8,minima,3,meollo,hiato,1,me-o-llo,o,me,1,1,1
+qwen3.8,minima,3,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+qwen3.8,minima,3,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+qwen3.8,minima,3,quiero,diptongo,1,quie-ro,ro,quie,1,0,0
+qwen3.8,minima,3,camión,diptongo,1,ca-mi-ón,ón,mi,0,0,0
+qwen3.8,minima,3,croacia,hiato,1,cro-a-cia,cia,a,1,0,0
+qwen3.8,minima,3,bohemio,hiato con h,1,bo-he-mi-o,mi,he,0,0,0
+qwen3.8,minima,3,moira,diptongo,1,moi-ra,moi,—,1,1,1
+qwen3.8,minima,3,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+qwen3.8,minima,3,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,minima,3,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+qwen3.8,minima,3,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+qwen3.8,minima,3,aislado,diptongo,1,a-isl-a-do,a,isl,0,0,0
+qwen3.8,minima,3,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,minima,3,audaz,diptongo,1,au-daz,daz,au,1,1,1
+qwen3.8,minima,3,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+qwen3.8,minima,3,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+qwen3.8,minima,3,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+qwen3.8,minima,3,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+qwen3.8,minima,3,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,minima,3,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,minima,3,piola,diptongo,1,pi-o-la,o,pi,0,0,0
+qwen3.8,minima,3,triunfo,diptongo,1,trium-fos,trium,—,0,0,1
+qwen3.8,minima,3,boa,hiato,1,boa,boa,—,0,0,1
+qwen3.8,minima,3,enmohecido,hiato con h,1,en-mo-he-ci-do,he,mo,1,0,0
+qwen3.8,minima,3,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,minima,3,guante,diptongo,1,guan-te,guan,—,1,1,1
+qwen3.8,minima,3,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+qwen3.8,minima,3,ruido,diptongo,1,rui-do,rui,—,1,1,1
+qwen3.8,minima,3,amortiguo,diptongo,1,a-mor-ti-guo,mor,a,1,0,0
+qwen3.8,minima,3,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+qwen3.8,minima,3,zaino,diptongo,1,za-i-no,i,za,0,0,0
+qwen3.8,minima,3,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,minima,3,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+qwen3.8,minima,3,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,minima,3,treinta,diptongo,1,trei-nta,trei,—,0,0,1
+qwen3.8,minima,3,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+qwen3.8,minima,3,europa,diptongo,1,eu-ro-pa,eu,—,1,0,0
+qwen3.8,minima,3,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+qwen3.8,minima,3,cierto,diptongo,1,ci-er-to,er,ci,0,0,0
+qwen3.8,minima,3,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+qwen3.8,minima,3,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+qwen3.8,minima,3,loa,hiato,1,lo-a,lo,—,1,1,1
+qwen3.8,minima,3,poema,hiato,1,po-e-ma,e,po,1,1,1
+qwen3.8,minima,3,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+qwen3.8,minima,3,guapo,diptongo,1,guapo,guapo,—,0,0,1
+qwen3.8,minima,3,juego,diptongo,1,jue-go,jue,—,1,1,1
+qwen3.8,minima,3,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,minima,3,infructuoso,diptongo,1,in-fruc-tuo-so,cua, fruc,1,0,1
+qwen3.8,minima,3,novia,diptongo,1,no-via,no,—,1,1,1
+qwen3.8,minima,3,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,minima,3,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,minima,3,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+qwen3.8,minima,3,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+qwen3.8,minima,3,heroico,diptongo,1,he-ro-i-co,ro,he,0,0,1
+qwen3.8,minima,3,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+qwen3.8,minima,3,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+qwen3.8,minima,3,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,minima,3,estudiéis,triptongo,1,es-tu-di-éis,éis,di,0,0,0
+qwen3.8,minima,3,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+qwen3.8,minima,3,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,minima,3,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,minima,3,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,minima,3,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+qwen3.8,minima,3,tiempo,diptongo,1,tien-po,tien,—,0,0,1
+qwen3.8,minima,3,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,minima,3,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+qwen3.8,minima,3,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+qwen3.8,minima,3,viento,diptongo,1,vien-to,vien,—,1,1,1
+qwen3.8,minima,3,claustro,diptongo,1,claus-tro,claus,—,1,1,1
+qwen3.8,minima,3,oído,hiato acentual,1,oi-í-do,í,oi,0,1,0
+qwen3.8,minima,3,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+qwen3.8,minima,3,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,minima,3,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,minima,3,neutro,diptongo,1,nue-tro,nue,—,0,0,1
+qwen3.8,minima,3,feudo,diptongo,1,feudo,feudo,—,0,0,1
+qwen3.8,minima,3,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+qwen3.8,minima,3,río,hiato acentual,1,río,río,—,0,0,1
+qwen3.8,minima,3,tío,hiato acentual,1,tío,tío,—,0,0,1
+qwen3.8,minima,3,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,minima,3,premio,diptongo,1,pre-mio,pre,—,1,1,1
+qwen3.8,minima,3,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,minima,3,peine,diptongo,1,pei-ne,pei,—,1,1,1
+qwen3.8,minima,3,estoico,diptongo,1,es-to-i-co,to,es,0,0,1
+qwen3.8,minima,3,búho,hiato con h,1,bú-ho,bu,—,1,0,1
+qwen3.8,minima,3,día,hiato acentual,1,día,día,—,0,0,1
+qwen3.8,minima,3,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+qwen3.8,minima,3,teatro,hiato,1,te-a-tro,a,te,1,1,1
+qwen3.8,minima,3,idioma,diptongo,1,i-di-o-ma,di,i,0,0,1
+qwen3.8,minima,3,serio,diptongo,1,se-rio,rio,se,1,0,0
+qwen3.8,minima,3,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+qwen3.8,minima,3,energía,hiato acentual,1,e-nér-gi-a,ner,e,0,0,0
+qwen3.8,minima,3,creer,hiato,1,cre-er,er,cre,1,1,1
+qwen3.8,minima,3,agua,diptongo,1,a-gua,agua,—,1,0,1
+qwen3.8,minima,3,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+qwen3.8,minima,3,construir,diptongo,1,con-strui-r,strui,con,0,0,0
+qwen3.8,minima,3,geografía,hiato acentual,1,geo-gra-fía,fía,gra,0,0,1
+qwen3.8,minima,3,leer,hiato,1,le-er,er,le,1,1,1
+qwen3.8,minima,3,zoológico,hiato,1,zoo-ló-gi-co,ló,zoo,0,1,0
+qwen3.8,minima,3,alcohol,hiato con h,1,al-co-hol,co,al,1,0,0
+qwen3.8,minima,3,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,minima,3,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,minima,3,aeronave,hiato,1,a-e-ro-na-ve,ro,e,1,0,0
+qwen3.8,minima,3,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,minima,3,héroe,hiato,1,hé-ro-e,he,—,1,0,1
+qwen3.8,minima,3,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,minima,3,fuego,diptongo,1,fue-go,fue,—,1,1,1
+qwen3.8,minima,3,abuelo,diptongo,1,a-bue-lo,lo,bue,1,0,0
+qwen3.8,minima,3,oasis,hiato,1,o-a-sis,a,o,1,1,1
+qwen3.8,minima,3,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+qwen3.8,minima,3,puerto,diptongo,1,puer-to,puer,—,1,1,1
+qwen3.8,minima,3,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+qwen3.8,minima,3,cuota,diptongo,1,cua-ta,cua,—,0,0,1
+qwen3.8,minima,3,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+qwen3.8,minima,3,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+qwen3.8,minima,3,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+qwen3.8,minima,3,individuo,diptongo,1,in-di-viduo,vi,di,0,1,1
+qwen3.8,minima,3,huir,diptongo,1,hu-ir,ir,hu,0,0,0
+qwen3.8,minima,3,fluido,diptongo,1,flui-do,flui,—,1,1,1
+qwen3.8,minima,3,coordinar,hiato,1,co-or-di-nar,di,or,1,0,0
+qwen3.8,minima,3,poseer,hiato,1,po-se-er,er,se,1,1,1
+qwen3.8,minima,3,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,minima,3,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,minima,3,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,minima,3,oblicuo,diptongo,1,o-bli-cuo,cua,bli,1,0,0
+qwen3.8,minima,3,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+qwen3.8,minima,3,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,minima,3,bahía,hiato con h,1,ba-hía,hía,ba,0,0,1
+qwen3.8,minima,3,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+qwen3.8,minima,3,farmacia,diptongo,1,far-ma-cia,far,—,1,0,0
+qwen3.8,minima,3,paisaje,diptongo,1,pai-sa-je,pai,—,1,0,0
+qwen3.8,minima,3,aceituna,diptongo,1,a-cei-tu-na,cei,a,1,0,0
+qwen3.8,minima,3,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,minima,3,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,minima,3,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,minima,3,toalla,hiato,1,to-a-lla,a,to,1,1,1
+qwen3.8,minima,3,egoísta,hiato acentual,1,e-gois-ta,gois,e,0,0,0
+qwen3.8,minima,3,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,minima,3,cruel,diptongo,1,cru-el,el,cru,0,0,0
+qwen3.8,reglas,1,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+qwen3.8,reglas,1,aire,diptongo,1,ai-re,re,ai,1,0,0
+qwen3.8,reglas,1,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,reglas,1,auto,diptongo,1,au-to,to,au,1,0,0
+qwen3.8,reglas,1,real,hiato,1,re-al,re,—,1,0,0
+qwen3.8,reglas,1,veinte,diptongo,1,vei-n-te,n,vei,0,0,0
+qwen3.8,reglas,1,león,hiato,1,le-ón,ón,le,1,1,1
+qwen3.8,reglas,1,deuda,diptongo,1,deu-da,da,deu,1,0,0
+qwen3.8,reglas,1,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,reglas,1,hielo,diptongo,1,hie-lo,lo,hie,1,0,0
+qwen3.8,reglas,1,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+qwen3.8,reglas,1,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+qwen3.8,reglas,1,almohada,hiato con h,1,al-mo-ha-da,mo,al,1,0,0
+qwen3.8,reglas,1,cohete,hiato con h,1,co-he-te,co,—,1,0,0
+qwen3.8,reglas,1,boina,diptongo,1,bo-i-na,i,bo,0,0,0
+qwen3.8,reglas,1,suave,diptongo,1,su-a-ve,ve,a,0,0,0
+qwen3.8,reglas,1,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,reglas,1,huida,diptongo,1,hui-da,da,hui,1,0,0
+qwen3.8,reglas,1,acuoso,diptongo,0,,,,0,0,0
+qwen3.8,reglas,1,saeta,hiato,1,se-ta,se,—,0,0,0
+qwen3.8,reglas,1,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+qwen3.8,reglas,1,aorta,hiato,1,ao-rta,rt,ao,0,0,0
+qwen3.8,reglas,1,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+qwen3.8,reglas,1,fea,hiato,1,fea,fea,—,0,0,1
+qwen3.8,reglas,1,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,reglas,1,reo,hiato,1,re-o,re,—,1,1,1
+qwen3.8,reglas,1,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,reglas,1,diario,diptongo,1,di-a-rio,a,di,0,0,0
+qwen3.8,reglas,1,viola,diptongo,1,vi-o-la,vi,—,0,0,1
+qwen3.8,reglas,1,diurno,diptongo,1,diur-no,diur,—,1,1,1
+qwen3.8,reglas,1,proa,hiato,1,pro-a,a,pro,1,0,0
+qwen3.8,reglas,1,roedor,hiato,1,roe-dor,roe,—,0,0,0
+qwen3.8,reglas,1,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,reglas,1,cuatro,diptongo,1,cu-a-tro,a,cu,0,0,0
+qwen3.8,reglas,1,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,reglas,1,buitre,diptongo,1,bui-tre,tre,bui,1,0,0
+qwen3.8,reglas,1,ambiguo,diptongo,1,am-bi-guo,guo,bi,1,0,0
+qwen3.8,reglas,1,paella,hiato,1,pa-e-lla,e,pa,1,1,1
+qwen3.8,reglas,1,baile,diptongo,1,bai-le,bai,—,1,1,1
+qwen3.8,reglas,1,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,reglas,1,cauto,diptongo,1,cau-to,to,cau,1,0,0
+qwen3.8,reglas,1,leal,hiato,1,le-al,le,—,1,0,0
+qwen3.8,reglas,1,reina,diptongo,1,rei-na,na,rei,1,0,0
+qwen3.8,reglas,1,peón,hiato,1,pe-ón,ón,pe,1,1,1
+qwen3.8,reglas,1,seudo,diptongo,1,seu-do,do,seu,1,0,0
+qwen3.8,reglas,1,viaje,diptongo,1,via-je,via,—,1,1,1
+qwen3.8,reglas,1,miedo,diptongo,1,mie-do,mie,—,1,1,1
+qwen3.8,reglas,1,rioja,diptongo,1,ri-o-ja,o,ri,0,0,0
+qwen3.8,reglas,1,viudo,diptongo,1,vi-u-do,u,vi,0,0,0
+qwen3.8,reglas,1,boato,hiato,1,bo-a-to,to,a,1,0,0
+qwen3.8,reglas,1,poeta,hiato,1,po-e-ta,ta,e,1,0,0
+qwen3.8,reglas,1,troica,diptongo,1,tro-i-ca,ca,i,0,0,0
+qwen3.8,reglas,1,cuadro,diptongo,1,cua-dro,dro,cua,1,0,0
+qwen3.8,reglas,1,nuevo,diptongo,1,nue-vo,vo,nue,1,0,0
+qwen3.8,reglas,1,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+qwen3.8,reglas,1,maestra,hiato,1,ma-es-tra,es,ma,1,1,1
+qwen3.8,reglas,1,braile,diptongo,1,brai-le,raile,—,1,0,1
+qwen3.8,reglas,1,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+qwen3.8,reglas,1,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,reglas,1,leandro,hiato,1,le-an-dro,an,le,1,1,1
+qwen3.8,reglas,1,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+qwen3.8,reglas,1,meollo,hiato,1,me-o-ll,o,me,0,1,1
+qwen3.8,reglas,1,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+qwen3.8,reglas,1,diamante,diptongo,1,di-a-man-te,man,a,0,1,0
+qwen3.8,reglas,1,quiero,diptongo,1,quie-ro,ro,quie,1,0,0
+qwen3.8,reglas,1,camión,diptongo,1,ca-mi-ón,ón,mi,0,0,0
+qwen3.8,reglas,1,croacia,hiato,1,cro-a-cia,cia,a,1,0,0
+qwen3.8,reglas,1,bohemio,hiato con h,1,bo-he-mio,mio,he,1,0,0
+qwen3.8,reglas,1,moira,diptongo,1,moi-ra,ra,moi,1,0,0
+qwen3.8,reglas,1,huevo,diptongo,1,hue-vo,vo,hue,1,0,0
+qwen3.8,reglas,1,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,reglas,1,antiguo,diptongo,1,an-ti-guo,guo,ti,1,0,0
+qwen3.8,reglas,1,maestro,hiato,1,ma-es-tro,es,ma,1,1,1
+qwen3.8,reglas,1,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+qwen3.8,reglas,1,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,reglas,1,audaz,diptongo,1,au-daz,au,—,1,0,0
+qwen3.8,reglas,1,peaje,hiato,1,pe-a-je,je,a,1,0,0
+qwen3.8,reglas,1,aceite,diptongo,1,a-cei-te,te,cei,1,0,0
+qwen3.8,reglas,1,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+qwen3.8,reglas,1,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+qwen3.8,reglas,1,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,reglas,1,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,reglas,1,piola,diptongo,1,pio-la,pio,—,1,1,1
+qwen3.8,reglas,1,triunfo,diptongo,1,tri-un-fro,un,tri,0,0,0
+qwen3.8,reglas,1,boa,hiato,1,bo-a,a,bo,1,0,0
+qwen3.8,reglas,1,enmohecido,hiato con h,1,en-mo-he-ci-do,he,mo,1,0,0
+qwen3.8,reglas,1,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,reglas,1,guante,diptongo,1,guan-te,gu,—,1,0,1
+qwen3.8,reglas,1,abuela,diptongo,1,a-bue-la,la,bue,1,0,0
+qwen3.8,reglas,1,ruido,diptongo,1,rui-do,rui,—,1,1,1
+qwen3.8,reglas,1,amortiguo,diptongo,1,a-morti-guo,guo,rti,0,0,0
+qwen3.8,reglas,1,aeropuerto,hiato,1,a-e-ro-puer-to,to,puer,1,0,0
+qwen3.8,reglas,1,zaino,diptongo,1,za-i-no,i,za,0,0,0
+qwen3.8,reglas,1,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,reglas,1,austral,diptongo,1,aus-tral,aus,—,1,0,0
+qwen3.8,reglas,1,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,reglas,1,treinta,diptongo,1,trein-ta,trein,—,1,1,1
+qwen3.8,reglas,1,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+qwen3.8,reglas,1,europa,diptongo,1,eu-ro-pa,ro,eu,1,1,1
+qwen3.8,reglas,1,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+qwen3.8,reglas,1,cierto,diptongo,1,cier-to,cier,—,1,1,1
+qwen3.8,reglas,1,silencio,diptongo,1,si-len-cio,le,si,1,0,1
+qwen3.8,reglas,1,diurético,diptongo,1,diu-ré-ti-co,ré,diu,1,1,1
+qwen3.8,reglas,1,loa,hiato,1,lo-a,a,lo,1,0,0
+qwen3.8,reglas,1,poema,hiato,1,po-e-ma,e,po,1,1,1
+qwen3.8,reglas,1,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+qwen3.8,reglas,1,guapo,diptongo,1,gu-a-po,a,gu,0,0,0
+qwen3.8,reglas,1,juego,diptongo,1,jue-go,go,jue,1,0,0
+qwen3.8,reglas,1,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,reglas,1,infructuoso,diptongo,1,in-fruc-tu-o-so,fruc,in,0,0,0
+qwen3.8,reglas,1,novia,diptongo,1,no-via,via,no,1,0,0
+qwen3.8,reglas,1,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,reglas,1,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,reglas,1,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+qwen3.8,reglas,1,ahijado,hiato con h,1,a-hi-ja-do,hi,a,1,0,0
+qwen3.8,reglas,1,heroico,diptongo,1,he-rói-co,rói,he,0,0,1
+qwen3.8,reglas,1,jesuita,diptongo,1,jesui-ta,ta,jesui,0,0,0
+qwen3.8,reglas,1,rabia,diptongo,1,ra-bia,bia,ra,1,0,0
+qwen3.8,reglas,1,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,reglas,1,estudiéis,triptongo,1,es-tu-di-éis,éis,di,0,0,0
+qwen3.8,reglas,1,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+qwen3.8,reglas,1,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,reglas,1,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,reglas,1,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,reglas,1,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+qwen3.8,reglas,1,tiempo,diptongo,1,tiem-po,po,tiem,1,0,0
+qwen3.8,reglas,1,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,reglas,1,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+qwen3.8,reglas,1,hierro,diptongo,1,hie-rro,hie,—,1,1,1
+qwen3.8,reglas,1,viento,diptongo,1,vien-to,vien,—,1,1,1
+qwen3.8,reglas,1,claustro,diptongo,1,clau-stro,stro,clau,0,0,0
+qwen3.8,reglas,1,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+qwen3.8,reglas,1,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+qwen3.8,reglas,1,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,reglas,1,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,reglas,1,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+qwen3.8,reglas,1,feudo,diptongo,1,feudo,feudo,—,0,0,1
+qwen3.8,reglas,1,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+qwen3.8,reglas,1,río,hiato acentual,1,río,río,—,0,0,1
+qwen3.8,reglas,1,tío,hiato acentual,1,tío,tío,—,0,0,1
+qwen3.8,reglas,1,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,reglas,1,premio,diptongo,1,pre-mio,mio,pre,1,0,0
+qwen3.8,reglas,1,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,reglas,1,peine,diptongo,1,pei-ne,pei,—,1,1,1
+qwen3.8,reglas,1,estoico,diptongo,1,es-tói-co,tóico,es,0,0,1
+qwen3.8,reglas,1,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+qwen3.8,reglas,1,día,hiato acentual,1,día,día,—,0,0,1
+qwen3.8,reglas,1,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+qwen3.8,reglas,1,teatro,hiato,1,tea-tro,te,—,0,0,0
+qwen3.8,reglas,1,idioma,diptongo,1,i-dio-ma,dio,i,1,1,1
+qwen3.8,reglas,1,serio,diptongo,1,se-rio,se,—,1,1,1
+qwen3.8,reglas,1,lluvia,diptongo,1,llu-via,via,llu,1,0,0
+qwen3.8,reglas,1,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+qwen3.8,reglas,1,creer,hiato,1,cre-er,er,cre,1,1,1
+qwen3.8,reglas,1,agua,diptongo,1,a-gua,gua,a,1,0,0
+qwen3.8,reglas,1,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+qwen3.8,reglas,1,construir,diptongo,1,cons-trui-r,r,trui,0,0,0
+qwen3.8,reglas,1,geografía,hiato acentual,1,geo-gra-fí-a,fí,gra,0,1,1
+qwen3.8,reglas,1,leer,hiato,1,le-er,er,le,1,1,1
+qwen3.8,reglas,1,zoológico,hiato,1,zoo-ló-gi-co,ló,zoo,0,1,0
+qwen3.8,reglas,1,alcohol,hiato con h,1,al-co-hol,co,al,1,0,0
+qwen3.8,reglas,1,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,reglas,1,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,reglas,1,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+qwen3.8,reglas,1,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,reglas,1,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+qwen3.8,reglas,1,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,reglas,1,fuego,diptongo,1,fue-go,go,fue,1,0,0
+qwen3.8,reglas,1,abuelo,diptongo,1,a-bue-lo,lo,bue,1,0,0
+qwen3.8,reglas,1,oasis,hiato,1,o-a-sis,a,o,1,1,1
+qwen3.8,reglas,1,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+qwen3.8,reglas,1,puerto,diptongo,1,puer-to,puer,—,1,1,1
+qwen3.8,reglas,1,fuente,diptongo,1,fuen-te,te,fuen,1,0,0
+qwen3.8,reglas,1,cuota,diptongo,1,cu-o-ta,o,cu,0,0,0
+qwen3.8,reglas,1,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+qwen3.8,reglas,1,cuerpo,diptongo,1,cuer-po,po,cuer,1,0,0
+qwen3.8,reglas,1,continuo,diptongo,1,con-ti-nuo,ti,n,1,1,0
+qwen3.8,reglas,1,individuo,diptongo,1,in-di-vi-du-o,du,vi,0,0,0
+qwen3.8,reglas,1,huir,diptongo,1,hu-ir,ir,hu,0,0,0
+qwen3.8,reglas,1,fluido,diptongo,1,flui-do,flui,—,1,1,1
+qwen3.8,reglas,1,coordinar,hiato,1,co-or-di-nar,di,or,1,0,0
+qwen3.8,reglas,1,poseer,hiato,1,po-se-er,se,po,1,0,0
+qwen3.8,reglas,1,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,reglas,1,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,reglas,1,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,reglas,1,oblicuo,diptongo,1,o-bli-cuo,cuo,bli,1,0,0
+qwen3.8,reglas,1,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+qwen3.8,reglas,1,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,reglas,1,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+qwen3.8,reglas,1,oriundo,diptongo,1,o-ri-un-do,un,ri,0,0,0
+qwen3.8,reglas,1,farmacia,diptongo,1,far-ma-cia,cia,ma,1,0,0
+qwen3.8,reglas,1,paisaje,diptongo,1,pai-sa-je,sa,pai,1,1,1
+qwen3.8,reglas,1,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+qwen3.8,reglas,1,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,reglas,1,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,reglas,1,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,reglas,1,toalla,hiato,1,to-a-lla,a,to,1,1,1
+qwen3.8,reglas,1,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+qwen3.8,reglas,1,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,reglas,1,cruel,diptongo,1,cru-el,el,cru,0,0,0
+qwen3.8,reglas,2,aéreo,hiato,1,a-é-re-o,é,a,1,1,1
+qwen3.8,reglas,2,aire,diptongo,1,ai-re,ai,—,1,1,1
+qwen3.8,reglas,2,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,reglas,2,auto,diptongo,1,au-to,au,—,1,1,1
+qwen3.8,reglas,2,real,hiato,1,re-al,al,re,1,1,1
+qwen3.8,reglas,2,veinte,diptongo,1,vei-n-te,te,n,0,0,0
+qwen3.8,reglas,2,león,hiato,1,le-ón,ón,le,1,1,1
+qwen3.8,reglas,2,deuda,diptongo,1,deu-da,deu,—,1,1,1
+qwen3.8,reglas,2,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,reglas,2,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+qwen3.8,reglas,2,diosa,diptongo,1,di-o-sa,o,di,0,0,0
+qwen3.8,reglas,2,ciudad,diptongo,1,ciu-dad,dad,ciu,1,1,1
+qwen3.8,reglas,2,almohada,hiato con h,1,al-mo-ha-da,ha,mo,1,1,1
+qwen3.8,reglas,2,cohete,hiato con h,1,co-ho-te,ho,co,0,0,1
+qwen3.8,reglas,2,boina,diptongo,1,boi-na,boi,—,1,1,1
+qwen3.8,reglas,2,suave,diptongo,1,sau-ve,ve,sau,0,0,0
+qwen3.8,reglas,2,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,reglas,2,huida,diptongo,1,hui-da,hui,—,1,1,1
+qwen3.8,reglas,2,acuoso,diptongo,0,,,,0,0,0
+qwen3.8,reglas,2,saeta,hiato,1,sa-e-ta,e,sa,1,1,1
+qwen3.8,reglas,2,caimán,diptongo,1,cai-mán,mán,cai,1,1,1
+qwen3.8,reglas,2,aorta,hiato,1,ao-r-ta,r,ao,0,0,0
+qwen3.8,reglas,2,ausente,diptongo,1,aus-en-te,te,en,0,0,0
+qwen3.8,reglas,2,fea,hiato,1,fe-a,fe,—,1,1,1
+qwen3.8,reglas,2,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,reglas,2,reo,hiato,1,re-o,re,—,1,1,1
+qwen3.8,reglas,2,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,reglas,2,diario,diptongo,1,dia-rio,dia,—,1,1,1
+qwen3.8,reglas,2,viola,diptongo,1,vi-o-la,o,vi,0,0,0
+qwen3.8,reglas,2,diurno,diptongo,1,diur-no,diur,—,1,1,1
+qwen3.8,reglas,2,proa,hiato,1,pro-a,pro,—,1,1,1
+qwen3.8,reglas,2,roedor,hiato,1,ro-e-dor,dor,e,1,1,1
+qwen3.8,reglas,2,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,reglas,2,cuatro,diptongo,1,cua-tro,tro,cua,1,0,0
+qwen3.8,reglas,2,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,reglas,2,buitre,diptongo,1,bui-tre,tre,bui,1,0,0
+qwen3.8,reglas,2,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+qwen3.8,reglas,2,paella,hiato,1,pe-a-lla,a,pe,0,0,0
+qwen3.8,reglas,2,baile,diptongo,1,bai-le,le,bai,1,0,0
+qwen3.8,reglas,2,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,reglas,2,cauto,diptongo,1,cau-to,cau,—,1,1,1
+qwen3.8,reglas,2,leal,hiato,1,le-al,al,le,1,1,1
+qwen3.8,reglas,2,reina,diptongo,1,rei-na,rei,—,1,1,1
+qwen3.8,reglas,2,peón,hiato,1,pe-ón,ón,pe,1,1,1
+qwen3.8,reglas,2,seudo,diptongo,1,seud-o,seud,—,0,0,1
+qwen3.8,reglas,2,viaje,diptongo,1,via-je,je,via,1,0,0
+qwen3.8,reglas,2,miedo,diptongo,1,mie-do,mie,—,1,1,1
+qwen3.8,reglas,2,rioja,diptongo,1,ri-o-ja,o,ri,0,0,0
+qwen3.8,reglas,2,viudo,diptongo,1,vi-u-do,u,vi,0,0,0
+qwen3.8,reglas,2,boato,hiato,1,bo-a-to,a,bo,1,1,1
+qwen3.8,reglas,2,poeta,hiato,1,po-e-ta,e,po,1,1,1
+qwen3.8,reglas,2,troica,diptongo,1,troi-ca,troi,—,1,1,1
+qwen3.8,reglas,2,cuadro,diptongo,1,cua-dro,dro,cua,1,0,0
+qwen3.8,reglas,2,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+qwen3.8,reglas,2,duodeno,diptongo,1,duo-de-no,de,duo,1,1,1
+qwen3.8,reglas,2,maestra,hiato,1,maes-tra,maes,—,0,0,0
+qwen3.8,reglas,2,braile,diptongo,1,brai-le,le,brai,1,0,0
+qwen3.8,reglas,2,mahoma,hiato con h,1,mo-ha-ma,ha,mo,0,0,0
+qwen3.8,reglas,2,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,reglas,2,leandro,hiato,1,lean-dro,lean,—,0,0,0
+qwen3.8,reglas,2,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+qwen3.8,reglas,2,meollo,hiato,1,me-ol-lo,lo,ol,0,0,0
+qwen3.8,reglas,2,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+qwen3.8,reglas,2,diamante,diptongo,1,dia-man-te,te,man,1,0,0
+qwen3.8,reglas,2,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+qwen3.8,reglas,2,camión,diptongo,1,ca-mi-ón,ón,mi,0,0,0
+qwen3.8,reglas,2,croacia,hiato,1,cro-a-cia,a,cro,1,1,1
+qwen3.8,reglas,2,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+qwen3.8,reglas,2,moira,diptongo,1,moi-ra,moi,—,1,1,1
+qwen3.8,reglas,2,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+qwen3.8,reglas,2,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,reglas,2,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+qwen3.8,reglas,2,maestro,hiato,1,maes-tro,tro,maes,0,0,0
+qwen3.8,reglas,2,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+qwen3.8,reglas,2,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,reglas,2,audaz,diptongo,1,au-daz,daz,au,1,1,1
+qwen3.8,reglas,2,peaje,hiato,1,pea-je,je,pea,0,0,0
+qwen3.8,reglas,2,aceite,diptongo,1,a-cei-te,te,cei,1,0,0
+qwen3.8,reglas,2,leopardo,hiato,1,leo-par-do,par,leo,0,1,0
+qwen3.8,reglas,2,neurona,diptongo,1,neu-ro-na,ro,neu,1,1,1
+qwen3.8,reglas,2,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,reglas,2,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,reglas,2,piola,diptongo,1,pio-la,pio,—,1,1,1
+qwen3.8,reglas,2,triunfo,diptongo,1,triun-flo,flo,triun,0,0,0
+qwen3.8,reglas,2,boa,hiato,1,bo-a,bo,—,1,1,1
+qwen3.8,reglas,2,enmohecido,hiato con h,1,en-mo-he-ci-do,ci,he,1,1,1
+qwen3.8,reglas,2,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,reglas,2,guante,diptongo,1,guan-te,te,guan,1,0,0
+qwen3.8,reglas,2,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+qwen3.8,reglas,2,ruido,diptongo,1,ru-i-do,i,ru,0,0,0
+qwen3.8,reglas,2,amortiguo,diptongo,1,a-mor-ti-guo,ti,mor,1,1,1
+qwen3.8,reglas,2,aeropuerto,hiato,1,a-e-ro-puer-to,to,puer,1,0,0
+qwen3.8,reglas,2,zaino,diptongo,1,zai-no,zai,—,1,1,1
+qwen3.8,reglas,2,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,reglas,2,austral,diptongo,1,aus-tral,tral,aus,1,1,1
+qwen3.8,reglas,2,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,reglas,2,treinta,diptongo,1,trei-n-ta,n,trei,0,0,0
+qwen3.8,reglas,2,trofeo,hiato,1,tro-fe-o,fe,tro,1,1,1
+qwen3.8,reglas,2,europa,diptongo,1,eu-ro-pa,ro,eu,1,1,1
+qwen3.8,reglas,2,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+qwen3.8,reglas,2,cierto,diptongo,1,cier-to,to,cier,1,0,0
+qwen3.8,reglas,2,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+qwen3.8,reglas,2,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+qwen3.8,reglas,2,loa,hiato,1,lo-a,lo,—,1,1,1
+qwen3.8,reglas,2,poema,hiato,1,po-e-ma,e,po,1,1,1
+qwen3.8,reglas,2,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+qwen3.8,reglas,2,guapo,diptongo,1,gua-po,gua,—,1,1,1
+qwen3.8,reglas,2,juego,diptongo,1,jue-go,jue,—,1,1,1
+qwen3.8,reglas,2,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,reglas,2,infructuoso,diptongo,1,in-fruc-tuo-so,tu,fruc,1,0,1
+qwen3.8,reglas,2,novia,diptongo,1,no-via,no,—,1,1,1
+qwen3.8,reglas,2,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,reglas,2,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,reglas,2,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+qwen3.8,reglas,2,ahijado,hiato con h,1,a-hi-ja-do,ja,hi,1,1,1
+qwen3.8,reglas,2,heroico,diptongo,1,he-rói-co,rói,he,0,0,1
+qwen3.8,reglas,2,jesuita,diptongo,1,jesu-i-ta,i,jesu,0,0,0
+qwen3.8,reglas,2,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+qwen3.8,reglas,2,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,reglas,2,estudiéis,triptongo,1,es-tu-diéis,diéis,tu,1,1,1
+qwen3.8,reglas,2,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+qwen3.8,reglas,2,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,reglas,2,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,reglas,2,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,reglas,2,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+qwen3.8,reglas,2,tiempo,diptongo,1,tien-po,po,tien,0,0,0
+qwen3.8,reglas,2,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,reglas,2,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+qwen3.8,reglas,2,hierro,diptongo,1,hier-ro,ro,hier,0,0,0
+qwen3.8,reglas,2,viento,diptongo,1,vien-to,to,vien,1,0,0
+qwen3.8,reglas,2,claustro,diptongo,1,claus-tro,tro,claus,1,0,0
+qwen3.8,reglas,2,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+qwen3.8,reglas,2,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+qwen3.8,reglas,2,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,reglas,2,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,reglas,2,neutro,diptongo,1,neu-tro,tro,neu,1,0,0
+qwen3.8,reglas,2,feudo,diptongo,1,feu-do,feu,—,1,1,1
+qwen3.8,reglas,2,europeo,hiato,1,eu-ro-pe-o,pe,ro,1,1,1
+qwen3.8,reglas,2,río,hiato acentual,1,rí-o,rí,—,1,1,1
+qwen3.8,reglas,2,tío,hiato acentual,1,ti-o,ti,—,0,0,1
+qwen3.8,reglas,2,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,reglas,2,premio,diptongo,1,pre-mio,pre,—,1,1,1
+qwen3.8,reglas,2,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,reglas,2,peine,diptongo,1,pei-ne,ne,pei,1,0,0
+qwen3.8,reglas,2,estoico,diptongo,1,es-tói-co,tói,es,0,0,1
+qwen3.8,reglas,2,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+qwen3.8,reglas,2,día,hiato acentual,1,dí-a,dí,—,1,1,1
+qwen3.8,reglas,2,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+qwen3.8,reglas,2,teatro,hiato,1,te-a-tro,tro,a,1,0,0
+qwen3.8,reglas,2,idioma,diptongo,1,i-di-o-ma,o,di,0,0,0
+qwen3.8,reglas,2,serio,diptongo,1,se-rio,se,—,1,1,1
+qwen3.8,reglas,2,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+qwen3.8,reglas,2,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+qwen3.8,reglas,2,creer,hiato,1,cre-er,cre,—,1,0,0
+qwen3.8,reglas,2,agua,diptongo,1,a-gua,a,—,1,1,1
+qwen3.8,reglas,2,cuando,diptongo,1,cua-n-do,n,cua,0,0,0
+qwen3.8,reglas,2,construir,diptongo,1,cons-tru-ir,tru,cons,0,0,1
+qwen3.8,reglas,2,geografía,hiato acentual,1,geo-gra-fí-a,fí,gra,0,1,1
+qwen3.8,reglas,2,leer,hiato,1,le-er,le,—,1,0,0
+qwen3.8,reglas,2,zoológico,hiato,1,zoo-ló-gi-co,ló,zoo,0,1,0
+qwen3.8,reglas,2,alcohol,hiato con h,1,al-co-hol,hol,co,1,1,1
+qwen3.8,reglas,2,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,reglas,2,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,reglas,2,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+qwen3.8,reglas,2,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,reglas,2,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+qwen3.8,reglas,2,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,reglas,2,fuego,diptongo,1,fue-go,fue,—,1,1,1
+qwen3.8,reglas,2,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+qwen3.8,reglas,2,oasis,hiato,1,o-a-sis,a,o,1,1,1
+qwen3.8,reglas,2,puerta,diptongo,1,puer-ta,puer,—,1,1,1
+qwen3.8,reglas,2,puerto,diptongo,1,puer-to,to,puer,1,0,0
+qwen3.8,reglas,2,fuente,diptongo,1,fuen-te,te,fuen,1,0,0
+qwen3.8,reglas,2,cuota,diptongo,1,cua-to,cua,—,0,0,1
+qwen3.8,reglas,2,cuarto,diptongo,1,cua-r-to,to,r,0,0,0
+qwen3.8,reglas,2,cuerpo,diptongo,1,cuer-po,po,cuer,1,0,0
+qwen3.8,reglas,2,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+qwen3.8,reglas,2,individuo,diptongo,1,in-di-vid-u-o,u,vid,0,0,0
+qwen3.8,reglas,2,huir,diptongo,1,huir,huir,—,1,1,1
+qwen3.8,reglas,2,fluido,diptongo,1,flu-i-do,i,flu,0,0,0
+qwen3.8,reglas,2,coordinar,hiato,1,co-or-di-nar,di,or,1,0,0
+qwen3.8,reglas,2,poseer,hiato,1,po-se-er,se,po,1,0,0
+qwen3.8,reglas,2,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,reglas,2,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,reglas,2,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,reglas,2,oblicuo,diptongo,1,o-bli-cuo,bli,o,1,1,1
+qwen3.8,reglas,2,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+qwen3.8,reglas,2,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,reglas,2,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+qwen3.8,reglas,2,oriundo,diptongo,1,o-rí-un-do,rí,o,0,0,1
+qwen3.8,reglas,2,farmacia,diptongo,1,far-ma-cia,ma,far,1,1,1
+qwen3.8,reglas,2,paisaje,diptongo,1,pai-sa-je,je,sa,1,0,0
+qwen3.8,reglas,2,aceituna,diptongo,1,a-cei-tu-na,tu,cei,1,1,1
+qwen3.8,reglas,2,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,reglas,2,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,reglas,2,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,reglas,2,toalla,hiato,1,to-a-lla,a,to,1,1,1
+qwen3.8,reglas,2,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+qwen3.8,reglas,2,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,reglas,2,cruel,diptongo,1,cru-el,el,cru,0,0,0
+qwen3.8,reglas,3,aéreo,hiato,1,a-ré-o,ré,a,0,0,1
+qwen3.8,reglas,3,aire,diptongo,1,ai-re,ai,—,1,1,1
+qwen3.8,reglas,3,ahora,hiato con h,1,a-ho-ra,ho,a,1,1,1
+qwen3.8,reglas,3,auto,diptongo,1,au-to,au,—,1,1,1
+qwen3.8,reglas,3,real,hiato,1,re-al,al,re,1,1,1
+qwen3.8,reglas,3,veinte,diptongo,1,vei-n-te,n,vei,0,0,0
+qwen3.8,reglas,3,león,hiato,1,le-ón,ón,le,1,1,1
+qwen3.8,reglas,3,deuda,diptongo,1,deu-da,deu,—,1,1,1
+qwen3.8,reglas,3,piano,diptongo,1,pia-no,pia,—,1,1,1
+qwen3.8,reglas,3,hielo,diptongo,1,hie-lo,hie,—,1,1,1
+qwen3.8,reglas,3,diosa,diptongo,1,dio-sa,dio,—,1,1,1
+qwen3.8,reglas,3,ciudad,diptongo,1,ciu-dad,ciu,—,1,0,0
+qwen3.8,reglas,3,almohada,hiato con h,1,al-mo-ha-da,mo,al,1,0,0
+qwen3.8,reglas,3,cohete,hiato con h,1,co-ho-te,ho,co,0,0,1
+qwen3.8,reglas,3,boina,diptongo,1,boi-na,boi,—,1,1,1
+qwen3.8,reglas,3,suave,diptongo,1,sua-ve,sua,—,1,1,1
+qwen3.8,reglas,3,pueblo,diptongo,1,pue-blo,pue,—,1,1,1
+qwen3.8,reglas,3,huida,diptongo,1,hui-da,hui,—,1,1,1
+qwen3.8,reglas,3,acuoso,diptongo,1,a-cuo-so,cuo,a,1,1,1
+qwen3.8,reglas,3,saeta,hiato,1,sa-e-ta,sa,—,1,0,0
+qwen3.8,reglas,3,caimán,diptongo,1,ca-i-mán,mán,i,0,1,0
+qwen3.8,reglas,3,aorta,hiato,1,a-or-ta,or,a,1,1,1
+qwen3.8,reglas,3,ausente,diptongo,1,au-sen-te,sen,au,1,1,1
+qwen3.8,reglas,3,fea,hiato,1,fe-a,fe,—,1,1,1
+qwen3.8,reglas,3,seis,diptongo,1,seis,seis,—,1,1,1
+qwen3.8,reglas,3,reo,hiato,1,re-o,re,—,1,1,1
+qwen3.8,reglas,3,reuma,diptongo,1,reu-ma,reu,—,1,1,1
+qwen3.8,reglas,3,diario,diptongo,1,di-a-rio,rio,a,0,0,0
+qwen3.8,reglas,3,viola,diptongo,1,vi-o-la,vi,—,0,0,1
+qwen3.8,reglas,3,diurno,diptongo,1,diur-no,diur,—,1,1,1
+qwen3.8,reglas,3,proa,hiato,1,pro-a,pro,—,1,1,1
+qwen3.8,reglas,3,roedor,hiato,1,ro-e-dor,ro,—,1,0,0
+qwen3.8,reglas,3,oigo,diptongo,1,oi-go,oi,—,1,1,1
+qwen3.8,reglas,3,cuatro,diptongo,1,cua-tro,cua,—,1,1,1
+qwen3.8,reglas,3,suelo,diptongo,1,sue-lo,sue,—,1,1,1
+qwen3.8,reglas,3,buitre,diptongo,1,bui-tre,bui,—,1,1,1
+qwen3.8,reglas,3,ambiguo,diptongo,1,am-bi-guo,bi,am,1,1,1
+qwen3.8,reglas,3,paella,hiato,1,pa-el-la,pa,—,0,0,0
+qwen3.8,reglas,3,baile,diptongo,1,bai-le,bai,—,1,1,1
+qwen3.8,reglas,3,ahogo,hiato con h,1,a-ho-go,ho,a,1,1,1
+qwen3.8,reglas,3,cauto,diptongo,1,cau-to,cau,—,1,1,1
+qwen3.8,reglas,3,leal,hiato,1,le-al,al,le,1,1,1
+qwen3.8,reglas,3,reina,diptongo,1,rei-na,rei,—,1,1,1
+qwen3.8,reglas,3,peón,hiato,1,pe-ón,ón,pe,1,1,1
+qwen3.8,reglas,3,seudo,diptongo,1,seo-do,seo,—,0,0,1
+qwen3.8,reglas,3,viaje,diptongo,1,via-je,via,—,1,1,1
+qwen3.8,reglas,3,miedo,diptongo,1,mied-o,mied,—,0,0,1
+qwen3.8,reglas,3,rioja,diptongo,1,rio-ja,rio,—,1,1,1
+qwen3.8,reglas,3,viudo,diptongo,1,viu-do,viu,—,1,1,1
+qwen3.8,reglas,3,boato,hiato,1,bo-a-to,bo,—,1,0,0
+qwen3.8,reglas,3,poeta,hiato,1,po-e-ta,po,—,1,0,0
+qwen3.8,reglas,3,troica,diptongo,1,troi-ca,troi,—,1,1,1
+qwen3.8,reglas,3,cuadro,diptongo,1,cua-dro,cua,—,1,1,1
+qwen3.8,reglas,3,nuevo,diptongo,1,nue-vo,nue,—,1,1,1
+qwen3.8,reglas,3,duodeno,diptongo,1,du-o-de-no,de,o,0,1,0
+qwen3.8,reglas,3,maestra,hiato,1,ma-es-tra,ma,—,1,0,0
+qwen3.8,reglas,3,braile,diptongo,1,brai-le,brai,—,1,1,1
+qwen3.8,reglas,3,mahoma,hiato con h,1,ma-ho-ma,ho,ma,1,1,1
+qwen3.8,reglas,3,paula,diptongo,1,pau-la,pau,—,1,1,1
+qwen3.8,reglas,3,leandro,hiato,1,le-an-dro,an,le,1,1,1
+qwen3.8,reglas,3,habéis,diptongo,1,ha-béis,béis,ha,1,1,1
+qwen3.8,reglas,3,meollo,hiato,1,me-ol-lo,ol,me,0,0,1
+qwen3.8,reglas,3,rehúsa,hiato con h,1,re-hú-sa,hú,re,1,1,1
+qwen3.8,reglas,3,diamante,diptongo,1,dia-man-te,man,dia,1,1,1
+qwen3.8,reglas,3,quiero,diptongo,1,quie-ro,quie,—,1,1,1
+qwen3.8,reglas,3,camión,diptongo,1,ca-mión,mión,ca,1,1,1
+qwen3.8,reglas,3,croacia,hiato,1,cro-a-cia,cro,—,1,0,0
+qwen3.8,reglas,3,bohemio,hiato con h,1,bo-he-mio,he,bo,1,1,1
+qwen3.8,reglas,3,moira,diptongo,1,moi-ra,moi,—,1,1,1
+qwen3.8,reglas,3,huevo,diptongo,1,hue-vo,hue,—,1,1,1
+qwen3.8,reglas,3,cuidar,diptongo,1,cui-dar,cui,—,1,0,0
+qwen3.8,reglas,3,antiguo,diptongo,1,an-ti-guo,ti,an,1,1,1
+qwen3.8,reglas,3,maestro,hiato,1,ma-es-tro,ma,—,1,0,0
+qwen3.8,reglas,3,aislado,diptongo,1,ai-sla-do,sla,ai,0,0,0
+qwen3.8,reglas,3,caos,hiato,1,ca-os,ca,—,1,1,1
+qwen3.8,reglas,3,audaz,diptongo,1,au-daz,au,—,1,0,0
+qwen3.8,reglas,3,peaje,hiato,1,pe-a-je,a,pe,1,1,1
+qwen3.8,reglas,3,aceite,diptongo,1,a-cei-te,cei,a,1,1,1
+qwen3.8,reglas,3,leopardo,hiato,1,le-o-par-do,par,o,1,1,1
+qwen3.8,reglas,3,neurona,diptongo,1,neu-ro-na,neu,—,1,0,0
+qwen3.8,reglas,3,diablo,diptongo,1,dia-blo,dia,—,1,1,1
+qwen3.8,reglas,3,cierre,diptongo,1,cier-re,cier,—,0,0,1
+qwen3.8,reglas,3,piola,diptongo,1,pio-la,pio,—,1,1,1
+qwen3.8,reglas,3,triunfo,diptongo,1,triun-fo,triun,—,1,1,1
+qwen3.8,reglas,3,boa,hiato,1,bo-a,bo,—,1,1,1
+qwen3.8,reglas,3,enmohecido,hiato con h,1,en-mo-he-ci-do,he,mo,1,0,0
+qwen3.8,reglas,3,zoilo,diptongo,1,zoi-lo,zoi,—,1,1,1
+qwen3.8,reglas,3,guante,diptongo,1,guan-te,guan,—,1,1,1
+qwen3.8,reglas,3,abuela,diptongo,1,a-bue-la,bue,a,1,1,1
+qwen3.8,reglas,3,ruido,diptongo,1,rui-do,rui,—,1,1,1
+qwen3.8,reglas,3,amortiguo,diptongo,1,a-mor-ti-gu-o,mor,a,0,0,0
+qwen3.8,reglas,3,aeropuerto,hiato,1,a-e-ro-puer-to,puer,ro,1,1,1
+qwen3.8,reglas,3,zaino,diptongo,1,za-i-no,za,—,0,0,1
+qwen3.8,reglas,3,zanahoria,hiato con h,1,za-na-ho-ria,ho,na,1,1,1
+qwen3.8,reglas,3,austral,diptongo,1,aus-tral,aus,—,1,0,0
+qwen3.8,reglas,3,pelea,hiato,1,pe-le-a,le,pe,1,1,1
+qwen3.8,reglas,3,treinta,diptongo,1,trei-n-ta,n,trei,0,0,0
+qwen3.8,reglas,3,trofeo,hiato,1,tro-fe-o,tro,—,1,0,0
+qwen3.8,reglas,3,europa,diptongo,1,eu-ro-pa,ro,eu,1,1,1
+qwen3.8,reglas,3,siamesa,diptongo,1,sia-me-sa,me,sia,1,1,1
+qwen3.8,reglas,3,cierto,diptongo,1,cier-to,cier,—,1,1,1
+qwen3.8,reglas,3,silencio,diptongo,1,si-len-cio,len,si,1,1,1
+qwen3.8,reglas,3,diurético,diptongo,1,di-u-ré-ti-co,ré,u,0,1,0
+qwen3.8,reglas,3,loa,hiato,1,lo-a,lo,—,1,1,1
+qwen3.8,reglas,3,poema,hiato,1,po-e-ma,po,—,1,0,0
+qwen3.8,reglas,3,mohín,hiato con h,1,mo-hín,hín,mo,1,1,1
+qwen3.8,reglas,3,guapo,diptongo,1,gua-po,gua,—,1,1,1
+qwen3.8,reglas,3,juego,diptongo,1,jue-go,jue,—,1,1,1
+qwen3.8,reglas,3,suizo,diptongo,1,sui-zo,sui,—,1,1,1
+qwen3.8,reglas,3,infructuoso,diptongo,1,in-fruc-tu-o-so,tu,fruc,0,0,1
+qwen3.8,reglas,3,novia,diptongo,1,no-via,no,—,1,1,1
+qwen3.8,reglas,3,aula,diptongo,1,au-la,au,—,1,1,1
+qwen3.8,reglas,3,buey,triptongo,1,buey,buey,—,1,1,1
+qwen3.8,reglas,3,país,hiato acentual,1,pa-ís,ís,pa,1,1,1
+qwen3.8,reglas,3,ahijado,hiato con h,1,a-hi-ja-do,hi,a,1,0,0
+qwen3.8,reglas,3,heroico,diptongo,1,he-ro-i-co,ro,he,0,0,1
+qwen3.8,reglas,3,jesuita,diptongo,1,je-sui-ta,sui,je,1,1,1
+qwen3.8,reglas,3,rabia,diptongo,1,ra-bia,ra,—,1,1,1
+qwen3.8,reglas,3,causa,diptongo,1,cau-sa,cau,—,1,1,1
+qwen3.8,reglas,3,estudiéis,triptongo,1,es-tu-dí-eis,dí,tu,0,0,1
+qwen3.8,reglas,3,maíz,hiato acentual,1,ma-íz,íz,ma,1,1,1
+qwen3.8,reglas,3,gracia,diptongo,1,gra-cia,gra,—,1,1,1
+qwen3.8,reglas,3,pausa,diptongo,1,pau-sa,pau,—,1,1,1
+qwen3.8,reglas,3,uruguay,triptongo,1,u-ru-guay,guay,ru,1,1,1
+qwen3.8,reglas,3,raíz,hiato acentual,1,ra-íz,íz,ra,1,1,1
+qwen3.8,reglas,3,tiempo,diptongo,1,tiem-po,tiem,—,1,1,1
+qwen3.8,reglas,3,jaula,diptongo,1,jau-la,jau,—,1,1,1
+qwen3.8,reglas,3,baúl,hiato acentual,1,ba-úl,úl,ba,1,1,1
+qwen3.8,reglas,3,hierro,diptongo,1,hier-ro,hier,—,0,0,1
+qwen3.8,reglas,3,viento,diptongo,1,vien-to,vien,—,1,1,1
+qwen3.8,reglas,3,claustro,diptongo,1,clau-stro,clau,—,0,0,1
+qwen3.8,reglas,3,oído,hiato acentual,1,o-í-do,í,o,1,1,1
+qwen3.8,reglas,3,reír,hiato acentual,1,re-ír,ír,re,1,1,1
+qwen3.8,reglas,3,pie,diptongo,1,pie,pie,—,1,1,1
+qwen3.8,reglas,3,fiesta,diptongo,1,fies-ta,fies,—,1,1,1
+qwen3.8,reglas,3,neutro,diptongo,1,neu-tro,neu,—,1,1,1
+qwen3.8,reglas,3,feudo,diptongo,1,feu-do,feu,—,1,1,1
+qwen3.8,reglas,3,europeo,hiato,1,eu-ro-pe-o,ro,eu,1,0,0
+qwen3.8,reglas,3,río,hiato acentual,1,rí-o,rí,—,1,1,1
+qwen3.8,reglas,3,tío,hiato acentual,1,tío,tío,—,0,0,1
+qwen3.8,reglas,3,cielo,diptongo,1,cie-lo,cie,—,1,1,1
+qwen3.8,reglas,3,premio,diptongo,1,pre-mio,pre,—,1,1,1
+qwen3.8,reglas,3,reino,diptongo,1,rei-no,rei,—,1,1,1
+qwen3.8,reglas,3,peine,diptongo,1,pei-ne,pei,—,1,1,1
+qwen3.8,reglas,3,estoico,diptongo,1,es-toi-co,toi,es,1,1,1
+qwen3.8,reglas,3,búho,hiato con h,1,bú-ho,bú,—,1,1,1
+qwen3.8,reglas,3,día,hiato acentual,1,dí-a,dí,—,1,1,1
+qwen3.8,reglas,3,poesía,hiato acentual,1,po-e-sí-a,sí,e,1,1,1
+qwen3.8,reglas,3,teatro,hiato,1,tea-tro,tea,—,0,0,0
+qwen3.8,reglas,3,idioma,diptongo,1,i-di-o-ma,di,i,0,0,1
+qwen3.8,reglas,3,serio,diptongo,1,se-rio,se,—,1,1,1
+qwen3.8,reglas,3,lluvia,diptongo,1,llu-via,llu,—,1,1,1
+qwen3.8,reglas,3,energía,hiato acentual,1,e-ner-gí-a,gí,ner,1,1,1
+qwen3.8,reglas,3,creer,hiato,1,cree-r,cree,—,0,0,0
+qwen3.8,reglas,3,agua,diptongo,1,a-gua,a,—,1,1,1
+qwen3.8,reglas,3,cuando,diptongo,1,cuan-do,cuan,—,1,1,1
+qwen3.8,reglas,3,construir,diptongo,1,con-s-tru-ir,ru,tr,0,0,0
+qwen3.8,reglas,3,geografía,hiato acentual,1,geo-gra-fí-a,fí,gra,0,1,1
+qwen3.8,reglas,3,leer,hiato,1,le-er,er,le,1,1,1
+qwen3.8,reglas,3,zoológico,hiato,1,zoo-ló-gi-co,ló,zoo,0,1,0
+qwen3.8,reglas,3,alcohol,hiato con h,1,al-co-hol,co,al,1,0,0
+qwen3.8,reglas,3,prohibir,hiato con h,1,pro-hi-bir,hi,pro,1,0,0
+qwen3.8,reglas,3,vehículo,hiato con h,1,ve-hí-cu-lo,hí,ve,1,1,1
+qwen3.8,reglas,3,aeronave,hiato,1,a-e-ro-na-ve,na,ro,1,1,1
+qwen3.8,reglas,3,ateo,hiato,1,a-te-o,te,a,1,1,1
+qwen3.8,reglas,3,héroe,hiato,1,hé-ro-e,hé,—,1,1,1
+qwen3.8,reglas,3,cuenta,diptongo,1,cuen-ta,cuen,—,1,1,1
+qwen3.8,reglas,3,fuego,diptongo,1,fue-go,fue,—,1,1,1
+qwen3.8,reglas,3,abuelo,diptongo,1,a-bue-lo,bue,a,1,1,1
+qwen3.8,reglas,3,oasis,hiato,1,o-a-sis,sis,a,1,0,0
+qwen3.8,reglas,3,puerta,diptongo,1,pue-rta,pue,—,0,0,1
+qwen3.8,reglas,3,puerto,diptongo,1,puer-to,puer,—,1,1,1
+qwen3.8,reglas,3,fuente,diptongo,1,fuen-te,fuen,—,1,1,1
+qwen3.8,reglas,3,cuota,diptongo,1,cuo-ta,cuo,—,1,1,1
+qwen3.8,reglas,3,cuarto,diptongo,1,cuar-to,cuar,—,1,1,1
+qwen3.8,reglas,3,cuerpo,diptongo,1,cuer-po,cuer,—,1,1,1
+qwen3.8,reglas,3,continuo,diptongo,1,con-ti-nuo,ti,con,1,1,1
+qwen3.8,reglas,3,individuo,diptongo,1,in-di-vi-du-o,vi,di,0,1,1
+qwen3.8,reglas,3,huir,diptongo,1,hui-r,hui,—,0,0,1
+qwen3.8,reglas,3,fluido,diptongo,1,flui-do,flui,—,1,1,1
+qwen3.8,reglas,3,coordinar,hiato,1,co-or-di-nar,or,co,1,0,0
+qwen3.8,reglas,3,poseer,hiato,1,po-se-er,er,se,1,1,1
+qwen3.8,reglas,3,cooperar,hiato,1,co-o-pe-rar,pe,o,1,0,0
+qwen3.8,reglas,3,estatua,diptongo,1,es-ta-tua,ta,es,1,1,1
+qwen3.8,reglas,3,vacío,hiato acentual,1,va-cí-o,cí,va,1,1,1
+qwen3.8,reglas,3,oblicuo,diptongo,1,o-bli-cu-o,cu,bli,0,0,0
+qwen3.8,reglas,3,rehén,hiato con h,1,re-hén,hén,re,1,1,1
+qwen3.8,reglas,3,rehusar,hiato con h,1,re-hu-sar,hu,re,1,0,0
+qwen3.8,reglas,3,bahía,hiato con h,1,ba-hí-a,hí,ba,1,1,1
+qwen3.8,reglas,3,oriundo,diptongo,1,o-riun-do,riun,o,1,1,1
+qwen3.8,reglas,3,farmacia,diptongo,1,far-ma-cia,far,—,1,0,0
+qwen3.8,reglas,3,paisaje,diptongo,1,pai-sa-je,pai,—,1,0,0
+qwen3.8,reglas,3,aceituna,diptongo,1,a-cei-tu-na,cei,a,1,0,0
+qwen3.8,reglas,3,hoy,diptongo,1,hoy,hoy,—,1,1,1
+qwen3.8,reglas,3,idea,hiato,1,i-de-a,de,i,1,1,1
+qwen3.8,reglas,3,área,hiato,1,á-re-a,á,—,1,1,1
+qwen3.8,reglas,3,toalla,hiato,1,to-al-la,al,to,0,0,1
+qwen3.8,reglas,3,egoísta,hiato acentual,1,e-go-ís-ta,ís,go,1,1,1
+qwen3.8,reglas,3,paraíso,hiato acentual,1,pa-ra-í-so,í,ra,1,1,1
+qwen3.8,reglas,3,cruel,diptongo,1,cru-el,cru,—,0,0,1

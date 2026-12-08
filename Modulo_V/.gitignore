@@ -1,0 +1,23 @@
+﻿# Credenciales
+.env
+.env.*
+!.env.example
+
+# Documentos privados
+*.docx
+*.doc
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales y del sistema
+.DS_Store
+Thumbs.db
+*.log

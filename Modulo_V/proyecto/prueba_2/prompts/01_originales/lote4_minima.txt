@@ -1,0 +1,9 @@
+Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica.
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones:
+{"palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+Palabras:
+construir, teatro, reuma, miedo, peine, leopardo, día, proa, río, ambiguo, estatua, caos, suelo, reino, ciudad, braile, área, egoísta, puerto, poesía, individuo, farmacia, alcohol, prohibir, mahoma, roedor, estoico, suave, suizo, premio, fea, meollo, huida, juego, aula, ausente, hielo, duodeno, viento, boina, idioma, zanahoria, seis, europeo, acuoso, almohada, cuenta, silencio, baile, piola

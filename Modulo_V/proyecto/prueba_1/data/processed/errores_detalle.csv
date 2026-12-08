@@ -1,0 +1,577 @@
+﻿sistema,condicion,repeticion,palabra,categoria,oro_silabeo,llm_silabeo,oro_tonica,llm_tonica,oro_pretonica,llm_pretonica,errores_silabeo,errores_tonica,errores_pretonica
+gemma4-26b,minima,1,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,croacia,hiato,cro-a-cia,croa-cia,a,croa,cro,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,oasis,hiato,o-a-sis,o-a-sis,a,sis,o,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,1,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,ambiguo,diptongo,am-bi-guo,am-bi-guo,bi,guo,am,bi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,croacia,hiato,cro-a-cia,croa-cia,a,croa,cro,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,jesuita,diptongo,je-sui-ta,je-su-i-ta,sui,i,je,su,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,geografía,hiato acentual,ge-o-gra-fí-a,ge-o-gra-fí-a,fí,fí,gra,a,,,eligió otra sílaba como pretónica (silabeo y tónica correctos)
+gemma4-26b,minima,2,oasis,hiato,o-a-sis,o-a-sis,a,sis,o,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,individuo,diptongo,in-di-vi-duo,in-di-vi-duo,vi,duo,di,vi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,huir,diptongo,huir,hu-ir,huir,ir,—,hu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,estatua,diptongo,es-ta-tua,es-ta-tua,ta,tua,es,ta,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,2,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,aéreo,hiato,a-é-re-o,a-é-re-o,é,é,a,—,,,omitió la pretónica (dijo que no había)
+gemma4-26b,minima,3,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,croacia,hiato,cro-a-cia,croa-cia,a,croa,cro,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,oasis,hiato,o-a-sis,o-a-sis,a,sis,o,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,huir,diptongo,huir,hu-ir,huir,ir,—,hu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,minima,3,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,saeta,hiato,sa-e-ta,sa-e-ta,e,sa,sa,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,aorta,hiato,a-or-ta,a-or-ta,or,a,a,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,boato,hiato,bo-a-to,bo-a-to,a,bo,bo,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,maestra,hiato,ma-es-tra,ma-es-tra,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,leandro,hiato,le-an-dro,le-an-dro,an,le,le,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,meollo,hiato,me-o-llo,me-o-llo,o,me,me,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,bohemio,hiato con h,bo-he-mio,bo-he-mio,he,mio,bo,he,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,maestro,hiato,ma-es-tro,ma-es-tro,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,peaje,hiato,pe-a-je,pe-a-je,a,pe,pe,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-pu-er-to,puer,pu,ro,ro,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+gemma4-26b,reglas,1,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,poema,hiato,po-e-ma,po-e-ma,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,teatro,hiato,te-a-tro,te-a-tro,a,te,te,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,geografía,hiato acentual,ge-o-gra-fí-a,ge-o-gra-fí-a,fí,fí,gra,a,,,eligió otra sílaba como pretónica (silabeo y tónica correctos)
+gemma4-26b,reglas,1,oasis,hiato,o-a-sis,o-a-sis,a,o,o,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,estatua,diptongo,es-ta-tua,es-ta-tua,ta,tua,es,ta,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,1,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,saeta,hiato,sa-e-ta,sa-e-ta,e,sa,sa,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,aorta,hiato,a-or-ta,a-or-ta,or,a,a,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,ambiguo,diptongo,am-bi-guo,am-bi-guo,bi,guo,am,bi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,boato,hiato,bo-a-to,bo-a-to,a,bo,bo,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,maestra,hiato,ma-es-tra,ma-es-tra,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,leandro,hiato,le-an-dro,le-an-dro,an,le,le,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,meollo,hiato,me-o-llo,me-o-llo,o,me,me,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,bohemio,hiato con h,bo-he-mio,bo-he-mio,he,mio,bo,he,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,maestro,hiato,ma-es-tro,ma-es-tro,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,peaje,hiato,pe-a-je,pe-a-je,a,pe,pe,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+gemma4-26b,reglas,2,amortiguo,diptongo,a-mor-ti-guo,a-mor-ti-guo,ti,guo,mor,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-pu-er-to,puer,er,ro,pu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,poema,hiato,po-e-ma,po-e-ma,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,teatro,hiato,te-a-tro,te-a-tro,a,te,te,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,individuo,diptongo,in-di-vi-duo,in-di-vi-duo,vi,duo,di,vi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,estatua,diptongo,es-ta-tua,es-ta-tua,ta,tua,es,ta,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,2,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,boato,hiato,bo-a-to,bo-a-to,a,bo,bo,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,maestra,hiato,ma-es-tra,ma-es-tra,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,meollo,hiato,me-o-llo,me-o-llo,o,me,me,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,maestro,hiato,ma-es-tro,ma-es-tro,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-pu-er-to,puer,pu,ro,ro,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+gemma4-26b,reglas,3,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,teatro,hiato,te-a-tro,te-a-tro,a,te,te,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,nuo,con,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,estatua,diptongo,es-ta-tua,es-ta-tua,ta,tua,es,ta,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+gemma4-26b,reglas,3,oblicuo,diptongo,o-bli-cuo,ob-li-cuo,bli,cuo,o,li,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aéreo,hiato,a-é-re-o,aé-reo,é,ré,a,a,fusionó un hiato en diptongo,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,veinte,diptongo,vein-te,vei-n-te,vein,tei,—,—,frontera consonántica de más,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,diosa,diptongo,dio-sa,di-o-sa,dio,o,—,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,ciudad,diptongo,ciu-dad,ciu-dad,dad,ciu,ciu,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,almohada,hiato con h,al-mo-ha-da,al-mo-ha-da,ha,mo,mo,al,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,boina,diptongo,boi-na,bo-i-na,boi,bo,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,suave,diptongo,sua-ve,su-a-ve,sua,a,—,su,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,saeta,hiato,sa-e-ta,sa-e-ta,e,sa,sa,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aorta,hiato,a-or-ta,ao-rta,or,ao,a,—,frontera consonántica desplazada | fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,reo,hiato,re-o,reo,re,reo,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,diario,diptongo,dia-rio,di-a-rio,dia,di,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,roedor,hiato,ro-e-dor,ro-e-dor,dor,ro,e,—,,palabra aguda marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,cuatro,diptongo,cua-tro,cu-a-tro,cua,tro,—,a,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,paella,hiato,pa-e-lla,pa-el-la,e,pa,pa,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,rioja,diptongo,rio-ja,ri-o-ja,rio,o,—,ri,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,viudo,diptongo,viu-do,vi-u-do,viu,vi,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,troica,diptongo,troi-ca,tro-i-ca,troi,tro,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,mahoma,hiato con h,ma-ho-ma,mo-ha-ma,ho,ha,ma,mo,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,quiero,diptongo,quie-ro,quie-ro,quie,ro,—,quie,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,bohemio,hiato con h,bo-he-mio,bo-he-mi-o,he,he,bo,bo,separó un diptongo o triptongo (hiato falso),,
+qwen3.8,minima,1,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aislado,diptongo,ais-la-do,ai-slado,la,ai,ais,—,frontera consonántica desplazada | frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,triunfo,diptongo,triun-fo,tri-un-fos,triun,tri,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,enmohecido,hiato con h,en-mo-he-ci-do,en-mo-he-ci-do,ci,he,he,mo,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,ruido,diptongo,rui-do,ru-i-do,rui,ru,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,amortiguo,diptongo,a-mor-ti-guo,a-mor-ti-guo,ti,mor,mor,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-puer-to,puer,ro,ro,e,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,austral,diptongo,aus-tral,aus-tral,tral,aus,aus,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,treinta,diptongo,trein-ta,trein-ta,trein,trei,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,siamesa,diptongo,sia-me-sa,sia-me-sa,me,sia,sia,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,poema,hiato,po-e-ma,po-e-ma,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,guapo,diptongo,gua-po,gu-a-po,gua,gu,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tuo-so,tuo,fruc,fruc,in,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,ahijado,hiato con h,a-hi-ja-do,a-hi-ja-do,ja,hi,hi,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,heroico,diptongo,he-roi-co,he-ro-i-co,roi,ro,he,he,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,baúl,hiato acentual,ba-úl,bau-úl,úl,úl,ba,bau,alteró las letras o tildes de la palabra,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,hierro,diptongo,hie-rro,hier-ro,hie,hier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,claustro,diptongo,claus-tro,claus-tro,claus,tro,—,claus,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,oído,hiato acentual,o-í-do,oi-do,í,oi,o,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,europeo,hiato,eu-ro-pe-o,eu-ro-pe-o,pe,ro,ro,eu,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,río,hiato acentual,rí-o,río,rí,río,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,tío,hiato acentual,tí-o,tío,tí,tío,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,premio,diptongo,pre-mio,pre-mi-o,pre,pre,—,—,separó un diptongo o triptongo (hiato falso),,
+qwen3.8,minima,1,estoico,diptongo,es-toi-co,es-to-i-co,toi,to,es,es,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,día,hiato acentual,dí-a,día,dí,día,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,idioma,diptongo,i-dio-ma,i-di-o-ma,dio,di,i,i,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,energía,hiato acentual,e-ner-gí-a,e-ne-r-gí-a,gí,gí,ner,ne,frontera consonántica de más,,pretónica incoherente con la tónica que marcó el propio modelo
+qwen3.8,minima,1,construir,diptongo,cons-truir,con-strui-r,truir,strui,cons,con,frontera consonántica de más | frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fí-a,fí,fí,gra,gra,fusionó un hiato en diptongo,,
+qwen3.8,minima,1,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,zoo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,alcohol,hiato con h,al-co-hol,al-co-hol,hol,co,co,al,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aeronave,hiato,a-e-ro-na-ve,a-e-ro-nave,na,ro,ro,e,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,oasis,hiato,o-a-sis,o-a-sis,a,o,o,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,puerta,diptongo,puer-ta,puer-ta,puer,pue,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,puerto,diptongo,puer-to,puer-to,puer,pue,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,cuota,diptongo,cuo-ta,cu-o-ta,cuo,o,—,cu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,individuo,diptongo,in-di-vi-duo,in-di-viduo,vi,vi,di,di,frontera consonántica omitida,,
+qwen3.8,minima,1,huir,diptongo,huir,hu-ir,huir,ir,—,hu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,fluido,diptongo,flui-do,flu-i-do,flui,flu,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,na,di,di,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,1,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,oriundo,diptongo,o-riun-do,o-ri-un-do,riun,ri,o,o,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,1,paisaje,diptongo,pai-sa-je,pai-sa-je,sa,sai,pai,—,,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,aceituna,diptongo,a-cei-tu-na,a-cei-tu-na,tu,ceu,cei,a,,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,toalla,hiato,to-a-lla,to-al-la,a,to,to,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,1,cruel,diptongo,cruel,cru-el,cruel,cru,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,aéreo,hiato,a-é-re-o,a-é-reo,é,é,a,a,fusionó un hiato en diptongo,,
+qwen3.8,minima,2,real,hiato,re-al,re-al,al,al,re,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,veinte,diptongo,vein-te,vei-n-te,vein,tei,—,ve,frontera consonántica de más,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,león,hiato,le-ón,le-ón,ón,ón,le,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,diosa,diptongo,dio-sa,di-o-sa,dio,di,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,ciudad,diptongo,ciu-dad,ciu-dad,dad,ciu,ciu,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,almohada,hiato con h,al-mo-ha-da,al-mo-ha-da,ha,mo,mo,al,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,saeta,hiato,sa-e-ta,sae-ta,e,sae,sa,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,caimán,diptongo,cai-mán,cai-mán,mán,mán,cai,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,aorta,hiato,a-or-ta,ao-rta,or,ao,a,—,frontera consonántica desplazada | fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,fea,hiato,fe-a,fea,fe,fea,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,reo,hiato,re-o,reo,re,reo,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,diario,diptongo,dia-rio,di-a-rio,dia,a,—,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,viola,diptongo,vio-la,vi-o-la,vio,la,—,o,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,diurno,diptongo,diur-no,diur-no,diur,no,—,diur,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,roedor,hiato,ro-e-dor,roe-dor,dor,roe,e,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,paella,hiato,pa-e-lla,pa-e-lla,e,pa,pa,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,leal,hiato,le-al,le-al,al,al,le,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,peón,hiato,pe-ón,pe-ón,ón,ón,pe,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,miedo,diptongo,mie-do,mien-do,mie,mien,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,rioja,diptongo,rio-ja,ri-o-ja,rio,ri,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,viudo,diptongo,viu-do,vieu-do,viu,vieu,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cuadro,diptongo,cua-dro,cu-a-dro,cua,a,—,cu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,maestra,hiato,ma-es-tra,ma-es-tra,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,mahoma,hiato con h,ma-ho-ma,mo-ha-ma,ho,ha,ma,mo,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,habéis,diptongo,ha-béis,ha-béis,béis,béis,ha,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,meollo,hiato,me-o-llo,me-o-llo,o,me,me,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,rehúsa,hiato con h,re-hú-sa,re-hú-sa,hú,hú,re,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,quiero,diptongo,quie-ro,quie-ro,quie,ro,—,quie,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,camión,diptongo,ca-mión,ca-mión,mión,mión,ca,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,croacia,hiato,cro-a-cia,cro-a-cia,a,cro,cro,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,bohemio,hiato con h,bo-he-mio,bo-he-mio,he,bo,bo,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,maestro,hiato,ma-es-tro,ma-es-tro,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,audaz,diptongo,au-daz,au-daz,daz,daz,au,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,boa,hiato,bo-a,boa,bo,boa,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,enmohecido,hiato con h,en-mo-he-ci-do,en-mo-he-ci-do,ci,he,he,mo,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,amortiguo,diptongo,a-mor-ti-guo,a-mor-ti-guo,ti,mor,mor,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-puer-to,puer,pue,ro,ro,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,2,austral,diptongo,aus-tral,aus-tral,tral,aus,aus,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,europa,diptongo,eu-ro-pa,eu-rop-a,ro,rop,eu,eu,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,siamesa,diptongo,sia-me-sa,siam-e-sa,me,siam,sia,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cierto,diptongo,cier-to,ciér-to,cier,ciér,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,silencio,diptongo,si-len-cio,si-len-cio,len,si,si,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,loa,hiato,lo-a,loa,lo,loa,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,poema,hiato,po-e-ma,po-e-ma,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,mohín,hiato con h,mo-hín,mo-hín,hín,hín,mo,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,guapo,diptongo,gua-po,gu-a-po,gua,gu,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tu-o-so,tuo,tu,fruc,fruc,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,país,hiato acentual,pa-ís,pa-ís,ís,ís,pa,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,heroico,diptongo,he-roi-co,he-rói-co,roi,rói,he,he,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,maíz,hiato acentual,ma-íz,ma-íz,íz,íz,ma,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,raíz,hiato acentual,ra-íz,ra-íz,íz,íz,ra,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,baúl,hiato acentual,ba-úl,ba-úl,úl,úl,ba,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,hierro,diptongo,hie-rro,hier-ro,hie,hier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,oído,hiato acentual,o-í-do,oi-do,í,oi,o,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,reír,hiato acentual,re-ír,re-ír,ír,ír,re,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,río,hiato acentual,rí-o,río,rí,río,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,tío,hiato acentual,tí-o,tío,tí,tío,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,estoico,diptongo,es-toi-co,es-tói-co,toi,tóí,es,es,alteró las letras o tildes de la palabra,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,2,día,hiato acentual,dí-a,día,dí,día,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,poesía,hiato acentual,po-e-sí-a,po-e-sía,sí,sía,e,e,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,teatro,hiato,te-a-tro,tea-tro,a,tea,te,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,idioma,diptongo,i-dio-ma,i-di-o-ma,dio,di,i,i,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,energía,hiato acentual,e-ner-gí-a,e-ner-gía,gí,gía,ner,ner,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,creer,hiato,cre-er,cre-er,er,er,cre,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,cuando,diptongo,cuan-do,cu-an-do,cuan,cu,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,construir,diptongo,cons-truir,con-stru-ir,truir,ir,cons,stru,frontera consonántica desplazada | separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fía,fí,fía,gra,gra,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,leer,hiato,le-er,le-er,er,er,le,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,oo,fusionó un hiato en diptongo,,pretónica incoherente con la tónica que marcó el propio modelo
+qwen3.8,minima,2,alcohol,hiato con h,al-co-hol,al-co-hol,hol,co,co,al,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,aeronave,hiato,a-e-ro-na-ve,a-e-ro-na-ve,na,ro,ro,e,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,abuelo,diptongo,a-bue-lo,a-bue-lo,bue,lo,a,bue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,oasis,hiato,o-a-sis,o-a-sis,a,o,o,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,puerta,diptongo,puer-ta,pue-rta,puer,pue,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,puerto,diptongo,puer-to,pue-rto,puer,pue,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,individuo,diptongo,in-di-vi-duo,in-di-vi-du-o,vi,vi,di,di,separó un diptongo o triptongo (hiato falso),,
+qwen3.8,minima,2,huir,diptongo,huir,hu-ir,huir,hu,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,di,di,or,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,rehén,hiato con h,re-hén,re-hén,hén,hén,re,—,,,omitió la pretónica (dijo que no había)
+qwen3.8,minima,2,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,bahía,hiato con h,ba-hí-a,ba-hía,hí,hía,ba,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica incoherente con la tónica que marcó el propio modelo
+qwen3.8,minima,2,oriundo,diptongo,o-riun-do,o-rhun-do,riun,rhun,o,o,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,2,farmacia,diptongo,far-ma-cia,far-ma-cia,ma,far,far,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,paisaje,diptongo,pai-sa-je,pai-sa-je,sa,sai,pai,pai,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,2,aceituna,diptongo,a-cei-tu-na,a-cei-tu-na,tu,cei,cei,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,toalla,hiato,to-a-lla,to-a-lla,a,to,to,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,2,cruel,diptongo,cruel,cru-el,cruel,cru,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,veinte,diptongo,vein-te,vei-nte,vein,tei,—,—,frontera consonántica desplazada,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,3,ciudad,diptongo,ciu-dad,ciu-dad,dad,ciu,ciu,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,almohada,hiato con h,al-mo-ha-da,al-mo-ha-da,ha,mo,mo,al,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cohete,hiato con h,co-he-te,co-ho-te,he,ho,co,co,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,boina,diptongo,boi-na,bo-i-na,boi,i,—,bo,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,caimán,diptongo,cai-mán,ca-i-mán,mán,mán,cai,i,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,aorta,hiato,a-or-ta,ao-rt-a,or,rt,a,ao,frontera consonántica de más | frontera consonántica desplazada | fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,fea,hiato,fe-a,fea,fe,fea,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,diario,diptongo,dia-rio,di-a-rio,dia,rio,—,a,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,roedor,hiato,ro-e-dor,ro-e-dor,dor,e,e,ro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,miedo,diptongo,mie-do,miedo,mie,miedo,—,—,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,rioja,diptongo,rio-ja,ri-o-ja,rio,o,—,ri,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,boato,hiato,bo-a-to,boa-to,a,boa,bo,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,troica,diptongo,troi-ca,troid-ca,troi,troid,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,mahoma,hiato con h,ma-ho-ma,mo-ha-ma,ho,ha,ma,mo,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,quiero,diptongo,quie-ro,quie-ro,quie,ro,—,quie,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,camión,diptongo,ca-mión,ca-mi-ón,mión,ón,ca,mi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,croacia,hiato,cro-a-cia,cro-a-cia,a,cia,cro,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,bohemio,hiato con h,bo-he-mio,bo-he-mi-o,he,mi,bo,he,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,aislado,diptongo,ais-la-do,a-isl-a-do,la,a,ais,isl,frontera consonántica desplazada | separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica incoherente con la tónica que marcó el propio modelo
+qwen3.8,minima,3,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,piola,diptongo,pio-la,pi-o-la,pio,o,—,pi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,triunfo,diptongo,triun-fo,trium-fos,triun,trium,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,boa,hiato,bo-a,boa,bo,boa,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,enmohecido,hiato con h,en-mo-he-ci-do,en-mo-he-ci-do,ci,he,he,mo,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,amortiguo,diptongo,a-mor-ti-guo,a-mor-ti-guo,ti,mor,mor,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,zaino,diptongo,zai-no,za-i-no,zai,i,—,za,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,treinta,diptongo,trein-ta,trei-nta,trein,trei,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,europa,diptongo,eu-ro-pa,eu-ro-pa,ro,eu,eu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cierto,diptongo,cier-to,ci-er-to,cier,er,—,ci,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,guapo,diptongo,gua-po,guapo,gua,guapo,—,—,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tuo-so,tuo,cua,fruc, fruc,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,3,heroico,diptongo,he-roi-co,he-ro-i-co,roi,ro,he,he,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,estudiéis,triptongo,es-tu-diéis,es-tu-di-éis,diéis,éis,tu,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,tiempo,diptongo,tiem-po,tien-po,tiem,tien,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,oído,hiato acentual,o-í-do,oi-í-do,í,í,o,oi,alteró las letras o tildes de la palabra,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,neutro,diptongo,neu-tro,nue-tro,neu,nue,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,feudo,diptongo,feu-do,feudo,feu,feudo,—,—,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,río,hiato acentual,rí-o,río,rí,río,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,tío,hiato acentual,tí-o,tío,tí,tío,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,estoico,diptongo,es-toi-co,es-to-i-co,toi,to,es,es,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,búho,hiato con h,bú-ho,bú-ho,bú,bu,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,3,día,hiato acentual,dí-a,día,dí,día,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,idioma,diptongo,i-dio-ma,i-di-o-ma,dio,di,i,i,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,serio,diptongo,se-rio,se-rio,se,rio,—,se,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,energía,hiato acentual,e-ner-gí-a,e-nér-gi-a,gí,ner,ner,e,alteró las letras o tildes de la palabra,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,agua,diptongo,a-gua,a-gua,a,agua,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,3,construir,diptongo,cons-truir,con-strui-r,truir,strui,cons,con,frontera consonántica de más | frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fía,fí,fía,gra,gra,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,zoo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,alcohol,hiato con h,al-co-hol,al-co-hol,hol,co,co,al,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,aeronave,hiato,a-e-ro-na-ve,a-e-ro-na-ve,na,ro,ro,e,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,héroe,hiato,hé-ro-e,hé-ro-e,hé,he,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,minima,3,abuelo,diptongo,a-bue-lo,a-bue-lo,bue,lo,a,bue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cuota,diptongo,cuo-ta,cua-ta,cuo,cua,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,individuo,diptongo,in-di-vi-duo,in-di-viduo,vi,vi,di,di,frontera consonántica omitida,,
+qwen3.8,minima,3,huir,diptongo,huir,hu-ir,huir,ir,—,hu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,di,di,or,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,oblicuo,diptongo,o-bli-cuo,o-bli-cuo,bli,cua,o,bli,,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,bahía,hiato con h,ba-hí-a,ba-hía,hí,hía,ba,ba,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,minima,3,farmacia,diptongo,far-ma-cia,far-ma-cia,ma,far,far,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,paisaje,diptongo,pai-sa-je,pai-sa-je,sa,pai,pai,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,aceituna,diptongo,a-cei-tu-na,a-cei-tu-na,tu,cei,cei,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,egoísta,hiato acentual,e-go-ís-ta,e-gois-ta,ís,gois,go,e,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,minima,3,cruel,diptongo,cruel,cru-el,cruel,el,—,cru,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,aire,diptongo,ai-re,ai-re,ai,re,—,ai,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,auto,diptongo,au-to,au-to,au,to,—,au,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,real,hiato,re-al,re-al,al,re,re,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,veinte,diptongo,vein-te,vei-n-te,vein,n,—,vei,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,deuda,diptongo,deu-da,deu-da,deu,da,—,deu,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,hielo,diptongo,hie-lo,hie-lo,hie,lo,—,hie,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,almohada,hiato con h,al-mo-ha-da,al-mo-ha-da,ha,mo,mo,al,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cohete,hiato con h,co-he-te,co-he-te,he,co,co,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,boina,diptongo,boi-na,bo-i-na,boi,i,—,bo,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,suave,diptongo,sua-ve,su-a-ve,sua,ve,—,a,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,huida,diptongo,hui-da,hui-da,hui,da,—,hui,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,saeta,hiato,sa-e-ta,se-ta,e,se,sa,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,aorta,hiato,a-or-ta,ao-rta,or,rt,a,ao,frontera consonántica desplazada | fusionó un hiato en diptongo,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,fea,hiato,fe-a,fea,fe,fea,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,diario,diptongo,dia-rio,di-a-rio,dia,a,—,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,viola,diptongo,vio-la,vi-o-la,vio,vi,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,proa,hiato,pro-a,pro-a,pro,a,—,pro,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,roedor,hiato,ro-e-dor,roe-dor,dor,roe,e,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cuatro,diptongo,cua-tro,cu-a-tro,cua,a,—,cu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,buitre,diptongo,bui-tre,bui-tre,bui,tre,—,bui,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,ambiguo,diptongo,am-bi-guo,am-bi-guo,bi,guo,am,bi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cauto,diptongo,cau-to,cau-to,cau,to,—,cau,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,leal,hiato,le-al,le-al,al,le,le,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,reina,diptongo,rei-na,rei-na,rei,na,—,rei,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,seudo,diptongo,seu-do,seu-do,seu,do,—,seu,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,rioja,diptongo,rio-ja,ri-o-ja,rio,o,—,ri,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,viudo,diptongo,viu-do,vi-u-do,viu,u,—,vi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,boato,hiato,bo-a-to,bo-a-to,a,to,bo,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,poeta,hiato,po-e-ta,po-e-ta,e,ta,po,e,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,troica,diptongo,troi-ca,tro-i-ca,troi,ca,—,i,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cuadro,diptongo,cua-dro,cua-dro,cua,dro,—,cua,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,nuevo,diptongo,nue-vo,nue-vo,nue,vo,—,nue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,braile,diptongo,brai-le,brai-le,brai,raile,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,reglas,1,meollo,hiato,me-o-llo,me-o-ll,o,o,me,me,alteró las letras o tildes de la palabra,,
+qwen3.8,reglas,1,diamante,diptongo,dia-man-te,di-a-man-te,man,man,dia,a,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,quiero,diptongo,quie-ro,quie-ro,quie,ro,—,quie,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,camión,diptongo,ca-mión,ca-mi-ón,mión,ón,ca,mi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,croacia,hiato,cro-a-cia,cro-a-cia,a,cia,cro,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,bohemio,hiato con h,bo-he-mio,bo-he-mio,he,mio,bo,he,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,moira,diptongo,moi-ra,moi-ra,moi,ra,—,moi,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,huevo,diptongo,hue-vo,hue-vo,hue,vo,—,hue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,antiguo,diptongo,an-ti-guo,an-ti-guo,ti,guo,an,ti,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,audaz,diptongo,au-daz,au-daz,daz,au,au,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,peaje,hiato,pe-a-je,pe-a-je,a,je,pe,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,aceite,diptongo,a-cei-te,a-cei-te,cei,te,a,cei,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,triunfo,diptongo,triun-fo,tri-un-fro,triun,un,—,tri,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,boa,hiato,bo-a,bo-a,bo,a,—,bo,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,enmohecido,hiato con h,en-mo-he-ci-do,en-mo-he-ci-do,ci,he,he,mo,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,guante,diptongo,guan-te,guan-te,guan,gu,—,—,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,reglas,1,abuela,diptongo,a-bue-la,a-bue-la,bue,la,a,bue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,amortiguo,diptongo,a-mor-ti-guo,a-morti-guo,ti,guo,mor,rti,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),pretónica incoherente con la tónica que marcó el propio modelo
+qwen3.8,reglas,1,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-puer-to,puer,to,ro,puer,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,zaino,diptongo,zai-no,za-i-no,zai,i,—,za,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,austral,diptongo,aus-tral,aus-tral,tral,aus,aus,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,silencio,diptongo,si-len-cio,si-len-cio,len,le,si,si,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,reglas,1,loa,hiato,lo-a,lo-a,lo,a,—,lo,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,guapo,diptongo,gua-po,gu-a-po,gua,a,—,gu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,juego,diptongo,jue-go,jue-go,jue,go,—,jue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tu-o-so,tuo,fruc,fruc,in,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,novia,diptongo,no-via,no-via,no,via,—,no,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,ahijado,hiato con h,a-hi-ja-do,a-hi-ja-do,ja,hi,hi,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,heroico,diptongo,he-roi-co,he-rói-co,roi,rói,he,he,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,jesuita,diptongo,je-sui-ta,jesui-ta,sui,ta,je,jesui,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,rabia,diptongo,ra-bia,ra-bia,ra,bia,—,ra,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,estudiéis,triptongo,es-tu-diéis,es-tu-di-éis,diéis,éis,tu,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,tiempo,diptongo,tiem-po,tiem-po,tiem,po,—,tiem,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,claustro,diptongo,claus-tro,clau-stro,claus,stro,—,clau,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,feudo,diptongo,feu-do,feudo,feu,feudo,—,—,frontera consonántica omitida,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,río,hiato acentual,rí-o,río,rí,río,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,tío,hiato acentual,tí-o,tío,tí,tío,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,premio,diptongo,pre-mio,pre-mio,pre,mio,—,pre,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,estoico,diptongo,es-toi-co,es-tói-co,toi,tóico,es,es,alteró las letras o tildes de la palabra,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,reglas,1,día,hiato acentual,dí-a,día,dí,día,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,1,teatro,hiato,te-a-tro,tea-tro,a,te,te,—,fusionó un hiato en diptongo,la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,lluvia,diptongo,llu-via,llu-via,llu,via,—,llu,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,agua,diptongo,a-gua,a-gua,a,gua,—,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,construir,diptongo,cons-truir,cons-trui-r,truir,r,cons,trui,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fí-a,fí,fí,gra,gra,fusionó un hiato en diptongo,,
+qwen3.8,reglas,1,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,zoo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,alcohol,hiato con h,al-co-hol,al-co-hol,hol,co,co,al,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,fuego,diptongo,fue-go,fue-go,fue,go,—,fue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,abuelo,diptongo,a-bue-lo,a-bue-lo,bue,lo,a,bue,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,fuente,diptongo,fuen-te,fuen-te,fuen,te,—,fuen,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cuota,diptongo,cuo-ta,cu-o-ta,cuo,o,—,cu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cuerpo,diptongo,cuer-po,cuer-po,cuer,po,—,cuer,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,continuo,diptongo,con-ti-nuo,con-ti-nuo,ti,ti,con,n,,,eligió otra sílaba como pretónica (silabeo y tónica correctos)
+qwen3.8,reglas,1,individuo,diptongo,in-di-vi-duo,in-di-vi-du-o,vi,du,di,vi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,huir,diptongo,huir,hu-ir,huir,ir,—,hu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,di,di,or,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,poseer,hiato,po-se-er,po-se-er,er,se,se,po,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,oblicuo,diptongo,o-bli-cuo,o-bli-cuo,bli,cuo,o,bli,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,oriundo,diptongo,o-riun-do,o-ri-un-do,riun,un,o,ri,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,farmacia,diptongo,far-ma-cia,far-ma-cia,ma,cia,far,ma,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,1,cruel,diptongo,cruel,cru-el,cruel,el,—,cru,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,veinte,diptongo,vein-te,vei-n-te,vein,te,—,n,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,diosa,diptongo,dio-sa,di-o-sa,dio,o,—,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cohete,hiato con h,co-he-te,co-ho-te,he,ho,co,co,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,suave,diptongo,sua-ve,sau-ve,sua,ve,—,sau,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,aorta,hiato,a-or-ta,ao-r-ta,or,r,a,ao,frontera consonántica de más | fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,ausente,diptongo,au-sen-te,aus-en-te,sen,te,au,en,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,viola,diptongo,vio-la,vi-o-la,vio,o,—,vi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuatro,diptongo,cua-tro,cua-tro,cua,tro,—,cua,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,buitre,diptongo,bui-tre,bui-tre,bui,tre,—,bui,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,paella,hiato,pa-e-lla,pe-a-lla,e,a,pa,pe,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,baile,diptongo,bai-le,bai-le,bai,le,—,bai,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,seudo,diptongo,seu-do,seud-o,seu,seud,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,viaje,diptongo,via-je,via-je,via,je,—,via,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,rioja,diptongo,rio-ja,ri-o-ja,rio,o,—,ri,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,viudo,diptongo,viu-do,vi-u-do,viu,u,—,vi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuadro,diptongo,cua-dro,cua-dro,cua,dro,—,cua,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,maestra,hiato,ma-es-tra,maes-tra,es,maes,ma,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,braile,diptongo,brai-le,brai-le,brai,le,—,brai,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,mahoma,hiato con h,ma-ho-ma,mo-ha-ma,ho,ha,ma,mo,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,leandro,hiato,le-an-dro,lean-dro,an,lean,le,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,meollo,hiato,me-o-llo,me-ol-lo,o,lo,me,ol,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,diamante,diptongo,dia-man-te,dia-man-te,man,te,dia,man,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,camión,diptongo,ca-mión,ca-mi-ón,mión,ón,ca,mi,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,maestro,hiato,ma-es-tro,maes-tro,es,tro,ma,maes,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,peaje,hiato,pe-a-je,pea-je,a,je,pe,pea,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,aceite,diptongo,a-cei-te,a-cei-te,cei,te,a,cei,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,leopardo,hiato,le-o-par-do,leo-par-do,par,par,o,leo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,triunfo,diptongo,triun-fo,triun-flo,triun,flo,—,triun,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,guante,diptongo,guan-te,guan-te,guan,te,—,guan,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,ruido,diptongo,rui-do,ru-i-do,rui,i,—,ru,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,aeropuerto,hiato,a-e-ro-puer-to,a-e-ro-puer-to,puer,to,ro,puer,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,treinta,diptongo,trein-ta,trei-n-ta,trein,n,—,trei,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cierto,diptongo,cier-to,cier-to,cier,to,—,cier,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tuo-so,tuo,tu,fruc,fruc,,la tónica no es una sílaba de su propio silabeo,
+qwen3.8,reglas,2,heroico,diptongo,he-roi-co,he-rói-co,roi,rói,he,he,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,jesuita,diptongo,je-sui-ta,jesu-i-ta,sui,i,je,jesu,frontera consonántica omitida | separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,tiempo,diptongo,tiem-po,tien-po,tiem,po,—,tien,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,hierro,diptongo,hie-rro,hier-ro,hie,ro,—,hier,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,viento,diptongo,vien-to,vien-to,vien,to,—,vien,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,claustro,diptongo,claus-tro,claus-tro,claus,tro,—,claus,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,neutro,diptongo,neu-tro,neu-tro,neu,tro,—,neu,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,tío,hiato acentual,tí-o,ti-o,tí,ti,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,peine,diptongo,pei-ne,pei-ne,pei,ne,—,pei,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,estoico,diptongo,es-toi-co,es-tói-co,toi,tói,es,es,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,teatro,hiato,te-a-tro,te-a-tro,a,tro,te,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,idioma,diptongo,i-dio-ma,i-di-o-ma,dio,o,i,di,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,creer,hiato,cre-er,cre-er,er,cre,cre,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuando,diptongo,cuan-do,cua-n-do,cuan,n,—,cua,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,construir,diptongo,cons-truir,cons-tru-ir,truir,tru,cons,cons,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fí-a,fí,fí,gra,gra,fusionó un hiato en diptongo,,
+qwen3.8,reglas,2,leer,hiato,le-er,le-er,er,le,le,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,zoo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,puerto,diptongo,puer-to,puer-to,puer,to,—,puer,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,fuente,diptongo,fuen-te,fuen-te,fuen,te,—,fuen,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuota,diptongo,cuo-ta,cua-to,cuo,cua,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,cuarto,diptongo,cuar-to,cua-r-to,cuar,to,—,r,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cuerpo,diptongo,cuer-po,cuer-po,cuer,po,—,cuer,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,individuo,diptongo,in-di-vi-duo,in-di-vid-u-o,vi,u,di,vid,frontera consonántica desplazada | separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,fluido,diptongo,flui-do,flu-i-do,flui,i,—,flu,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,di,di,or,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,poseer,hiato,po-se-er,po-se-er,er,se,se,po,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,oriundo,diptongo,o-riun-do,o-rí-un-do,riun,rí,o,o,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,2,paisaje,diptongo,pai-sa-je,pai-sa-je,sa,je,pai,sa,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,2,cruel,diptongo,cruel,cru-el,cruel,el,—,cru,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,aéreo,hiato,a-é-re-o,a-ré-o,é,ré,a,a,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,veinte,diptongo,vein-te,vei-n-te,vein,n,—,vei,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,ciudad,diptongo,ciu-dad,ciu-dad,dad,ciu,ciu,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,almohada,hiato con h,al-mo-ha-da,al-mo-ha-da,ha,mo,mo,al,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,cohete,hiato con h,co-he-te,co-ho-te,he,ho,co,co,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,saeta,hiato,sa-e-ta,sa-e-ta,e,sa,sa,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,caimán,diptongo,cai-mán,ca-i-mán,mán,mán,cai,i,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,diario,diptongo,dia-rio,di-a-rio,dia,rio,—,a,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,viola,diptongo,vio-la,vi-o-la,vio,vi,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,roedor,hiato,ro-e-dor,ro-e-dor,dor,ro,e,—,,palabra aguda marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,paella,hiato,pa-e-lla,pa-el-la,e,pa,pa,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,seudo,diptongo,seu-do,seo-do,seu,seo,—,—,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,miedo,diptongo,mie-do,mied-o,mie,mied,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,boato,hiato,bo-a-to,bo-a-to,a,bo,bo,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,poeta,hiato,po-e-ta,po-e-ta,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,duodeno,diptongo,duo-de-no,du-o-de-no,de,de,duo,o,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,maestra,hiato,ma-es-tra,ma-es-tra,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,meollo,hiato,me-o-llo,me-ol-lo,o,ol,me,me,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,croacia,hiato,cro-a-cia,cro-a-cia,a,cro,cro,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,cuidar,diptongo,cui-dar,cui-dar,dar,cui,cui,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,maestro,hiato,ma-es-tro,ma-es-tro,es,ma,ma,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,aislado,diptongo,ais-la-do,ai-sla-do,la,sla,ais,ai,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,audaz,diptongo,au-daz,au-daz,daz,au,au,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,neurona,diptongo,neu-ro-na,neu-ro-na,ro,neu,neu,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,cierre,diptongo,cie-rre,cier-re,cie,cier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,enmohecido,hiato con h,en-mo-he-ci-do,en-mo-he-ci-do,ci,he,he,mo,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,amortiguo,diptongo,a-mor-ti-guo,a-mor-ti-gu-o,ti,mor,mor,a,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,zaino,diptongo,zai-no,za-i-no,zai,za,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,austral,diptongo,aus-tral,aus-tral,tral,aus,aus,—,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,treinta,diptongo,trein-ta,trei-n-ta,trein,n,—,trei,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,trofeo,hiato,tro-fe-o,tro-fe-o,fe,tro,tro,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,diurético,diptongo,diu-ré-ti-co,di-u-ré-ti-co,ré,ré,diu,u,separó un diptongo o triptongo (hiato falso),,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,poema,hiato,po-e-ma,po-e-ma,e,po,po,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,infructuoso,diptongo,in-fruc-tuo-so,in-fruc-tu-o-so,tuo,tu,fruc,fruc,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,ahijado,hiato con h,a-hi-ja-do,a-hi-ja-do,ja,hi,hi,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,heroico,diptongo,he-roi-co,he-ro-i-co,roi,ro,he,he,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,estudiéis,triptongo,es-tu-diéis,es-tu-dí-eis,diéis,dí,tu,tu,alteró las letras o tildes de la palabra,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,hierro,diptongo,hie-rro,hier-ro,hie,hier,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,claustro,diptongo,claus-tro,clau-stro,claus,clau,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,europeo,hiato,eu-ro-pe-o,eu-ro-pe-o,pe,ro,ro,eu,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,tío,hiato acentual,tí-o,tío,tí,tío,—,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,teatro,hiato,te-a-tro,tea-tro,a,tea,te,—,fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,idioma,diptongo,i-dio-ma,i-di-o-ma,dio,di,i,i,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,creer,hiato,cre-er,cree-r,er,cree,cre,—,frontera consonántica de más | fusionó un hiato en diptongo,tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,construir,diptongo,cons-truir,con-s-tru-ir,truir,ru,cons,tr,frontera consonántica de más | separó un diptongo o triptongo (hiato falso),la tónica no es una sílaba de su propio silabeo,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,geografía,hiato acentual,ge-o-gra-fí-a,geo-gra-fí-a,fí,fí,gra,gra,fusionó un hiato en diptongo,,
+qwen3.8,reglas,3,zoológico,hiato,zo-o-ló-gi-co,zoo-ló-gi-co,ló,ló,o,zoo,fusionó un hiato en diptongo,,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,alcohol,hiato con h,al-co-hol,al-co-hol,hol,co,co,al,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,prohibir,hiato con h,pro-hi-bir,pro-hi-bir,bir,hi,hi,pro,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,oasis,hiato,o-a-sis,o-a-sis,a,sis,o,a,,palabra grave marcada como aguda,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,puerta,diptongo,puer-ta,pue-rta,puer,pue,—,—,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,individuo,diptongo,in-di-vi-duo,in-di-vi-du-o,vi,vi,di,di,separó un diptongo o triptongo (hiato falso),,
+qwen3.8,reglas,3,huir,diptongo,huir,hui-r,huir,hui,—,—,frontera consonántica de más,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,coordinar,hiato,co-or-di-nar,co-or-di-nar,nar,or,di,co,,palabra aguda marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,cooperar,hiato,co-o-pe-rar,co-o-pe-rar,rar,pe,pe,o,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,oblicuo,diptongo,o-bli-cuo,o-bli-cu-o,bli,cu,o,bli,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,rehusar,hiato con h,re-hu-sar,re-hu-sar,sar,hu,hu,re,,palabra aguda marcada como grave,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,farmacia,diptongo,far-ma-cia,far-ma-cia,ma,far,far,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,paisaje,diptongo,pai-sa-je,pai-sa-je,sa,pai,pai,—,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,aceituna,diptongo,a-cei-tu-na,a-cei-tu-na,tu,cei,cei,a,,palabra grave marcada como esdrújula,pretónica errada por arrastre de un error previo (silabeo o tónica)
+qwen3.8,reglas,3,toalla,hiato,to-a-lla,to-al-la,a,al,to,to,frontera consonántica desplazada,tónica errada y silabeo distinto al oro (doble error),
+qwen3.8,reglas,3,cruel,diptongo,cruel,cru-el,cruel,cru,—,—,separó un diptongo o triptongo (hiato falso),tónica errada y silabeo distinto al oro (doble error),

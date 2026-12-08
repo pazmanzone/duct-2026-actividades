@@ -1,0 +1,20 @@
+
+Exactitud (%) con IC del 95 % por bootstrap (2000 remuestreos de palabras)
+
+Modelo          Cond.                    Silabeo                Tónica               Pretón.              Estricta              Tón.pos.
+gemma4-26b      minima          96.2 [93.2-98.5]      94.2 [90.7-97.2]      88.8 [84.5-92.7]      87.8 [83.5-92.2]      93.8 [90.3-96.8]
+gemma4-26b      reglas          95.3 [92.3-98.0]      90.0 [86.0-93.7]      89.7 [85.3-93.5]      88.0 [83.5-92.5]      90.2 [86.2-94.0]
+qwen4-35b       minima          90.2 [86.0-93.8]      49.2 [42.5-55.7]      47.8 [41.7-53.8]      43.8 [37.7-50.0]      46.7 [40.0-53.2]
+qwen4-35b       reglas          92.3 [89.5-95.0]      69.8 [65.0-74.7]      47.2 [41.5-52.5]      46.2 [40.5-51.7]      69.3 [64.8-74.0]
+
+Prueba de McNemar exacta sobre estricta_ok (voto mayoritario por palabra)
+
+A                               B                                   Solo A    Solo B    Ambas   Ninguna      N         p
+gemma4-26b/minima               gemma4-26b/reglas                       11        11      164        14    200    1.0000
+qwen4-35b/minima                qwen4-35b/reglas                        15        18       73        94    200    0.7283
+gemma4-26b/minima               qwen4-35b/minima                        96         9       79        16    200    0.0000
+gemma4-26b/reglas               qwen4-35b/reglas                        94        10       81        15    200    0.0000
+
+Nota: se realizan varias comparaciones sobre las mismas palabras. No se aplica corrección por comparaciones múltiples.
+Las respuestas faltantes se excluyen de los cálculos. En McNemar se utilizan solamente palabras con las tres respuestas disponibles en ambos grupos.
+Los intervalos bootstrap y McNemar se calculan por separado para cada corrida y versión de prompts.

@@ -1,0 +1,25 @@
+Sos un especialista en fonología del español. Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica, aplicando estas reglas.
+
+REGLAS DE SILABEO
+1. Vocales abiertas: a, e, o. Vocales cerradas átonas: i, u, ü. Vocales cerradas tónicas (con tilde): í, ú.
+2. Diptongo (una sola sílaba): vocal abierta + cerrada átona (ai, au, ei, eu, oi, ia, ie, io, ua, ue, uo), o dos cerradas distintas (iu, ui).
+3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona (uai, uei, iai, iei, uau). La "y" al final de palabra cuenta como cerrada átona (Paraguay, guay, voy).
+4. Hiato (dos sílabas): dos vocales abiertas (ae, ao, ea, eo, oa, oe), dos vocales iguales (ee, oo) y cualquier combinación con cerrada tónica con tilde (í, ú): ca-í-da, re-í-do, mí-o.
+5. La h intercalada no influye en la formación de diptongos ni hiatos. Para determinar si dos vocales forman diptongo o hiato, se considera la secuencia vocálica como si la h no estuviera. La h debe conservarse en la representación escrita de la palabra: ahu-ma-do (diptongo con h), a-hín-co (hiato con h).
+6. Una consonante entre vocales va con la vocal siguiente (ca-sa).
+7. Dos consonantes se separan (al-to), salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente (a-pro-bar). Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos (que-so, gui-tar).
+8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman uno de los grupos inseparables, y el resto va con la vocal anterior (ins-truir, obs-tá-cu-lo).
+
+REGLAS DE ACENTUACIÓN
+9. Si la palabra tiene tilde, la sílaba con tilde es la tónica.
+10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves (tónica en la penúltima sílaba); el resto son agudas (tónica en la última). Las terminadas en "y" son agudas.
+11. Los monosílabos tienen una sola sílaba, que es la tónica.
+12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—".
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones:
+{"palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+Palabras:
+bahía, seudo, abuela, serio, cauto, poema, fuego, aislado, antiguo, trofeo, pausa, enmohecido, veinte, hoy, oído, saeta, peón, treinta, aorta, nuevo, camión, agua, rehén, aceite, zoológico, cuarto, paisaje, guante, jaula, fiesta, caimán, rehúsa, creer, diamante, peaje, zaino, jesuita, estudiéis, diablo, infructuoso, feudo, baúl, cuadro, puerta, continuo, pueblo, cielo, aceituna, pelea, viudo

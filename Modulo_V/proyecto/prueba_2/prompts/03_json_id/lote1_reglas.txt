@@ -1,0 +1,78 @@
+Sos un especialista en fonología del español. Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica, aplicando estas reglas.
+
+REGLAS DE SILABEO
+1. Vocales abiertas: a, e, o. Vocales cerradas átonas: i, u, ü. Vocales cerradas tónicas (con tilde): í, ú.
+2. Diptongo (una sola sílaba): vocal abierta + cerrada átona (ai, au, ei, eu, oi, ia, ie, io, ua, ue, uo), o dos cerradas distintas (iu, ui).
+3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona (uai, uei, iai, iei, uau). La "y" al final de palabra cuenta como cerrada átona (Paraguay, guay, voy).
+4. Hiato (dos sílabas): dos vocales abiertas (ae, ao, ea, eo, oa, oe), dos vocales iguales (ee, oo) y cualquier combinación con cerrada tónica con tilde (í, ú): ca-í-da, re-í-do, mí-o.
+5. La h intercalada no influye en la formación de diptongos ni hiatos. Para determinar si dos vocales forman diptongo o hiato, se considera la secuencia vocálica como si la h no estuviera. La h debe conservarse en la representación escrita de la palabra: ahu-ma-do (diptongo con h), a-hín-co (hiato con h).
+6. Una consonante entre vocales va con la vocal siguiente (ca-sa).
+7. Dos consonantes se separan (al-to), salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente (a-pro-bar). Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos (que-so, gui-tar).
+8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman uno de los grupos inseparables, y el resto va con la vocal anterior (ins-truir, obs-tá-cu-lo).
+
+REGLAS DE ACENTUACIÓN
+9. Si la palabra tiene tilde, la sílaba con tilde es la tónica.
+10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves (tónica en la penúltima sílaba); el resto son agudas (tónica en la última). Las terminadas en "y" son agudas.
+11. Los monosílabos tienen una sola sílaba, que es la tónica.
+12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—".
+
+La entrada está en formato JSON. Cada palabra tiene un identificador único (id). Conservá exactamente el id correspondiente a cada palabra en la respuesta.
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones. Cada línea debe tener estos cinco campos:
+{"id": "...", "palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+Entrada:
+[
+  {"id": "001", "palabra": "viola"},
+  {"id": "002", "palabra": "real"},
+  {"id": "003", "palabra": "leal"},
+  {"id": "004", "palabra": "abuelo"},
+  {"id": "005", "palabra": "cierre"},
+  {"id": "006", "palabra": "diurético"},
+  {"id": "007", "palabra": "maíz"},
+  {"id": "008", "palabra": "geografía"},
+  {"id": "009", "palabra": "cohete"},
+  {"id": "010", "palabra": "quiero"},
+  {"id": "011", "palabra": "gracia"},
+  {"id": "012", "palabra": "zoilo"},
+  {"id": "013", "palabra": "león"},
+  {"id": "014", "palabra": "bohemio"},
+  {"id": "015", "palabra": "audaz"},
+  {"id": "016", "palabra": "auto"},
+  {"id": "017", "palabra": "austral"},
+  {"id": "018", "palabra": "mohín"},
+  {"id": "019", "palabra": "diurno"},
+  {"id": "020", "palabra": "toalla"},
+  {"id": "021", "palabra": "ahijado"},
+  {"id": "022", "palabra": "reo"},
+  {"id": "023", "palabra": "hierro"},
+  {"id": "024", "palabra": "aire"},
+  {"id": "025", "palabra": "cuatro"},
+  {"id": "026", "palabra": "croacia"},
+  {"id": "027", "palabra": "oigo"},
+  {"id": "028", "palabra": "heroico"},
+  {"id": "029", "palabra": "paraíso"},
+  {"id": "030", "palabra": "leer"},
+  {"id": "031", "palabra": "país"},
+  {"id": "032", "palabra": "poseer"},
+  {"id": "033", "palabra": "claustro"},
+  {"id": "034", "palabra": "coordinar"},
+  {"id": "035", "palabra": "rehusar"},
+  {"id": "036", "palabra": "reír"},
+  {"id": "037", "palabra": "fluido"},
+  {"id": "038", "palabra": "idea"},
+  {"id": "039", "palabra": "maestro"},
+  {"id": "040", "palabra": "rioja"},
+  {"id": "041", "palabra": "paella"},
+  {"id": "042", "palabra": "huir"},
+  {"id": "043", "palabra": "aéreo"},
+  {"id": "044", "palabra": "tío"},
+  {"id": "045", "palabra": "reina"},
+  {"id": "046", "palabra": "huevo"},
+  {"id": "047", "palabra": "triunfo"},
+  {"id": "048", "palabra": "lluvia"},
+  {"id": "049", "palabra": "buey"},
+  {"id": "050", "palabra": "novia"}
+]

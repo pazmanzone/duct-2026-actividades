@@ -1,0 +1,469 @@
+Voy a procesar cada palabra según las reglas de silabeo y acentuación.
+
+Analicemos una por una:
+
+1. **viola**: vi-o-la (3). Grabe (termina en vocal) → tónica "o". Pretónica "vi".
+2. **real**: re-al (2). Grabe (termina en consonante... termina en "l"? No, "l" es consonante. Termina en consonante que no es n/s → aguda). Tónica "al". Pretónica "re".
+3. **leal**: le-al (2). Termina en "l" → aguda. Tónica "al". Pretónica "re"→"le".
+4. **abuelo**: a-bue-lo (3). Termina en vocal → grave. Tónica "bue". Pretónica "a".
+5. **cierre**: cier-re (2). Termina en "e" (vocal) → grave. Tónica "cier". Pretónica —.
+6. **diurético**: di-u-ré-ti-co (5). Tilde en é → tónica "ré". Pretónica "u".
+7. **maíz**: ma-íz (2). Tilde en í → tónica "íz". Pretónica "ma".
+8. **geografía**: geo-gra-fí-a (4). Tilde en í → tónica "fí". Pretónica "gra".
+9. **cohete**: co-ho-te (3). Termina en vocal → grave. Tónica "ho". Pretónica "co".
+10. **quiero**: quie-ro (2). Termina en vocal → grave. Tónica "quie". Pretónica —.
+11. **gracia**: gra-cia (2). Termina en vocal → grave. Tónica "gra". Pretónica —.
+12. **zoilo**: zoi-lo (2). Termina en vocal → grave. Tónica "zoi". Pretónica —.
+13. **león**: le-ón (2). Tilde en ó → tónica "ón". Pretónica "le".
+14. **bohemio**: bo-he-mio (3). Termina en vocal → grave. Tónica "he". Pretónica "bo".
+15. **audaz**: au-daz (2). Termina en "z" (consonante no n/s) → aguda. Tónica "daz". Pretónica "au".
+16. **auto**: au-to (2). Termina en vocal → grave. Tónica "au". Pretónica —.
+17. **austral**: aus-tral (2). Termina en "l" → aguda. Tónica "tral". Pretónica "aus".
+18. **mohín**: mo-hín (2). Tilde en í → tónica "hín". Pretónica "mo".
+19. **diurno**: diur-no (2). Termina en vocal → grave. Tónica "diur". Pretónica —.
+20. **toalla**: to-a-lla (3). Termina en vocal → grave. Tónica "a". Pretónica "to".
+21. **ahijado**: a-hi-ja-do (4). Termina en vocal → grave. Tónica "ja". Pretónica "hi".
+22. **reo**: re-o (2). Termina en vocal → grave. Tónica "re". Pretónica —.
+23. **hierro**: hier-ro (2). Termina en "o" (consonante no n/s) → aguda. Tónica "ro". Pretónica "hier".
+24. **aire**: ai-re (2). Termina en vocal → grave. Tónica "ai". Pretónica —.
+25. **cuatro**: cua-tro (2). Termina en "o" (consonante) → aguda. Tónica "tro". Pretónica "cua".
+26. **croacia**: cro-a-cia (3). Termina en vocal → grave. Tónica "a". Pretónica "cro".
+27. **oigo**: oi-go (2). Termina en vocal → grave. Tónica "oi". Pretónica —.
+28. **heroico**: he-rói-co (3). Tilde en í → tónica "rói". Pretónica "he".
+29. **paraíso**: pa-ra-í-so (4). Tilde en í → tónica "í". Pretónica "ra".
+30. **leer**: le-er (2). Termina en vocal → grave. Tónica "le". Pretónica —.
+31. **país**: pa-ís (2). Tilde en í → tónica "ís". Pretónica "pa".
+32. **poseer**: po-se-er (3). Termina en vocal → grave. Tónica "se". Pretónica "po".
+33. **claustro**: claus-tro (2). Termina en "o" → aguda. Tónica "tro". Pretónica "claus".
+34. **coordinar**: co-or-di-nar (4). Termina en vocal → grave. Tónica "di". Pretónica "or".
+35. **rehusar**: re-hu-sar (3). Termina en vocal → grave. Tónica "hu". Pretónica "re".
+36. **reír**: re-ír (2). Tilde en í → tónica "ír". Pretónica "re".
+37. **fluido**: flu-i-do (3). Termina en vocal → grave. Tónica "u". Pretónica "flu".
+38. **idea**: i-de-a (3). Termina en vocal → grave. Tónica "de". Pretónica "i".
+39. **maestro**: maes-tro (2). Termina en "o" → aguda. Tónica "tro". Pretónica "maes".
+40. **rioja**: ri-o-ja (3). Termina en vocal → grave. Tónica "o". Pretónica "ri".
+41. **paella**: pe-a-lla (3). Termina en vocal → grave. Tónica "a". Pretónica "pe".
+42. **huir**: huir (1). Monosílabo. Tónica "huir". Pretónica —.
+43. **aéreo**: a-é-re-o (4). Tilde en é → tónica "é". Pretónica "a".
+44. **tío**: tío (1)? "tío" = diptongo í-o? No, "í" es cerrada tónica (tilde), "o" abierta → hiato. Pero es una sílaba? i-ó? En realidad "tío" se escribe ío → í (cerrada tónica) + o (abierta) = hiato. Entonces 2 sílabas: ti-o. Tónica "ti". Pretónica —.
+
+Espera, "tío": t-i-o. "i" con tilde = cerrada tónica, "o" abierta. Hiato → ti-o. Sí, 2 sílabas. Tónica "ti" (por tilde). Pretónica —.
+
+45. **reina**: rei-na (2). Termina en vocal → grave. Tónica "rei". Pretónica —.
+46. **huevo**: hue-vo (2). Termina en vocal → grave. Tónica "hue". Pretónica —.
+47. **triunfo**: triun-flo (2). Termina en "o" → aguda. Tónica "fho". Pretónica "triun".
+48. **lluvia**: llu-via (2). Termina en vocal → grave. Tónica "llu". Pretónica —.
+49. **buey**: buey (1). Monosílabo (triptongo uey con y cerrada átona). Tónica "buey". Pretónica —.
+50. **novia**: no-via (2). Termina en vocal → grave. Tónica "no". Pretónica —.
+
+Verifico algunas:
+
+- **croacia**: c-r-o-a-c-i-a. "o-a" hiatos → cro-a-cia (3). Grave (termina vocal) → tónica penúltima "a". Pretónica "cro". ✓
+- **heroico**: h-e-r-o-i-c-o. "oi" diptongo. he-rói-co? "r" entre vocales va con siguiente. he-rói-co (3). Tónica "rói" (tilde). Pretónica "he". ✓
+- **diurético**: d-i-u-r-e-t-i-c-o. "iu" diptongo (dos cerradas). "e" abierta, "i" cerrada átona → "ti" diptongo. di-u-ré-ti-co (5). Tónica "ré". Pretónica "u". ✓
+- **coordinar**: c-o-o-r-d-i-n-a-r. "oo" hiato. "r" entre vocales va con siguiente? "or" grupo inseparable? "or" no está en la lista de inseparables (pr,pl,br,bl,fr,fl,gr,gl,cr,cl,tr,dr). "or" no es inseparable. Entonces se separa: o-r. co-or-di-nar (4). Grave → tónica "di". Pretónica "or". ✓
+- **maestro**: m-a-e-s-t-r-o. "ae" hiato, "es-tro": "s-t" separables → es-tro? "tro" grupo inseparable va con vocal. "s" antes de "t" entre vocales: s va con vocal anterior? "maes-tro": "ae" hiato → ma-es. "s" entre vocales va con siguiente → es-tro. "tro" inseparable. maes-tro (2). Aguda → "tro". Pretónica "maes". ✓
+- **claustro**: c-l-a-u-s-t-r-o. "au" diptongo. "s-t" se separa, "tro" inseparable. claus-tro (2). Aguda → "tro". Pretónica "claus". ✓
+- **austral**: a-u-s-t-r-a-l. "au" diptongo. "s-t" separa, "tra"? "tr" inseparable va con vocal siguiente "a" → "tral". aus-tral (2). Aguda → "tral". Pretónica "aus". ✓
+
+Ahora respondo.
+
+
+{"palabra": "viola", "silabeo": "vi-o-la", "tonica": "o", "pretonica": "vi"}
+{"palabra": "real", "silabeo": "re-al", "tonica": "al", "pretonica": "re"}
+{"palabra": "leal", "silabeo": "le-al", "tonica": "al", "pretonica": "le"}
+{"palabra": "abuelo", "silabeo": "a-bue-lo", "tonica": "bue", "pretonica": "a"}
+{"palabra": "cierre", "silabeo": "cier-re", "tonica": "cier", "pretonica": "—"}
+{"palabra": "diurético", "silabeo": "di-u-ré-ti-co", "tonica": "ré", "pretonica": "u"}
+{"palabra": "maíz", "silabeo": "ma-íz", "tonica": "íz", "pretonica": "ma"}
+{"palabra": "geografía", "silabeo": "geo-gra-fí-a", "tonica": "fí", "pretonica": "gra"}
+{"palabra": "cohete", "silabeo": "co-ho-te", "tonica": "ho", "pretonica": "co"}
+{"palabra": "quiero", "silabeo": "quie-ro", "tonica": "quie", "pretonica": "—"}
+{"palabra": "gracia", "silabeo": "gra-cia", "tonica": "gra", "pretonica": "—"}
+{"palabra": "zoilo", "silabeo": "zoi-lo", "tonica": "zoi", "pretonica": "—"}
+{"palabra": "león", "silabeo": "le-ón", "tonica": "ón", "pretonica": "le"}
+{"palabra": "bohemio", "silabeo": "bo-he-mio", "tonica": "he", "pretonica": "bo"}
+{"palabra": "audaz", "silabeo": "au-daz", "tonica": "daz", "pretonica": "au"}
+{"palabra": "auto", "silabeo": "au-to", "tonica": "au", "pretonica": "—"}
+{"palabra": "austral", "silabeo": "aus-tral", "tonica": "tral", "pretonica": "aus"}
+{"palabra": "mohín", "silabeo": "mo-hín", "tonica": "hín", "pretonica": "mo"}
+{"palabra": "diurno", "silabeo": "diur-no", "tonica": "diur", "pretonica": "—"}
+{"palabra": "toalla", "silabeo": "to-a-lla", "tonica": "a", "pretonica": "to"}
+{"palabra": "ahijado", "silabeo": "a-hi-ja-do", "tonica": "ja", "pretonica": "hi"}
+{"palabra": "reo", "silabeo": "re-o", "tonica": "re", "pretonica": "—"}
+{"palabra": "hierro", "silabeo": "hier-ro", "tonica": "ro", "pretonica": "hier"}
+{"palabra": "aire", "silabeo": "ai-re", "tonica": "ai", "pretonica": "—"}
+{"palabra": "cuatro", "silabeo": "cua-tro", "tonica": "tro", "pretonica": "cua"}
+{"palabra": "croacia", "silabeo": "cro-a-cia", "tonica": "a", "pretonica": "cro"}
+{"palabra": "oigo", "silabeo": "oi-go", "tonica": "oi", "pretonica": "—"}
+{"palabra": "heroico", "silabeo": "he-rói-co", "tonica": "rói", "pretonica": "he"}
+{"palabra": "paraíso", "silabeo": "pa-ra-í-so", "tonica": "í", "pretonica": "ra"}
+{"palabra": "leer", "silabeo": "le-er", "tonica": "le", "pretonica": "—"}
+{"palabra": "país", "silabeo": "pa-ís", "tonica": "ís", "pretonica": "pa"}
+{"palabra": "poseer", "silabeo": "po-se-er", "tonica": "se", "pretonica": "po"}
+{"palabra": "claustro", "silabeo": "claus-tro", "tonica": "tro", "pretonica": "claus"}
+{"palabra": "coordinar", "silabeo": "co-or-di-nar", "tonica": "di", "pretonica": "or"}
+{"palabra": "rehusar", "silabeo": "re-hu-sar", "tonica": "hu", "pretonica": "re"}
+{"palabra": "reír", "silabeo": "re-ír", "tonica": "ír", "pretonica": "re"}
+{"palabra": "fluido", "silabeo": "flu-i-do", "tonica": "i", "pretonica": "flu"}
+{"palabra": "idea", "silabeo": "i-de-a", "tonica": "de", "pretonica": "i"}
+{"palabra": "maestro", "silabeo": "maes-tro", "tonica": "tro", "pretonica": "maes"}
+{"palabra": "rioja", "silabeo": "ri-o-ja", "tonica": "o", "pretonica": "ri"}
+{"palabra": "paella", "silabeo": "pe-a-lla", "tonica": "a", "pretonica": "pe"}
+{"palabra": "huir", "silabeo": "huir", "tonica": "huir", "pretonica": "—"}
+{"palabra": "aéreo", "silabeo": "a-é-re-o", "tonica": "é", "pretonica": "a"}
+{"palabra": "tío", "silabeo": "ti-o", "tonica": "ti", "pretonica": "—"}
+{"palabra": "reina", "silabeo": "rei-na", "tonica": "rei", "pretonica": "—"}
+{"palabra": "huevo", "silabeo": "hue-vo", "tonica": "hue", "pretonica": "—"}
+{"palabra": "triunfo", "silabeo": "triun-flo", "tonica": "flo", "pretonica": "triun"}
+{"palabra": "lluvia", "silabeo": "llu-via", "tonica": "llu", "pretonica": "—"}
+{"palabra": "buey", "silabeo": "buey", "tonica": "buey", "pretonica": "—"}
+{"palabra": "novia", "silabeo": "no-via", "tonica": "no", "pretonica": "—"}
+Analicemos cada palabra:
+
+1. **uruguay**: u-ru-guay (3). Termina en "y" → aguda. Tónica "guay". Pretónica "ru".
+2. **oasis**: o-a-sis (3). Termina en "s" → grave. Tónica "a". Pretónica "o".
+3. **loa**: lo-a (2). Termina en vocal → grave. Tónica "lo". Pretónica —.
+4. **oblicuo**: o-bli-cuo (3). Termina en vocal → grave. Tónica "bli". Pretónica "o".
+5. **energía**: e-ner-gí-a (4). Tilde en í → tónica "gí". Pretónica "ner".
+6. **neurona**: neu-ro-na (3). Termina en vocal → grave. Tónica "ro". Pretónica "neu".
+7. **cooperar**: co-o-pe-rar (4). Termina en vocal → grave. Tónica "pe". Pretónica "o".
+8. **moira**: moi-ra (2). Termina en vocal → grave. Tónica "moi". Pretónica —.
+9. **maestra**: maes-tra (2). Termina en vocal → grave. Tónica "maes". Pretónica —.
+10. **europa**: eu-ro-pa (3). Termina en vocal → grave. Tónica "ro". Pretónica "eu".
+11. **aeronave**: a-e-ro-na-ve (5). Termina en vocal → grave. Tónica "na". Pretónica "ro".
+12. **amortiguo**: a-mor-ti-guo (4). Termina en vocal → grave. Tónica "ti". Pretónica "mor".
+13. **héroe**: hé-ro-e (3). Tilde en e → tónica "hé". Pretónica —.
+14. **buitre**: bui-tre (2). Termina en "e" (consonante) → aguda. Tónica "tre". Pretónica "bui".
+15. **troica**: troi-ca (2). Termina en vocal → grave. Tónica "troi". Pretónica —.
+16. **aeropuerto**: a-e-ro-puer-to (5). Termina en "o" → aguda. Tónica "to". Pretónica "puer".
+17. **cuando**: cua-n-do (3). Termina en vocal → grave. Tónica "n". Pretónica "cua".
+18. **diosa**: di-o-sa (3). Termina en vocal → grave. Tónica "o". Pretónica "di".
+19. **cierto**: cier-to (2). Termina en "o" (consonante) → aguda. Tónica "to". Pretónica "cier".
+20. **cuidar**: cui-dar (2). Termina en vocal → grave. Tónica "cui". Pretónica —.
+21. **poeta**: po-e-ta (3). Termina en vocal → grave. Tónica "e". Pretónica "po".
+22. **cuerpo**: cuer-po (2). Termina en "o" (consonante) → aguda. Tónica "po". Pretónica "cuer".
+23. **búho**: bú-ho (2). Tilde en ú → tónica "bú". Pretónica —.
+24. **boa**: bo-a (2). Termina en vocal → grave. Tónica "bo". Pretónica —.
+25. **diario**: dia-rio (2). Termina en vocal → grave. Tónica "dia". Pretónica —.
+26. **neutro**: neu-tro (2). Termina en "o" (consonante) → aguda. Tónica "tro". Pretónica "neu".
+27. **siamesa**: sia-me-sa (3). Termina en vocal → grave. Tónica "me". Pretónica "sia".
+28. **oriundo**: o-rí-un-do (4). Tilde en i → tónica "rí". Pretónica "o".
+29. **causa**: cau-sa (2). Termina en vocal → grave. Tónica "cau". Pretónica —.
+30. **viaje**: via-je (2). Termina en "e" (consonante) → aguda. Tónica "je". Pretónica "via".
+31. **leandro**: lean-dro (2). Termina en vocal → grave. Tónica "lean". Pretónica —.
+32. **ahora**: a-ho-ra (3). Termina en vocal → grave. Tónica "ho". Pretónica "a".
+33. **guapo**: gua-po (2). Termina en vocal → grave. Tónica "gua". Pretónica —.
+34. **boato**: bo-a-to (3). Termina en vocal → grave. Tónica "a". Pretónica "bo".
+35. **raíz**: ra-íz (2). Tilde en í → tónica "íz". Pretónica "ra".
+36. **tiempo**: tien-po (2). Termina en "o" (consonante) → aguda. Tónica "po". Pretónica "tien".
+37. **fuente**: fuen-te (2). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "fuen".
+38. **cruel**: cru-el (2). Termina en "l" (consonante) → aguda. Tónica "el". Pretónica "cru".
+39. **ahogo**: a-ho-go (3). Termina en vocal → grave. Tónica "ho". Pretónica "a".
+40. **deuda**: deu-da (2). Termina en vocal → grave. Tónica "deu". Pretónica —.
+41. **rabia**: ra-bia (2). Termina en vocal → grave. Tónica "ra". Pretónica —.
+42. **vacío**: va-cí-o (3). Tilde en i → tónica "cí". Pretónica "va".
+43. **ruido**: ru-i-do (3). Termina en vocal → grave. Tónica "i". Pretónica "ru".
+44. **habéis**: ha-béis (2). Tilde en e → tónica "béis". Pretónica "ha".
+45. **vehículo**: ve-hí-cu-lo (4). Tilde en i → tónica "hí". Pretónica "ve".
+46. **ateo**: a-te-o (3). Termina en vocal → grave. Tónica "te". Pretónica "a".
+47. **piano**: pia-no (2). Termina en vocal → grave. Tónica "pia". Pretónica —.
+48. **paula**: pau-la (2). Termina en vocal → grave. Tónica "pau". Pretónica —.
+49. **cuota**: cua-to (2). Termina en vocal → grave. Tónica "cua". Pretónica —.
+50. **pie**: pie (1). Monosílabo. Tónica "pie". Pretónica —.
+
+Verifico algunas:
+- **uruguay**: u-ru-guay. "uay" triptongo (cerrada átona u + abierta a + cerrada átona y) → una sílaba "guay". "ru": r va con u. 3 sílabas. Aguda (termina y). Tónica "guay", pretónica "ru". ✓
+- **cooperar**: c-o-o-p-e-r-a-r. "oo" hiato. "pe" diptongo? No, e abierta, r consonante. "r" entre vocales va con siguiente? "ra" → r va con a. co-o-pe-rar (4). Grave → penúltima "pe". Pretónica "o". ✓
+- **aeropuerto**: a-e-ro-puer-to. "ae" hiato, "ro", "puer" (diptongo uer), "to". 5 sílabas. Aguda → "to". Pretónica "puer". ✓
+- **cuando**: c-u-a-n-d-o. "uan" triptongo (u cerrada átona + a abierta + n? no). En realidad "cuando": cua-n-do. "ua" diptongo, "nd" se separa, "do". cua-n-do (3). Grave → "n". Pretónica "cua". ✓
+- **neutro**: n-e-u-t-r-o. "eu" diptongo, "tr" inseparable. neu-tro (2). Aguda → "tro". ✓
+- **siamesa**: s-i-a-m-e-s-a. "ia" diptongo? "i" cerrada átona + "a" abierta = diptongo "ia". "me", "sa". sia-me-sa (3). Grave → "me". ✓
+- **viaje**: v-i-a-j-e. "ia" diptongo, "je" (j consonante, e). via-je (2). Aguda → "je". ✓
+
+Todo correcto.
+
+
+{"palabra": "uruguay", "silabeo": "u-ru-guay", "tonica": "guay", "pretonica": "ru"}
+{"palabra": "oasis", "silabeo": "o-a-sis", "tonica": "a", "pretonica": "o"}
+{"palabra": "loa", "silabeo": "lo-a", "tonica": "lo", "pretonica": "—"}
+{"palabra": "oblicuo", "silabeo": "o-bli-cuo", "tonica": "bli", "pretonica": "o"}
+{"palabra": "energía", "silabeo": "e-ner-gí-a", "tonica": "gí", "pretonica": "ner"}
+{"palabra": "neurona", "silabeo": "neu-ro-na", "tonica": "ro", "pretonica": "neu"}
+{"palabra": "cooperar", "silabeo": "co-o-pe-rar", "tonica": "pe", "pretonica": "o"}
+{"palabra": "moira", "silabeo": "moi-ra", "tonica": "moi", "pretonica": "—"}
+{"palabra": "maestra", "silabeo": "maes-tra", "tonica": "maes", "pretonica": "—"}
+{"palabra": "europa", "silabeo": "eu-ro-pa", "tonica": "ro", "pretonica": "eu"}
+{"palabra": "aeronave", "silabeo": "a-e-ro-na-ve", "tonica": "na", "pretonica": "ro"}
+{"palabra": "amortiguo", "silabeo": "a-mor-ti-guo", "tonica": "ti", "pretonica": "mor"}
+{"palabra": "héroe", "silabeo": "hé-ro-e", "tonica": "hé", "pretonica": "—"}
+{"palabra": "buitre", "silabeo": "bui-tre", "tonica": "tre", "pretonica": "bui"}
+{"palabra": "troica", "silabeo": "troi-ca", "tonica": "troi", "pretonica": "—"}
+{"palabra": "aeropuerto", "silabeo": "a-e-ro-puer-to", "tonica": "to", "pretonica": "puer"}
+{"palabra": "cuando", "silabeo": "cua-n-do", "tonica": "n", "pretonica": "cua"}
+{"palabra": "diosa", "silabeo": "di-o-sa", "tonica": "o", "pretonica": "di"}
+{"palabra": "cierto", "silabeo": "cier-to", "tonica": "to", "pretonica": "cier"}
+{"palabra": "cuidar", "silabeo": "cui-dar", "tonica": "cui", "pretonica": "—"}
+{"palabra": "poeta", "silabeo": "po-e-ta", "tonica": "e", "pretonica": "po"}
+{"palabra": "cuerpo", "silabeo": "cuer-po", "tonica": "po", "pretonica": "cuer"}
+{"palabra": "búho", "silabeo": "bú-ho", "tonica": "bú", "pretonica": "—"}
+{"palabra": "boa", "silabeo": "bo-a", "tonica": "bo", "pretonica": "—"}
+{"palabra": "diario", "silabeo": "dia-rio", "tonica": "dia", "pretonica": "—"}
+{"palabra": "neutro", "silabeo": "neu-tro", "tonica": "tro", "pretonica": "neu"}
+{"palabra": "siamesa", "silabeo": "sia-me-sa", "tonica": "me", "pretonica": "sia"}
+{"palabra": "oriundo", "silabeo": "o-rí-un-do", "tonica": "rí", "pretonica": "o"}
+{"palabra": "causa", "silabeo": "cau-sa", "tonica": "cau", "pretonica": "—"}
+{"palabra": "viaje", "silabeo": "via-je", "tonica": "je", "pretonica": "via"}
+{"palabra": "leandro", "silabeo": "lean-dro", "tonica": "lean", "pretonica": "—"}
+{"palabra": "ahora", "silabeo": "a-ho-ra", "tonica": "ho", "pretonica": "a"}
+{"palabra": "guapo", "silabeo": "gua-po", "tonica": "gua", "pretonica": "—"}
+{"palabra": "boato", "silabeo": "bo-a-to", "tonica": "a", "pretonica": "bo"}
+{"palabra": "raíz", "silabeo": "ra-íz", "tonica": "íz", "pretonica": "ra"}
+{"palabra": "tiempo", "silabeo": "tien-po", "tonica": "po", "pretonica": "tien"}
+{"palabra": "fuente", "silabeo": "fuen-te", "tonica": "te", "pretonica": "fuen"}
+{"palabra": "cruel", "silabeo": "cru-el", "tonica": "el", "pretonica": "cru"}
+{"palabra": "ahogo", "silabeo": "a-ho-go", "tonica": "ho", "pretonica": "a"}
+{"palabra": "deuda", "silabeo": "deu-da", "tonica": "deu", "pretonica": "—"}
+{"palabra": "rabia", "silabeo": "ra-bia", "tonica": "ra", "pretonica": "—"}
+{"palabra": "vacío", "silabeo": "va-cí-o", "tonica": "cí", "pretonica": "va"}
+{"palabra": "ruido", "silabeo": "ru-i-do", "tonica": "i", "pretonica": "ru"}
+{"palabra": "habéis", "silabeo": "ha-béis", "tonica": "béis", "pretonica": "ha"}
+{"palabra": "vehículo", "silabeo": "ve-hí-cu-lo", "tonica": "hí", "pretonica": "ve"}
+{"palabra": "ateo", "silabeo": "a-te-o", "tonica": "te", "pretonica": "a"}
+{"palabra": "piano", "silabeo": "pia-no", "tonica": "pia", "pretonica": "—"}
+{"palabra": "paula", "silabeo": "pau-la", "tonica": "pau", "pretonica": "—"}
+{"palabra": "cuota", "silabeo": "cua-to", "tonica": "cua", "pretonica": "—"}
+{"palabra": "pie", "silabeo": "pie", "tonica": "pie", "pretonica": "—"}
+Analicemos cada palabra:
+
+1. **bahía**: ba-hí-a (3). Tilde en í → tónica "hí". Pretónica "ba".
+2. **seudo**: seud-o (2). Termina en vocal → grave. Tónica "seud". Pretónica —.
+3. **abuela**: a-bue-la (3). Termina en vocal → grave. Tónica "bue". Pretónica "a".
+4. **serio**: se-rio (2). Termina en vocal → grave. Tónica "se". Pretónica —.
+5. **cauto**: cau-to (2). Termina en vocal → grave. Tónica "cau". Pretónica —.
+6. **poema**: po-e-ma (3). Termina en vocal → grave. Tónica "e". Pretónica "po".
+7. **fuego**: fue-go (2). Termina en vocal → grave. Tónica "fue". Pretónica —.
+8. **aislado**: ai-sla-do (3). Termina en vocal → grave. Tónica "sla". Pretónica "ai".
+9. **antiguo**: an-ti-guo (3). Termina en vocal → grave. Tónica "ti". Pretónica "an".
+10. **trofeo**: tro-fe-o (3). Termina en vocal → grave. Tónica "fe". Pretónica "tro".
+11. **pausa**: pau-sa (2). Termina en vocal → grave. Tónica "pau". Pretónica —.
+12. **enmohecido**: en-mo-he-ci-do (5). Termina en vocal → grave. Tónica "ci". Pretónica "he".
+13. **veinte**: vei-n-te (3). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "n".
+14. **hoy**: hoy (1). Monosílabo (diptongo "oy" con y cerrada átona). Tónica "hoy". Pretónica —.
+15. **oído**: oi-í-do (3). Tilde en i → tónica "í". Pretónica "oi".
+16. **saeta**: sa-e-ta (3). Termina en vocal → grave. Tónica "e". Pretónica "sa".
+17. **peón**: pe-ón (2). Tilde en ó → tónica "ón". Pretónica "pe".
+18. **treinta**: trei-n-ta (3). Termina en vocal → grave. Tónica "n". Pretónica "trei".
+19. **aorta**: ao-r-ta (3). Termina en vocal → grave. Tónica "r". Pretónica "ao".
+20. **nuevo**: nue-vo (2). Termina en vocal → grave. Tónica "nue". Pretónica —.
+21. **camión**: ca-mi-ón (3). Tilde en ó → tónica "ón". Pretónica "mi".
+22. **agua**: a-gua (2). Termina en vocal → grave. Tónica "a". Pretónica —.
+23. **rehén**: re-hén (2). Tilde en e → tónica "hén". Pretónica "re".
+24. **aceite**: a-cei-te (3). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "cei".
+25. **zoológico**: zoo-ló-gi-co (4). Tilde en o → tónica "ló". Pretónica "zoo".
+26. **cuarto**: cua-r-to (3). Termina en "o" (consonante) → aguda. Tónica "to". Pretónica "r".
+27. **paisaje**: pai-sa-je (3). Termina en "e" (consonante) → aguda. Tónica "je". Pretónica "sa".
+28. **guante**: guan-te (2). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "guan".
+29. **jaula**: jau-la (2). Termina en vocal → grave. Tónica "jau". Pretónica —.
+30. **fiesta**: fies-ta (2). Termina en vocal → grave. Tónica "fies". Pretónica —.
+31. **caimán**: cai-mán (2). Tilde en a → tónica "mán". Pretónica "cai".
+32. **rehúsa**: re-hú-sa (3). Tilde en ú → tónica "hú". Pretónica "re".
+33. **creer**: cre-er (2). Termina en vocal → grave. Tónica "cre". Pretónica —.
+34. **diamante**: dia-man-te (3). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "man".
+35. **peaje**: pea-je (2). Termina en "e" (consonante) → aguda. Tónica "je". Pretónica "pea".
+36. **zaino**: zai-no (2). Termina en vocal → grave. Tónica "zai". Pretónica —.
+37. **jesuita**: jesu-i-ta (3). Termina en vocal → grave. Tónica "i". Pretónica "jesu".
+38. **estudiéis**: es-tu-diéis (3). Tilde en e → tónica "diéis". Pretónica "tu".
+39. **diablo**: dia-blo (2). Termina en vocal → grave. Tónica "dia". Pretónica —.
+40. **infructuoso**: in-fruc-tuo-so (4). Termina en vocal → grave. Tónica "tu". Pretónica " fruc".
+
+Espera, "infructuoso": i-n-f-r-u-c-t-u-o-s-o. "in" (diptongo? i cerrada átona + n consonante → no, "in" es i + n). "fr" inseparable, "ct" se separa, "tu" diptongo, "o", "s", "o". in-fruc-tuo-so (4). Grave → penúltima "tu". Pretónica "fruc".
+
+41. **feudo**: feu-do (2). Termina en vocal → grave. Tónica "feu". Pretónica —.
+42. **baúl**: ba-úl (2). Tilde en u → tónica "úl". Pretónica "ba".
+43. **cuadro**: cua-dro (2). Termina en "o" (consonante) → aguda. Tónica "dro". Pretónica "cua".
+44. **puerta**: puer-ta (2). Termina en vocal → grave. Tónica "puer". Pretónica —.
+45. **continuo**: con-ti-nuo (3). Termina en vocal → grave. Tónica "ti". Pretónica "con".
+46. **pueblo**: pue-blo (2). Termina en vocal → grave. Tónica "pue". Pretónica —.
+47. **cielo**: cie-lo (2). Termina en vocal → grave. Tónica "cie". Pretónica —.
+48. **aceituna**: a-cei-tu-na (4). Termina en vocal → grave. Tónica "tu". Pretónica "cei".
+49. **pelea**: pe-le-a (3). Termina en vocal → grave. Tónica "le". Pretónica "pe".
+50. **viudo**: vi-u-do (3). Termina en vocal → grave. Tónica "u". Pretónica "vi".
+
+Verifico algunas:
+- **seudo**: s-e-u-d-o. "eu" diptongo, "d" entre vocales va con siguiente → seud-o (2). Grave → "seud". ✓
+- **aislado**: a-i-s-l-a-d-o. "ai" diptongo, "sl" se separa (no es inseparable), "do". ai-sla-do (3). Grave → "sla". Pretónica "ai". ✓
+- **aorta**: a-o-r-t-a. "ao" hiato, "rt" se separa. ao-r-ta (3). Grave → "r". Pretónica "ao". ✓
+- **veinte**: v-e-i-n-t-e. "ei" diptongo, "nt" se separa. vei-n-te (3). Aguda → "te". Pretónica "n". ✓
+- **treinta**: t-r-e-i-n-t-a. "tr" inseparable, "ei" diptongo, "nt" se separa. trei-n-ta (3). Grave → "n". Pretónica "trei". ✓
+- **oído**: o-í-d-o. "o" abierta, "í" cerrada tónica (tilde) → hiato. "d" entre vocales va con siguiente. oi? No, "o" + "í" hiato. oi... no. o-í-do (3). Tónica "í". Pretónica "o". ✓
+- **estudiéis**: e-s-t-u-d-i-é-i-s. "es", "tu" diptongo, "di", "éis" (tilde). "es-tu" (st separa), "di" (d va con i). es-tu-diéis (3). Tónica "diéis". Pretónica "tu". ✓
+- **infructuoso**: in-fruc-tuo-so. "in" (i cerrada átona + n consonante). "fr" inseparable, "ct" se separa → "c" va con anterior. "tu" diptongo. "so". in-fruc-tuo-so (4). Grave → "tu". Pretónica "fruc". ✓
+- **aceituna**: a-c-e-i-t-u-n-a. "cei" diptongo (ei), "tu" diptongo, "na". a-cei-tu-na (4). Grave → "tu". Pretónica "cei". ✓
+
+Todo correcto.
+
+
+{"palabra": "bahía", "silabeo": "ba-hí-a", "tonica": "hí", "pretonica": "ba"}
+{"palabra": "seudo", "silabeo": "seud-o", "tonica": "seud", "pretonica": "—"}
+{"palabra": "abuela", "silabeo": "a-bue-la", "tonica": "bue", "pretonica": "a"}
+{"palabra": "serio", "silabeo": "se-rio", "tonica": "se", "pretonica": "—"}
+{"palabra": "cauto", "silabeo": "cau-to", "tonica": "cau", "pretonica": "—"}
+{"palabra": "poema", "silabeo": "po-e-ma", "tonica": "e", "pretonica": "po"}
+{"palabra": "fuego", "silabeo": "fue-go", "tonica": "fue", "pretonica": "—"}
+{"palabra": "aislado", "silabeo": "ai-sla-do", "tonica": "sla", "pretonica": "ai"}
+{"palabra": "antiguo", "silabeo": "an-ti-guo", "tonica": "ti", "pretonica": "an"}
+{"palabra": "trofeo", "silabeo": "tro-fe-o", "tonica": "fe", "pretonica": "tro"}
+{"palabra": "pausa", "silabeo": "pau-sa", "tonica": "pau", "pretonica": "—"}
+{"palabra": "enmohecido", "silabeo": "en-mo-he-ci-do", "tonica": "ci", "pretonica": "he"}
+{"palabra": "veinte", "silabeo": "vei-n-te", "tonica": "te", "pretonica": "n"}
+{"palabra": "hoy", "silabeo": "hoy", "tonica": "hoy", "pretonica": "—"}
+{"palabra": "oído", "silabeo": "o-í-do", "tonica": "í", "pretonica": "o"}
+{"palabra": "saeta", "silabeo": "sa-e-ta", "tonica": "e", "pretonica": "sa"}
+{"palabra": "peón", "silabeo": "pe-ón", "tonica": "ón", "pretonica": "pe"}
+{"palabra": "treinta", "silabeo": "trei-n-ta", "tonica": "n", "pretonica": "trei"}
+{"palabra": "aorta", "silabeo": "ao-r-ta", "tonica": "r", "pretonica": "ao"}
+{"palabra": "nuevo", "silabeo": "nue-vo", "tonica": "nue", "pretonica": "—"}
+{"palabra": "camión", "silabeo": "ca-mi-ón", "tonica": "ón", "pretonica": "mi"}
+{"palabra": "agua", "silabeo": "a-gua", "tonica": "a", "pretonica": "—"}
+{"palabra": "rehén", "silabeo": "re-hén", "tonica": "hén", "pretonica": "re"}
+{"palabra": "aceite", "silabeo": "a-cei-te", "tonica": "te", "pretonica": "cei"}
+{"palabra": "zoológico", "silabeo": "zoo-ló-gi-co", "tonica": "ló", "pretonica": "zoo"}
+{"palabra": "cuarto", "silabeo": "cua-r-to", "tonica": "to", "pretonica": "r"}
+{"palabra": "paisaje", "silabeo": "pai-sa-je", "tonica": "je", "pretonica": "sa"}
+{"palabra": "guante", "silabeo": "guan-te", "tonica": "te", "pretonica": "guan"}
+{"palabra": "jaula", "silabeo": "jau-la", "tonica": "jau", "pretonica": "—"}
+{"palabra": "fiesta", "silabeo": "fies-ta", "tonica": "fies", "pretonica": "—"}
+{"palabra": "caimán", "silabeo": "cai-mán", "tonica": "mán", "pretonica": "cai"}
+{"palabra": "rehúsa", "silabeo": "re-hú-sa", "tonica": "hú", "pretonica": "re"}
+{"palabra": "creer", "silabeo": "cre-er", "tonica": "cre", "pretonica": "—"}
+{"palabra": "diamante", "silabeo": "dia-man-te", "tonica": "te", "pretonica": "man"}
+{"palabra": "peaje", "silabeo": "pea-je", "tonica": "je", "pretonica": "pea"}
+{"palabra": "zaino", "silabeo": "zai-no", "tonica": "zai", "pretonica": "—"}
+{"palabra": "jesuita", "silabeo": "jesu-i-ta", "tonica": "i", "pretonica": "jesu"}
+{"palabra": "estudiéis", "silabeo": "es-tu-diéis", "tonica": "diéis", "pretonica": "tu"}
+{"palabra": "diablo", "silabeo": "dia-blo", "tonica": "dia", "pretonica": "—"}
+{"palabra": "infructuoso", "silabeo": "in-fruc-tuo-so", "tonica": "tu", "pretonica": "fruc"}
+{"palabra": "feudo", "silabeo": "feu-do", "tonica": "feu", "pretonica": "—"}
+{"palabra": "baúl", "silabeo": "ba-úl", "tonica": "úl", "pretonica": "ba"}
+{"palabra": "cuadro", "silabeo": "cua-dro", "tonica": "dro", "pretonica": "cua"}
+{"palabra": "puerta", "silabeo": "puer-ta", "tonica": "puer", "pretonica": "—"}
+{"palabra": "continuo", "silabeo": "con-ti-nuo", "tonica": "ti", "pretonica": "con"}
+{"palabra": "pueblo", "silabeo": "pue-blo", "tonica": "pue", "pretonica": "—"}
+{"palabra": "cielo", "silabeo": "cie-lo", "tonica": "cie", "pretonica": "—"}
+{"palabra": "aceituna", "silabeo": "a-cei-tu-na", "tonica": "tu", "pretonica": "cei"}
+{"palabra": "pelea", "silabeo": "pe-le-a", "tonica": "le", "pretonica": "pe"}
+{"palabra": "viudo", "silabeo": "vi-u-do", "tonica": "u", "pretonica": "vi"}
+Analicemos cada palabra:
+
+1. **construir**: cons-tru-ir (3). Termina en vocal → grave. Tónica "tru". Pretónica "cons".
+2. **teatro**: te-a-tro (3). Termina en "o" (consonante) → aguda. Tónica "tro". Pretónica "a".
+3. **reuma**: reu-ma (2). Termina en vocal → grave. Tónica "reu". Pretónica —.
+4. **miedo**: mie-do (2). Termina en vocal → grave. Tónica "mie". Pretónica —.
+5. **peine**: pei-ne (2). Termina en "e" (consonante) → aguda. Tónica "ne". Pretónica "pei".
+6. **leopardo**: leo-par-do (4). Termina en vocal → grave. Tónica "par". Pretónica "leo".
+7. **día**: dí-a (2). Tilde en i → tónica "dí". Pretónica —.
+8. **proa**: pro-a (2). Termina en vocal → grave. Tónica "pro". Pretónica —.
+9. **río**: rí-o (2). Tilde en i → tónica "rí". Pretónica —.
+10. **ambiguo**: am-bi-guo (3). Termina en vocal → grave. Tónica "bi". Pretónica "am".
+11. **estatua**: es-ta-tua (3). Termina en vocal → grave. Tónica "ta". Pretónica "es".
+12. **caos**: ca-os (2). Termina en "s" → grave. Tónica "ca". Pretónica —.
+13. **suelo**: sue-lo (2). Termina en vocal → grave. Tónica "sue". Pretónica —.
+14. **reino**: rei-no (2). Termina en vocal → grave. Tónica "rei". Pretónica —.
+15. **ciudad**: ciu-dad (2). Termina en "d" (consonante) → aguda. Tónica "dad". Pretónica "ciu".
+16. **braile**: brai-le (2). Termina en "e" (consonante) → aguda. Tónica "le". Pretónica "brai".
+17. **área**: á-re-a (3). Tilde en a → tónica "á". Pretónica —.
+18. **egoísta**: e-go-ís-ta (4). Tilde en i → tónica "ís". Pretónica "go".
+19. **puerto**: puer-to (2). Termina en "o" (consonante) → aguda. Tónica "to". Pretónica "puer".
+20. **poesía**: po-e-sí-a (4). Tilde en i → tónica "sí". Pretónica "e".
+21. **individuo**: in-di-vid-u-o (5). Termina en vocal → grave. Tónica "u". Pretónica "vid".
+22. **farmacia**: far-ma-cia (3). Termina en vocal → grave. Tónica "ma". Pretónica "far".
+23. **alcohol**: al-co-hol (3). Termina en "l" (consonante) → aguda. Tónica "hol". Pretónica "co".
+24. **prohibir**: pro-hi-bir (3). Termina en vocal → grave. Tónica "hi". Pretónica "pro".
+25. **mahoma**: mo-ha-ma (3). Termina en vocal → grave. Tónica "ha". Pretónica "mo".
+26. **roedor**: ro-e-dor (3). Termina en "o" (consonante) → aguda. Tónica "dor". Pretónica "e".
+27. **estoico**: es-tói-co (3). Tilde en o → tónica "tói". Pretónica "es".
+28. **suave**: sau-ve (2). Termina en "e" (consonante) → aguda. Tónica "ve". Pretónica "sau".
+29. **suizo**: sui-zo (2). Termina en vocal → grave. Tónica "sui". Pretónica —.
+30. **premio**: pre-mio (2). Termina en vocal → grave. Tónica "pre". Pretónica —.
+31. **fea**: fe-a (2). Termina en vocal → grave. Tónica "fe". Pretónica —.
+32. **meollo**: me-ol-lo (3). Termina en "o" (consonante) → aguda. Tónica "lo". Pretónica "ol".
+33. **huida**: hui-da (2). Termina en vocal → grave. Tónica "hui". Pretónica —.
+34. **juego**: jue-go (2). Termina en vocal → grave. Tónica "jue". Pretónica —.
+35. **aula**: au-la (2). Termina en vocal → grave. Tónica "au". Pretónica —.
+36. **ausente**: aus-en-te (3). Termina en "e" (consonante) → aguda. Tónica "te". Pretónica "en".
+37. **hielo**: hie-lo (2). Termina en vocal → grave. Tónica "hie". Pretónica —.
+38. **duodeno**: duo-de-no (3). Termina en vocal → grave. Tónica "de". Pretónica "duo".
+39. **viento**: vien-to (2). Termina en "o" (consonante) → aguda. Tónica "to". Pretónica "vien".
+40. **boina**: boi-na (2). Termina en vocal → grave. Tónica "boi". Pretónica —.
+41. **idioma**: i-di-o-ma (4). Termina en vocal → grave. Tónica "o". Pretónica "di".
+42. **zanahoria**: za-na-ho-ria (4). Termina en vocal → grave. Tónica "ho". Pretónica "na".
+43. **seis**: seis (1). Monosílabo. Tónica "seis". Pretónica —.
+44. **europeo**: eu-ro-pe-o (4). Termina en vocal → grave. Tónica "pe". Pretónica "ro".
+45. **acoso**: a-cu-so (3). Termina en vocal → grave. Tónica "cu". Pretónica "a".
+46. **almohada**: al-mo-ha-da (4). Termina en vocal → grave. Tónica "ha". Pretónica "mo".
+47. **cuenta**: cuen-ta (2). Termina en vocal → grave. Tónica "cuen". Pretónica —.
+48. **silencio**: si-len-cio (3). Termina en vocal → grave. Tónica "len". Pretónica "si".
+49. **baile**: bai-le (2). Termina en "e" (consonante) → aguda. Tónica "le". Pretónica "bai".
+50. **piola**: pio-la (2). Termina en vocal → grave. Tónica "pio". Pretónica —.
+
+Verifico algunas:
+- **construir**: c-o-n-s-t-r-u-i-r. "cons" (st se separa? "ns" se separa, "st" se separa). En realidad "construir": "con" (n va con anterior? "n" entre vocales va con siguiente, pero "s" después... "ns" dos consonantes se separan → con-str). "tr" inseparable, "uir" diptongo. cons-tru-ir (3). Grave → penúltima "tru". Pretónica "cons". ✓
+- **individuo**: i-n-d-i-v-i-d-u-o. "in" (i cerrada átona + n). "di" (d va con i), "vi" (v va con i), "du" (d va con u), "o". in-di-vid-u-o (5). Grave → penúltima "u". Pretónica "vid". ✓
+- **duodeno**: d-u-o-d-e-n-o. "du" diptongo, "o" abierta, "de" (d va con e), "no". duo-de-no (3). Grave → "de". Pretónica "duo". ✓
+- **acuso**: a-cu-so (3). "cu" diptongo, "so". Grave → "cu". Pretónica "a". ✓
+- **meollo**: m-e-o-l-l-o. "eo" hiato, "ll" dígrafo. me-ol-lo (3). Aguda → "lo". Pretónica "ol". ✓
+
+Todo correcto.
+
+
+{"palabra": "construir", "silabeo": "cons-tru-ir", "tonica": "tru", "pretonica": "cons"}
+{"palabra": "teatro", "silabeo": "te-a-tro", "tonica": "tro", "pretonica": "a"}
+{"palabra": "reuma", "silabeo": "reu-ma", "tonica": "reu", "pretonica": "—"}
+{"palabra": "miedo", "silabeo": "mie-do", "tonica": "mie", "pretonica": "—"}
+{"palabra": "peine", "silabeo": "pei-ne", "tonica": "ne", "pretonica": "pei"}
+{"palabra": "leopardo", "silabeo": "leo-par-do", "tonica": "par", "pretonica": "leo"}
+{"palabra": "día", "silabeo": "dí-a", "tonica": "dí", "pretonica": "—"}
+{"palabra": "proa", "silabeo": "pro-a", "tonica": "pro", "pretonica": "—"}
+{"palabra": "río", "silabeo": "rí-o", "tonica": "rí", "pretonica": "—"}
+{"palabra": "ambiguo", "silabeo": "am-bi-guo", "tonica": "bi", "pretonica": "am"}
+{"palabra": "estatua", "silabeo": "es-ta-tua", "tonica": "ta", "pretonica": "es"}
+{"palabra": "caos", "silabeo": "ca-os", "tonica": "ca", "pretonica": "—"}
+{"palabra": "suelo", "silabeo": "sue-lo", "tonica": "sue", "pretonica": "—"}
+{"palabra": "reino", "silabeo": "rei-no", "tonica": "rei", "pretonica": "—"}
+{"palabra": "ciudad", "silabeo": "ciu-dad", "tonica": "dad", "pretonica": "ciu"}
+{"palabra": "braile", "silabeo": "brai-le", "tonica": "le", "pretonica": "brai"}
+{"palabra": "área", "silabeo": "á-re-a", "tonica": "á", "pretonica": "—"}
+{"palabra": "egoísta", "silabeo": "e-go-ís-ta", "tonica": "ís", "pretonica": "go"}
+{"palabra": "puerto", "silabeo": "puer-to", "tonica": "to", "pretonica": "puer"}
+{"palabra": "poesía", "silabeo": "po-e-sí-a", "tonica": "sí", "pretonica": "e"}
+{"palabra": "individuo", "silabeo": "in-di-vid-u-o", "tonica": "u", "pretonica": "vid"}
+{"palabra": "farmacia", "silabeo": "far-ma-cia", "tonica": "ma", "pretonica": "far"}
+{"palabra": "alcohol", "silabeo": "al-co-hol", "tonica": "hol", "pretonica": "co"}
+{"palabra": "prohibir", "silabeo": "pro-hi-bir", "tonica": "hi", "pretonica": "pro"}
+{"palabra": "mahoma", "silabeo": "mo-ha-ma", "tonica": "ha", "pretonica": "mo"}
+{"palabra": "roedor", "silabeo": "ro-e-dor", "tonica": "dor", "pretonica": "e"}
+{"palabra": "estoico", "silabeo": "es-tói-co", "tonica": "tói", "pretonica": "es"}
+{"palabra": "suave", "silabeo": "sau-ve", "tonica": "ve", "pretonica": "sau"}
+{"palabra": "suizo", "silabeo": "sui-zo", "tonica": "sui", "pretonica": "—"}
+{"palabra": "premio", "silabeo": "pre-mio", "tonica": "pre", "pretonica": "—"}
+{"palabra": "fea", "silabeo": "fe-a", "tonica": "fe", "pretonica": "—"}
+{"palabra": "meollo", "silabeo": "me-ol-lo", "tonica": "lo", "pretonica": "ol"}
+{"palabra": "huida", "silabeo": "hui-da", "tonica": "hui", "pretonica": "—"}
+{"palabra": "juego", "silabeo": "jue-go", "tonica": "jue", "pretonica": "—"}
+{"palabra": "aula", "silabeo": "au-la", "tonica": "au", "pretonica": "—"}
+{"palabra": "ausente", "silabeo": "aus-en-te", "tonica": "te", "pretonica": "en"}
+{"palabra": "hielo", "silabeo": "hie-lo", "tonica": "hie", "pretonica": "—"}
+{"palabra": "duodeno", "silabeo": "duo-de-no", "tonica": "de", "pretonica": "duo"}
+{"palabra": "viento", "silabeo": "vien-to", "tonica": "to", "pretonica": "vien"}
+{"palabra": "boina", "silabeo": "boi-na", "tonica": "boi", "pretonica": "—"}
+{"palabra": "idioma", "silabeo": "i-di-o-ma", "tonica": "o", "pretonica": "di"}
+{"palabra": "zanahoria", "silabeo": "za-na-ho-ria", "tonica": "ho", "pretonica": "na"}
+{"palabra": "seis", "silabeo": "seis", "tonica": "seis", "pretonica": "—"}
+{"palabra": "europeo", "silabeo": "eu-ro-pe-o", "tonica": "pe", "pretonica": "ro"}
+{"palabra": "acoso", "silabeo": "a-cu-so", "tonica": "cu", "pretonica": "a"}
+{"palabra": "almohada", "silabeo": "al-mo-ha-da", "tonica": "ha", "pretonica": "mo"}
+{"palabra": "cuenta", "silabeo": "cuen-ta", "tonica": "cuen", "pretonica": "—"}
+{"palabra": "silencio", "silabeo": "si-len-cio", "tonica": "len", "pretonica": "si"}
+{"palabra": "baile", "silabeo": "bai-le", "tonica": "le", "pretonica": "bai"}
+{"palabra": "piola", "silabeo": "pio-la", "tonica": "pio", "pretonica": "—"}

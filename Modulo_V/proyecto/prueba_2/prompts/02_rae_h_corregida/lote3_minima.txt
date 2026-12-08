@@ -1,0 +1,9 @@
+Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica.
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones:
+{"palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Seguí la convención ortográfica de la RAE para separar sílabas. Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+Palabras:
+bahía, seudo, abuela, serio, cauto, poema, fuego, aislado, antiguo, trofeo, pausa, enmohecido, veinte, hoy, oído, saeta, peón, treinta, aorta, nuevo, camión, agua, rehén, aceite, zoológico, cuarto, paisaje, guante, jaula, fiesta, caimán, rehúsa, creer, diamante, peaje, zaino, jesuita, estudiéis, diablo, infructuoso, feudo, baúl, cuadro, puerta, continuo, pueblo, cielo, aceituna, pelea, viudo

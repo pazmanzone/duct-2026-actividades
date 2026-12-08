@@ -1,0 +1,86 @@
+Sos un especialista en fonología del español. Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica, aplicando estas reglas.
+
+REGLAS DE SILABEO
+1. Vocales abiertas: a, e, o. Vocales cerradas átonas: i, u, ü. Vocales cerradas tónicas (con tilde): í, ú.
+2. Diptongo (una sola sílaba): vocal abierta + cerrada átona (ai, au, ei, eu, oi, ia, ie, io, ua, ue, uo), o dos cerradas distintas (iu, ui).
+3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona (uai, uei, iai, iei, uau). La "y" al final de palabra cuenta como cerrada átona (Paraguay, guay, voy).
+4. Hiato (dos sílabas): dos vocales abiertas (ae, ao, ea, eo, oa, oe), dos vocales iguales (ee, oo) y cualquier combinación con cerrada tónica con tilde (í, ú): ca-í-da, re-í-do, mí-o.
+5. La h intercalada no influye en la formación de diptongos ni hiatos. Para determinar si dos vocales forman diptongo o hiato, se considera la secuencia vocálica como si la h no estuviera. La h debe conservarse en la representación escrita de la palabra: ahu-ma-do (diptongo con h), a-hín-co (hiato con h).
+6. Una consonante entre vocales va con la vocal siguiente (ca-sa).
+7. Dos consonantes se separan (al-to), salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente (a-pro-bar). Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos (que-so, gui-tar).
+8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman uno de los grupos inseparables, y el resto va con la vocal anterior (ins-truir, obs-tá-cu-lo).
+
+REGLAS DE ACENTUACIÓN
+9. Si la palabra tiene tilde, la sílaba con tilde es la tónica.
+10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves (tónica en la penúltima sílaba); el resto son agudas (tónica en la última). Las terminadas en "y" son agudas.
+11. Los monosílabos tienen una sola sílaba, que es la tónica.
+12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—".
+
+La entrada está en formato JSON. Cada palabra tiene un identificador único (id). Conservá exactamente el id correspondiente a cada palabra en la respuesta.
+
+Respondé únicamente con una línea JSON por palabra, en el mismo orden de la lista, sin texto adicional ni explicaciones. Cada línea debe tener estos cinco campos:
+{"id": "...", "palabra": "...", "silabeo": "...", "tonica": "...", "pretonica": "..."}
+
+Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—". Tenés que responder las 50 palabras, una línea por cada una.
+
+RESTRICCIÓN SOBRE LAS PALABRAS DE ENTRADA
+
+Debés procesar exactamente las palabras proporcionadas en la entrada. Tu tarea es analizar las palabras tal como fueron recibidas, no corregirlas. No corrijas, reformules, normalices, sustituyas ni modifiques ninguna palabra, independientemente de cómo esté escrita.
+
+En el campo `"palabra"` de cada objeto de salida, copiá literalmente la palabra original de la entrada, respetando todas sus letras, tildes y grafías.
+
+No agregues palabras ni omitas ninguna. Cada identificador (`id`) debe corresponder exclusivamente a la palabra que tiene ese mismo identificador en la entrada.
+
+Entrada:
+[
+  {"id": "101", "palabra": "bahía"},
+  {"id": "102", "palabra": "seudo"},
+  {"id": "103", "palabra": "abuela"},
+  {"id": "104", "palabra": "serio"},
+  {"id": "105", "palabra": "cauto"},
+  {"id": "106", "palabra": "poema"},
+  {"id": "107", "palabra": "fuego"},
+  {"id": "108", "palabra": "aislado"},
+  {"id": "109", "palabra": "antiguo"},
+  {"id": "110", "palabra": "trofeo"},
+  {"id": "111", "palabra": "pausa"},
+  {"id": "112", "palabra": "enmohecido"},
+  {"id": "113", "palabra": "veinte"},
+  {"id": "114", "palabra": "hoy"},
+  {"id": "115", "palabra": "oído"},
+  {"id": "116", "palabra": "saeta"},
+  {"id": "117", "palabra": "peón"},
+  {"id": "118", "palabra": "treinta"},
+  {"id": "119", "palabra": "aorta"},
+  {"id": "120", "palabra": "nuevo"},
+  {"id": "121", "palabra": "camión"},
+  {"id": "122", "palabra": "agua"},
+  {"id": "123", "palabra": "rehén"},
+  {"id": "124", "palabra": "aceite"},
+  {"id": "125", "palabra": "zoológico"},
+  {"id": "126", "palabra": "cuarto"},
+  {"id": "127", "palabra": "paisaje"},
+  {"id": "128", "palabra": "guante"},
+  {"id": "129", "palabra": "jaula"},
+  {"id": "130", "palabra": "fiesta"},
+  {"id": "131", "palabra": "caimán"},
+  {"id": "132", "palabra": "rehúsa"},
+  {"id": "133", "palabra": "creer"},
+  {"id": "134", "palabra": "diamante"},
+  {"id": "135", "palabra": "peaje"},
+  {"id": "136", "palabra": "zaino"},
+  {"id": "137", "palabra": "jesuita"},
+  {"id": "138", "palabra": "estudiéis"},
+  {"id": "139", "palabra": "diablo"},
+  {"id": "140", "palabra": "infructuoso"},
+  {"id": "141", "palabra": "feudo"},
+  {"id": "142", "palabra": "baúl"},
+  {"id": "143", "palabra": "cuadro"},
+  {"id": "144", "palabra": "puerta"},
+  {"id": "145", "palabra": "continuo"},
+  {"id": "146", "palabra": "pueblo"},
+  {"id": "147", "palabra": "cielo"},
+  {"id": "148", "palabra": "aceituna"},
+  {"id": "149", "palabra": "pelea"},
+  {"id": "150", "palabra": "viudo"}
+]
