@@ -22,7 +22,7 @@ sys.path.insert(0, str(RAIZ))
 
 from src.analysis import comparar as C
 
-CARPETA_PROCESADOS = RAIZ / "data" / "processed"
+CARPETA_PROCESADOS = RAIZ / "data" / "processed" / "comparaciones"
 BASE = "silabeador-reglas"
 
 VOC = set("aeiouáéíóúü")

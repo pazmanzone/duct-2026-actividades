@@ -32,9 +32,9 @@ from src.analysis import silabeador_compacto as base
 # ============================================================
 
 CARPETA_API = RAIZ / "outputs" / "api"
-CARPETA_PROCESADOS = RAIZ / "data" / "processed"
+CARPETA_PROCESADOS = RAIZ / "data" / "processed" / "comparaciones"
 
-CORPUS_DEFAULT = RAIZ / "data" / "raw" / "prueba_2" / "corpus_silabeo_204_prueba2_rae_h.xlsx"
+CORPUS_DEFAULT = RAIZ / "data" / "processed" / "corpus_tres_referencias.xlsx"
 
 CORRIDAS = {
     "03": "corrida_03_prompts_originales",
@@ -65,33 +65,80 @@ def normalizar_campo(texto):
     return texto
 
 
+
+def silaba_por_indice(silabeo, indice):
+    """Obtiene la sílaba tónica a partir de un índice."""
+    silabas = [
+        s.strip().lower()
+        for s in str(silabeo).split("-")
+        if s.strip()
+    ]
+
+    if not silabas or pd.isna(indice):
+        return ""
+
+    try:
+        return silabas[int(indice)]
+    except (ValueError, IndexError, TypeError):
+        return ""
+
+
 def cargar_oro(ruta):
-    """
-    Carga el corpus de referencia.
-    Se utiliza la primera aparición de cada palabra.
-    """
+    """Carga el oro y las referencias de las dos bibliotecas."""
     df = pd.read_excel(ruta, sheet_name="Corpus")
 
     oro = {}
 
     for _, fila in df.iterrows():
-        palabra = normalizar(fila.iloc[1])
+        palabra = normalizar(fila["Palabra"])
 
-        if not palabra or palabra == "nan":
+        if not palabra or palabra == "nan" or palabra in oro:
             continue
 
-        if palabra in oro:
-            continue
+        silabeo_oro = normalizar(fila["Silabeo"])
+        silabeo_pylabeador = normalizar(
+            fila["Referencia pylabeador (RAE)"]
+        )
+        silabeo_silabeador = normalizar(
+            fila["Referencia silabeador (Quilis)"]
+        )
+
+        tonica_pylabeador = silaba_por_indice(
+            silabeo_pylabeador,
+            fila["Tónica pylabeador (índice desde el inicio)"]
+        )
+
+        tonica_silabeador = silaba_por_indice(
+            silabeo_silabeador,
+            fila["Tónica silabeador (índice desde el final)"]
+        )
+
+        referencias_silabeo = [
+            silabeo_oro,
+            silabeo_pylabeador,
+            silabeo_silabeador,
+        ]
 
         oro[palabra] = {
             "palabra": palabra,
-            "silabeo": normalizar(fila.iloc[2]),
-            "tonica": normalizar(fila.iloc[3]),
-            "pretonica": normalizar_campo(fila.iloc[4]),
-            "cat": normalizar(fila.iloc[5]),
+            "silabeo": silabeo_oro,
+            "tonica": normalizar(fila["Sílaba tónica"]),
+            "pretonica": normalizar_campo(fila["Sílaba pretónica"]),
+            "cat": normalizar(fila["Tipo de acentuación"]),
+
+            "silabeo_pylabeador": silabeo_pylabeador,
+            "silabeo_silabeador": silabeo_silabeador,
+
+            "tonica_pylabeador": tonica_pylabeador,
+            "tonica_silabeador": tonica_silabeador,
+
+            "conflictiva": int(
+                len(set(referencias_silabeo)) > 1
+            ),
         }
 
     return oro
+
 
 
 # ============================================================
@@ -322,8 +369,10 @@ def posicion_tonica(silabeo, tonica):
         return None
 
 
+
 def evaluar_campos(oro, respuesta):
-    """Compara los campos del modelo con los del corpus."""
+    """Compara la respuesta con el oro y las referencias automáticas."""
+
     if respuesta is None:
         return {
             "respondida": 0,
@@ -332,25 +381,50 @@ def evaluar_campos(oro, respuesta):
             "pretonica_ok": None,
             "estricta_ok": None,
             "tonica_pos_ok": None,
+            "silabeo_pylabeador_ok": None,
+            "silabeo_silabeador_ok": None,
+            "tonica_pylabeador_ok": None,
+            "tonica_silabeador_ok": None,
+            "conflictiva": oro["conflictiva"],
         }
 
     silabeo = normalizar(respuesta.get("silabeo", ""))
     tonica = normalizar(respuesta.get("tonica", ""))
     pretonica = normalizar_campo(respuesta.get("pretonica", ""))
 
-    silabeo_ok = (
+    silabeo_ok = int(
         normalizar_campo(silabeo)
         == normalizar_campo(oro["silabeo"])
     )
 
-    tonica_ok = (
+    tonica_ok = int(
         normalizar_campo(tonica)
         == normalizar_campo(oro["tonica"])
     )
 
-    pretonica_ok = (
+    pretonica_ok = int(
         normalizar_campo(pretonica)
         == normalizar_campo(oro["pretonica"])
+    )
+
+    silabeo_pylabeador_ok = int(
+        normalizar_campo(silabeo)
+        == normalizar_campo(oro["silabeo_pylabeador"])
+    )
+
+    silabeo_silabeador_ok = int(
+        normalizar_campo(silabeo)
+        == normalizar_campo(oro["silabeo_silabeador"])
+    )
+
+    tonica_pylabeador_ok = int(
+        normalizar_campo(tonica)
+        == normalizar_campo(oro["tonica_pylabeador"])
+    )
+
+    tonica_silabeador_ok = int(
+        normalizar_campo(tonica)
+        == normalizar_campo(oro["tonica_silabeador"])
     )
 
     posicion_modelo = posicion_tonica(silabeo, tonica)
@@ -360,21 +434,27 @@ def evaluar_campos(oro, respuesta):
     )
 
     tonica_pos_ok = (
-        posicion_modelo == posicion_oro
+        int(posicion_modelo == posicion_oro)
         if posicion_modelo is not None and posicion_oro is not None
-        else False
+        else 0
     )
 
     return {
         "respondida": 1,
-        "silabeo_ok": int(silabeo_ok),
-        "tonica_ok": int(tonica_ok),
-        "pretonica_ok": int(pretonica_ok),
+        "silabeo_ok": silabeo_ok,
+        "tonica_ok": tonica_ok,
+        "pretonica_ok": pretonica_ok,
         "estricta_ok": int(
             silabeo_ok and tonica_ok and pretonica_ok
         ),
-        "tonica_pos_ok": int(tonica_pos_ok),
+        "tonica_pos_ok": tonica_pos_ok,
+        "silabeo_pylabeador_ok": silabeo_pylabeador_ok,
+        "silabeo_silabeador_ok": silabeo_silabeador_ok,
+        "tonica_pylabeador_ok": tonica_pylabeador_ok,
+        "tonica_silabeador_ok": tonica_silabeador_ok,
+        "conflictiva": oro["conflictiva"],
     }
+
 
 
 # ============================================================
@@ -518,8 +598,13 @@ def procesar_corrida(numero, oro):
                 ),
                 "categoria": referencia["cat"],
                 "silabeo_oro": referencia["silabeo"],
+                "silabeo_pylabeador": referencia["silabeo_pylabeador"],
+                "silabeo_silabeador": referencia["silabeo_silabeador"],
                 "tonica_oro": referencia["tonica"],
+                "tonica_pylabeador": referencia["tonica_pylabeador"],
+                "tonica_silabeador": referencia["tonica_silabeador"],
                 "pretonica_oro": referencia["pretonica"],
+                "conflictiva": referencia["conflictiva"],
                 "silabeo_llm": silabeo_llm,
                 "tonica_llm": tonica_llm,
                 "pretonica_llm": pretonica_llm,
@@ -562,8 +647,13 @@ def agregar_linea_base(oro):
             "palabra_coincide": 1,
             "categoria": referencia["cat"],
             "silabeo_oro": referencia["silabeo"],
+            "silabeo_pylabeador": referencia["silabeo_pylabeador"],
+            "silabeo_silabeador": referencia["silabeo_silabeador"],
             "tonica_oro": referencia["tonica"],
+            "tonica_pylabeador": referencia["tonica_pylabeador"],
+            "tonica_silabeador": referencia["tonica_silabeador"],
             "pretonica_oro": referencia["pretonica"],
+            "conflictiva": referencia["conflictiva"],
             "silabeo_llm": silabeo,
             "tonica_llm": tonica,
             "pretonica_llm": pretonica,
@@ -577,31 +667,93 @@ def agregar_linea_base(oro):
 # INFORME Y EJECUCIÓN
 # ============================================================
 
-def mostrar_resumen(df):
-    print("\nRESUMEN DE RESPUESTAS")
-    print("-" * 60)
 
-    modelos = df[df["sistema"] != BASE]
+def mostrar_resumen(df):
+    print("\nRESUMEN GENERAL DE COINCIDENCIAS (%)")
+    print("-" * 90)
+
+    modelos = df[df["sistema"] != BASE].copy()
 
     if modelos.empty:
         print("No hay respuestas de modelos para resumir.")
         return
 
-    resumen = (
+    metricas = {
+        "silabeo_ok": "Oro",
+        "silabeo_pylabeador_ok": "Pylabeador",
+        "silabeo_silabeador_ok": "Silabeador",
+        "tonica_ok": "Tónica oro",
+        "tonica_pylabeador_ok": "Tónica pylabeador",
+        "tonica_silabeador_ok": "Tónica silabeador",
+    }
+
+    def resumir(grupo):
+        resultado = {
+            "casos": len(grupo),
+            "respondidas": int(grupo["respondida"].sum()),
+        }
+
+        for columna, nombre in metricas.items():
+            resultado[nombre] = round(
+                grupo[columna].mean() * 100, 2
+            )
+
+        sin_conflictos = grupo[grupo["conflictiva"] == 0]
+
+        for columna, nombre in [
+            ("silabeo_ok", "Oro sin conflictos"),
+            ("silabeo_pylabeador_ok", "Pylabeador sin conflictos"),
+            ("silabeo_silabeador_ok", "Silabeador sin conflictos"),
+        ]:
+            resultado[nombre] = (
+                round(sin_conflictos[columna].mean() * 100, 2)
+                if not sin_conflictos.empty
+                else None
+            )
+
+        return pd.Series(resultado)
+
+    resumen_general = (
         modelos
         .groupby(["sistema", "condicion"], dropna=False)
-        .agg(
-            casos=("palabra", "size"),
-            respondidas=("respondida", "sum"),
-            silabeo=("silabeo_ok", "mean"),
-            tonica=("tonica_ok", "mean"),
-            pretonica=("pretonica_ok", "mean"),
-            estricta=("estricta_ok", "mean"),
-        )
+        .apply(resumir, include_groups=False)
         .reset_index()
     )
 
-    print(resumen.to_string(index=False))
+    print(resumen_general.to_string(index=False))
+
+    print("\nRESUMEN POR CATEGORÍA (%)")
+    print("-" * 90)
+
+    resumen_categoria = (
+        modelos
+        .groupby(
+            ["sistema", "condicion", "categoria"],
+            dropna=False
+        )
+        .apply(resumir, include_groups=False)
+        .reset_index()
+    )
+
+    print(resumen_categoria.to_string(index=False))
+
+    print("\nCASOS CONFLICTIVOS")
+    conflictivas = (
+        df[["palabra", "silabeo_oro",
+            "silabeo_pylabeador", "silabeo_silabeador",
+            "categoria", "conflictiva"]]
+        .drop_duplicates(subset=["palabra"])
+    )
+
+    conflictivas = conflictivas[conflictivas["conflictiva"] == 1]
+
+    print(f"Total de palabras conflictivas: {len(conflictivas)}")
+
+    if not conflictivas.empty:
+        print(
+            conflictivas.drop(columns=["conflictiva"])
+            .to_string(index=False)
+        )
 
 
 def main():

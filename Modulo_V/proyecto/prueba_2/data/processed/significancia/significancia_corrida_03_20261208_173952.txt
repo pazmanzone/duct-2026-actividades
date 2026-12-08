@@ -1,0 +1,114 @@
+ANÁLISIS DE SIGNIFICANCIA ESTADÍSTICA
+Palabras únicas en el análisis: 200
+Palabras conflictivas: 10
+Palabras sin conflictos: 190
+Remuestreos bootstrap: 2000
+Semilla: 1
+
+==============================================================================================================
+BOOTSTRAP: TODAS LAS PALABRAS
+==============================================================================================================
+Modelo          Cond.       N palabras              Silabeo oro       Silabeo pylabeador       Silabeo silabeador               Tónica oro        Tónica pylabeador        Tónica silabeador                Pretónica                 Estricta                Tón. pos.
+gemma4-26b      minima             200         96.8 [94.2-99.0]         96.8 [94.3-99.0]         92.8 [89.2-96.3]         94.5 [91.0-97.5]         94.5 [91.0-97.5]         91.0 [86.5-94.5]         92.5 [89.0-96.0]         92.5 [89.0-96.0]         93.0 [89.5-96.5]
+gemma4-26b      reglas             200         95.5 [92.5-98.0]         95.5 [92.5-98.0]         90.5 [86.5-94.0]         89.2 [84.7-93.0]         89.2 [84.7-93.5]         84.7 [79.5-89.3]         88.7 [84.5-92.8]         87.2 [82.3-91.7]         89.2 [84.7-93.2]
+qwen4-35b       minima             200         88.5 [84.2-92.5]         88.5 [84.2-92.5]         86.5 [81.8-90.7]         62.2 [55.8-68.8]         62.2 [55.7-68.7]         60.0 [53.7-66.2]         54.8 [48.0-61.5]         53.5 [46.7-60.3]         60.8 [54.2-67.5]
+qwen4-35b       reglas             200         92.3 [88.8-95.5]         92.3 [88.8-95.5]         90.7 [86.8-94.2]         85.8 [81.5-89.7]         85.8 [81.3-90.0]         84.0 [79.5-88.3]         54.7 [48.7-61.0]         52.8 [46.3-59.3]         85.3 [80.8-89.3]
+
+==============================================================================================================
+BOOTSTRAP: SIN PALABRAS CONFLICTIVAS
+==============================================================================================================
+Modelo          Cond.       N palabras              Silabeo oro       Silabeo pylabeador       Silabeo silabeador               Tónica oro        Tónica pylabeador        Tónica silabeador                Pretónica                 Estricta                Tón. pos.
+gemma4-26b      minima             190         97.2 [94.7-99.3]         97.2 [94.7-99.3]         97.2 [94.7-99.3]         94.7 [91.6-97.9]         94.7 [91.6-97.9]         94.7 [91.6-97.9]         92.6 [88.4-96.3]         92.6 [88.9-95.8]         93.2 [89.5-96.3]
+gemma4-26b      reglas             190         95.3 [92.1-97.9]         95.3 [92.1-97.9]         95.3 [92.1-97.9]         88.6 [84.0-93.0]         88.6 [83.9-93.0]         88.6 [84.0-92.8]         88.1 [83.3-92.6]         86.5 [81.6-91.1]         88.6 [83.9-93.0]
+qwen4-35b       minima             190         89.5 [85.3-93.3]         89.5 [85.4-93.5]         89.5 [85.1-93.3]         61.8 [54.9-68.6]         61.8 [55.1-68.4]         61.8 [54.9-68.4]         54.4 [47.2-61.6]         53.2 [46.5-60.4]         60.7 [54.0-67.7]
+qwen4-35b       reglas             190         93.7 [90.7-96.5]         93.7 [90.4-96.5]         93.7 [90.5-96.5]         86.8 [82.5-90.9]         86.8 [82.6-91.1]         86.8 [82.5-91.1]         54.9 [48.6-61.1]         53.2 [46.8-59.8]         85.6 [81.2-90.0]
+
+==============================================================================================================
+McNEMAR EXACTO: TODAS LAS PALABRAS
+==============================================================================================================
+Métrica                 A                          B                             Solo A   Solo B    Ambas   Ninguna      N         p
+Silabeo oro             gemma4-26b/minima          gemma4-26b/reglas                  4        1      190         5    200    0.3750
+Silabeo oro             qwen4-35b/minima           qwen4-35b/reglas                   7       14      170         8    199    0.1892
+Silabeo oro             gemma4-26b/minima          qwen4-35b/minima                  17        1      177         5    200    0.0001
+Silabeo oro             gemma4-26b/reglas          qwen4-35b/reglas                  11        5      179         4    199    0.2101
+Silabeo pylabeador      gemma4-26b/minima          gemma4-26b/reglas                  4        1      190         5    200    0.3750
+Silabeo pylabeador      qwen4-35b/minima           qwen4-35b/reglas                   7       14      170         8    199    0.1892
+Silabeo pylabeador      gemma4-26b/minima          qwen4-35b/minima                  17        1      177         5    200    0.0001
+Silabeo pylabeador      gemma4-26b/reglas          qwen4-35b/reglas                  11        5      179         4    199    0.2101
+Silabeo silabeador      gemma4-26b/minima          gemma4-26b/reglas                  5        0      181        14    200    0.0625
+Silabeo silabeador      qwen4-35b/minima           qwen4-35b/reglas                   6       15      165        13    199    0.0784
+Silabeo silabeador      gemma4-26b/minima          qwen4-35b/minima                  16        2      170        12    200    0.0013
+Silabeo silabeador      gemma4-26b/reglas          qwen4-35b/reglas                   8        8      172        11    199    1.0000
+Tónica oro              gemma4-26b/minima          gemma4-26b/reglas                 13        2      176         9    200    0.0074
+Tónica oro              qwen4-35b/minima           qwen4-35b/reglas                   9       54      117        19    199    0.0000
+Tónica oro              gemma4-26b/minima          qwen4-35b/minima                  64        1      125        10    200    0.0000
+Tónica oro              gemma4-26b/reglas          qwen4-35b/reglas                  21       15      156         7    199    0.4050
+Tónica pylabeador       gemma4-26b/minima          gemma4-26b/reglas                 13        2      176         9    200    0.0074
+Tónica pylabeador       qwen4-35b/minima           qwen4-35b/reglas                   9       54      117        19    199    0.0000
+Tónica pylabeador       gemma4-26b/minima          qwen4-35b/minima                  64        1      125        10    200    0.0000
+Tónica pylabeador       gemma4-26b/reglas          qwen4-35b/reglas                  21       15      156         7    199    0.4050
+Tónica silabeador       gemma4-26b/minima          gemma4-26b/reglas                 14        1      168        17    200    0.0010
+Tónica silabeador       qwen4-35b/minima           qwen4-35b/reglas                   7       54      113        25    199    0.0000
+Tónica silabeador       gemma4-26b/minima          qwen4-35b/minima                  63        1      119        17    200    0.0000
+Tónica silabeador       gemma4-26b/reglas          qwen4-35b/reglas                  18       17      150        14    199    1.0000
+Pretónica               gemma4-26b/minima          gemma4-26b/reglas                 10        2      175        13    200    0.0386
+Pretónica               qwen4-35b/minima           qwen4-35b/reglas                  46       36       65        52    199    0.3203
+Pretónica               gemma4-26b/minima          qwen4-35b/minima                  76        2      109        13    200    0.0000
+Pretónica               gemma4-26b/reglas          qwen4-35b/reglas                  86       11       90        12    199    0.0000
+Estricta                gemma4-26b/minima          gemma4-26b/reglas                 13        2      172        13    200    0.0074
+Estricta                qwen4-35b/minima           qwen4-35b/reglas                  44       34       64        57    199    0.3082
+Estricta                gemma4-26b/minima          qwen4-35b/minima                  78        1      107        14    200    0.0000
+Estricta                gemma4-26b/reglas          qwen4-35b/reglas                  87       12       86        14    199    0.0000
+Tón. pos.               gemma4-26b/minima          gemma4-26b/reglas                 10        2      176        12    200    0.0386
+Tón. pos.               qwen4-35b/minima           qwen4-35b/reglas                  11       56      112        20    199    0.0000
+Tón. pos.               gemma4-26b/minima          qwen4-35b/minima                  65        2      121        12    200    0.0000
+Tón. pos.               gemma4-26b/reglas          qwen4-35b/reglas                  20       11      157        11    199    0.1496
+
+==============================================================================================================
+McNEMAR EXACTO: SIN PALABRAS CONFLICTIVAS
+==============================================================================================================
+Métrica                 A                          B                             Solo A   Solo B    Ambas   Ninguna      N         p
+Silabeo oro             gemma4-26b/minima          gemma4-26b/reglas                  4        0      181         5    190    0.1250
+Silabeo oro             qwen4-35b/minima           qwen4-35b/reglas                   5       13      164         7    189    0.0963
+Silabeo oro             gemma4-26b/minima          qwen4-35b/minima                  15        0      170         5    190    0.0001
+Silabeo oro             gemma4-26b/reglas          qwen4-35b/reglas                   8        5      172         4    189    0.5811
+Silabeo pylabeador      gemma4-26b/minima          gemma4-26b/reglas                  4        0      181         5    190    0.1250
+Silabeo pylabeador      qwen4-35b/minima           qwen4-35b/reglas                   5       13      164         7    189    0.0963
+Silabeo pylabeador      gemma4-26b/minima          qwen4-35b/minima                  15        0      170         5    190    0.0001
+Silabeo pylabeador      gemma4-26b/reglas          qwen4-35b/reglas                   8        5      172         4    189    0.5811
+Silabeo silabeador      gemma4-26b/minima          gemma4-26b/reglas                  4        0      181         5    190    0.1250
+Silabeo silabeador      qwen4-35b/minima           qwen4-35b/reglas                   5       13      164         7    189    0.0963
+Silabeo silabeador      gemma4-26b/minima          qwen4-35b/minima                  15        0      170         5    190    0.0001
+Silabeo silabeador      gemma4-26b/reglas          qwen4-35b/reglas                   8        5      172         4    189    0.5811
+Tónica oro              gemma4-26b/minima          gemma4-26b/reglas                 13        1      167         9    190    0.0018
+Tónica oro              qwen4-35b/minima           qwen4-35b/reglas                   7       53      111        18    189    0.0000
+Tónica oro              gemma4-26b/minima          qwen4-35b/minima                  62        0      118        10    190    0.0000
+Tónica oro              gemma4-26b/reglas          qwen4-35b/reglas                  18       15      149         7    189    0.7283
+Tónica pylabeador       gemma4-26b/minima          gemma4-26b/reglas                 13        1      167         9    190    0.0018
+Tónica pylabeador       qwen4-35b/minima           qwen4-35b/reglas                   7       53      111        18    189    0.0000
+Tónica pylabeador       gemma4-26b/minima          qwen4-35b/minima                  62        0      118        10    190    0.0000
+Tónica pylabeador       gemma4-26b/reglas          qwen4-35b/reglas                  18       15      149         7    189    0.7283
+Tónica silabeador       gemma4-26b/minima          gemma4-26b/reglas                 13        1      167         9    190    0.0018
+Tónica silabeador       qwen4-35b/minima           qwen4-35b/reglas                   7       53      111        18    189    0.0000
+Tónica silabeador       gemma4-26b/minima          qwen4-35b/minima                  62        0      118        10    190    0.0000
+Tónica silabeador       gemma4-26b/reglas          qwen4-35b/reglas                  18       15      149         7    189    0.7283
+Pretónica               gemma4-26b/minima          gemma4-26b/reglas                 10        1      166        13    190    0.0117
+Pretónica               qwen4-35b/minima           qwen4-35b/reglas                  42       34       62        51    189    0.4222
+Pretónica               gemma4-26b/minima          qwen4-35b/minima                  73        1      103        13    190    0.0000
+Pretónica               gemma4-26b/reglas          qwen4-35b/reglas                  81       11       85        12    189    0.0000
+Estricta                gemma4-26b/minima          gemma4-26b/reglas                 13        1      163        13    190    0.0018
+Estricta                qwen4-35b/minima           qwen4-35b/reglas                  40       32       61        56    189    0.4096
+Estricta                gemma4-26b/minima          qwen4-35b/minima                  75        0      101        14    190    0.0000
+Estricta                gemma4-26b/reglas          qwen4-35b/reglas                  82       12       81        14    189    0.0000
+Tón. pos.               gemma4-26b/minima          gemma4-26b/reglas                 10        1      167        12    190    0.0117
+Tón. pos.               qwen4-35b/minima           qwen4-35b/reglas                  10       54      106        19    189    0.0000
+Tón. pos.               gemma4-26b/minima          qwen4-35b/minima                  62        1      115        12    190    0.0000
+Tón. pos.               gemma4-26b/reglas          qwen4-35b/reglas                  18       11      149        11    189    0.2649
+
+NOTAS METODOLÓGICAS
+En el bootstrap, la unidad de remuestreo es la palabra. Las respuestas disponibles se promedian por palabra.
+En el análisis sin conflictos se excluyen las palabras marcadas como conflictivas en las tres referencias de silabeo.
+En McNemar se utiliza el voto mayoritario de las tres respuestas y solamente se incluyen palabras con las tres respuestas disponibles en ambos grupos.
+Las respuestas faltantes se excluyen de los cálculos.
+Se realizan múltiples comparaciones sobre las mismas palabras. No se aplica corrección por comparaciones múltiples; los valores p deben interpretarse teniendo en cuenta esta limitación.
+Los análisis se calculan por separado para cada corrida y versión de prompts.
