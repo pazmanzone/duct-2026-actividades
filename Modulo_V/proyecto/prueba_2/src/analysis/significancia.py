@@ -1,24 +1,25 @@
 
 #!/usr/bin/env python3
 """
-Análisis de significancia estadística para las corridas 03-06.
+Analisis de significancia estadistica para las corridas 03-06.
 
 1. Intervalos de confianza del 95 % por bootstrap:
    - Unidad de remuestreo: palabra.
-   - Medida por palabra: promedio de las respuestas disponibles.
+   - Medida por palabra: promedio de las respuestas evaluables.
    - 2000 remuestreos por defecto.
-   - Análisis con todas las palabras y sin palabras conflictivas.
+   - Analisis con todas las palabras y sin palabras conflictivas.
 
 2. Prueba exacta de McNemar:
-   - Unidad de análisis: palabra.
+   - Unidad de analisis: palabra.
    - Voto mayoritario de las tres respuestas.
    - Comparaciones:
-       a) mínima vs. reglas dentro de cada modelo;
-       b) Gemma vs. Qwen dentro de cada condición.
-   - Se analizan todas las métricas, con y sin palabras conflictivas.
+       a) minima vs. reglas dentro de cada modelo;
+       b) Gemma vs. Qwen dentro de cada condicion.
+   - Se analizan todas las metricas, con y sin palabras conflictivas.
 
-Las respuestas faltantes no se consideran errores del modelo.
-Los archivos originales y los CSV de comparación no se modifican.
+Las respuestas faltantes y las metricas no evaluables no se consideran
+errores del modelo.
+Los archivos originales y los CSV de comparacion no se modifican.
 """
 
 import argparse
@@ -31,27 +32,39 @@ from math import comb
 
 
 RAIZ = Path(__file__).resolve().parents[2]
-CARPETA_COMPARACIONES = RAIZ / "data" / "processed" / "comparaciones"
-CARPETA_SIGNIFICANCIA = RAIZ / "data" / "processed" / "significancia"
+
+CARPETA_COMPARACIONES = (
+    RAIZ / "data" / "processed" / "comparaciones_corregidas"
+)
+
+CARPETA_SIGNIFICANCIA = (
+    RAIZ / "data" / "processed" / "significancia"
+)
 
 METRICAS = [
     ("silabeo_ok", "Silabeo oro"),
     ("silabeo_pylabeador_ok", "Silabeo pylabeador"),
     ("silabeo_silabeador_ok", "Silabeo silabeador"),
-    ("tonica_ok", "Tónica oro"),
-    ("tonica_pylabeador_ok", "Tónica pylabeador"),
-    ("tonica_silabeador_ok", "Tónica silabeador"),
-    ("pretonica_ok", "Pretónica"),
-    ("estricta_ok", "Estricta"),
-    ("tonica_pos_ok", "Tón. pos."),
+    ("tonica_ok", "Tonica oro"),
+    ("tonica_pylabeador_ok", "Tonica pylabeador"),
+    ("tonica_silabeador_ok", "Tonica silabeador"),
+    ("estricta_ok", "Exactitud estricta"),
+    ("tonica_pos_ok", "Tonica por posicion"),
+    ("pretonica_condicionada_ok", "Pretonica condicionada"),
 ]
 
+CAMPO_PRETONICA = "pretonica_condicionada_ok"
+
 BASE = "silabeador-reglas"
-MODELOS_ESPERADOS = {"gemma4-26b", "qwen4-35b"}
+
+MODELOS_ESPERADOS = {
+    "gemma4-26b",
+    "qwen4-35b",
+}
 
 
 def localizar_detalle(corrida, ruta_manual=None):
-    """Localiza el CSV de comparación correspondiente."""
+    """Localiza el CSV de comparacion correspondiente."""
     if ruta_manual:
         ruta = Path(ruta_manual)
 
@@ -59,7 +72,9 @@ def localizar_detalle(corrida, ruta_manual=None):
             ruta = RAIZ / ruta
 
         if not ruta.exists():
-            raise FileNotFoundError(f"No existe el archivo: {ruta}")
+            raise FileNotFoundError(
+                f"No existe el archivo: {ruta}"
+            )
 
         return ruta
 
@@ -68,14 +83,14 @@ def localizar_detalle(corrida, ruta_manual=None):
 
     if not archivos:
         raise FileNotFoundError(
-            f"No se encontró ningún archivo con el patrón {patron}"
+            f"No se encontro ningun archivo con el patron {patron}"
         )
 
     return archivos[-1]
 
 
 def leer(ruta):
-    """Agrupa las filas por (modelo, condición) y palabra."""
+    """Agrupa las filas por (modelo, condicion) y palabra."""
     datos = defaultdict(lambda: defaultdict(list))
 
     with open(ruta, encoding="utf-8-sig", newline="") as f:
@@ -88,11 +103,23 @@ def leer(ruta):
 
 
 def es_conflictiva(filas):
-    """Indica si una palabra está marcada como conflictiva."""
+    """Indica si una palabra esta marcada como conflictiva."""
     return any(
         fila.get("conflictiva", "").strip() in ("1", "1.0")
         for fila in filas
     )
+
+
+def palabras_incluidas(palabras, sin_conflictos):
+    """Devuelve las palabras incluidas en cada analisis."""
+    if not sin_conflictos:
+        return palabras
+
+    return {
+        palabra: filas
+        for palabra, filas in palabras.items()
+        if not es_conflictiva(filas)
+    }
 
 
 def mcnemar_exacto(b, c):
@@ -132,14 +159,20 @@ def ic_bootstrap(valores, n_boot, rng):
     )
 
     inferior = medias[int(0.025 * n_boot)]
-    superior = medias[min(int(0.975 * n_boot), n_boot - 1)]
+    superior = medias[
+        min(int(0.975 * n_boot), n_boot - 1)
+    ]
 
     return inferior, superior
 
 
 def validar(datos):
     """Controla modelos, cantidad de respuestas y valores."""
-    modelos = {modelo for modelo, _ in datos if modelo != BASE}
+    modelos = {
+        modelo
+        for modelo, _ in datos
+        if modelo != BASE
+    }
 
     if modelos != MODELOS_ESPERADOS:
         raise ValueError(
@@ -157,14 +190,17 @@ def validar(datos):
             continue
 
         distribucion = Counter(
-            sum(fila["respondida"] == "1" for fila in filas)
+            sum(
+                fila["respondida"] == "1"
+                for fila in filas
+            )
             for filas in palabras.values()
         )
 
         print(
             f"{modelo} | {condicion}: "
             f"{len(palabras)} palabras | "
-            f"respuestas válidas por palabra: "
+            f"respuestas validas por palabra: "
             f"{dict(sorted(distribucion.items()))}"
         )
 
@@ -180,9 +216,11 @@ def validar(datos):
                 for fila in filas
             }
 
-            if not conflictos.issubset({"0", "1", "0.0", "1.0"}):
+            if not conflictos.issubset(
+                {"0", "1", "0.0", "1.0"}
+            ):
                 raise ValueError(
-                    f"Valor inválido de conflictiva: "
+                    f"Valor invalido de conflictiva: "
                     f"{modelo}/{condicion}/{palabra}"
                 )
 
@@ -197,7 +235,7 @@ def validar(datos):
 
                 if respondida not in ("0", "1"):
                     raise ValueError(
-                        f"Valor inválido de respondida: "
+                        f"Valor invalido de respondida: "
                         f"{modelo}/{condicion}/{palabra}"
                     )
 
@@ -207,48 +245,55 @@ def validar(datos):
                     if valor is None:
                         raise ValueError(
                             f"Falta la columna {campo} en el CSV. "
-                            "Generá nuevamente la comparación con "
+                            "Genera nuevamente la comparacion con "
                             "comparar.py actualizado."
                         )
 
                     if respondida == "1":
-                        if valor not in ("0", "1", "0.0", "1.0"):
+                        if campo == CAMPO_PRETONICA:
+                            valores_validos = (
+                                "", "0", "1", "0.0", "1.0"
+                            )
+                        else:
+                            valores_validos = (
+                                "0", "1", "0.0", "1.0"
+                            )
+
+                        if valor.strip() not in valores_validos:
                             raise ValueError(
-                                f"Valor inválido en {campo}: "
-                                f"{modelo}/{condicion}/{palabra}: {valor!r}"
+                                f"Valor invalido en {campo}: "
+                                f"{modelo}/{condicion}/{palabra}: "
+                                f"{valor!r}"
                             )
 
                     elif valor != "":
                         raise ValueError(
-                            f"Fila no respondida con métrica no vacía: "
+                            f"Fila no respondida con metrica no vacia: "
                             f"{modelo}/{condicion}/{palabra}"
                         )
 
 
-def palabras_incluidas(palabras, sin_conflictos=False):
-    """Devuelve las palabras incluidas en cada análisis."""
-    if not sin_conflictos:
-        return palabras
-
-    return {
-        palabra: filas
-        for palabra, filas in palabras.items()
-        if not es_conflictiva(filas)
-    }
-
-
 def calcular_valores(palabras, campo):
     """
-    Calcula un promedio por palabra utilizando las respuestas disponibles.
-    Cada palabra tiene el mismo peso, independientemente de las respuestas
-    válidas que tenga.
+    Calcula un promedio por palabra con las respuestas evaluables.
+
+    Las respuestas vacias se excluyen. Esto es especialmente importante
+    para la pretonica condicionada, que puede no ser evaluable cuando
+    el silabeo o la tonica de una respuesta son incorrectos.
+
+    Cada palabra tiene el mismo peso, independientemente de cuantas
+    respuestas evaluables tenga.
     """
     valores = []
 
     for filas in palabras.values():
         respondidas = [
-            fila for fila in filas
-            if fila["respondida"] == "1"
+            fila
+            for fila in filas
+            if (
+                fila["respondida"] == "1"
+                and fila.get(campo, "").strip() != ""
+            )
         ]
 
         if not respondidas:
@@ -265,9 +310,10 @@ def calcular_valores(palabras, campo):
 
 
 def analizar_bootstrap(datos, boot, rng, imprimir):
-    """Calcula exactitud e IC para todas las métricas."""
+    """Calcula exactitud e IC para todas las metricas."""
     sistemas = sorted(
-        clave for clave in datos
+        clave
+        for clave in datos
         if clave[0] != BASE
     )
 
@@ -283,8 +329,10 @@ def analizar_bootstrap(datos, boot, rng, imprimir):
 
         imprimir(
             f"{'Modelo':<16}{'Cond.':<10}"
-            f"{'N palabras':>12}"
-            + "".join(f"{nombre:>25}" for _, nombre in METRICAS)
+            + "".join(
+                f"{nombre:>31}"
+                for _, nombre in METRICAS
+            )
         )
 
         for modelo, condicion in sistemas:
@@ -305,32 +353,42 @@ def analizar_bootstrap(datos, boot, rng, imprimir):
                 media = 100 * sum(valores) / len(valores)
 
                 inferior, superior = ic_bootstrap(
-                    valores, boot, rng
+                    valores,
+                    boot,
+                    rng
                 )
 
                 celdas.append(
                     f"{media:.1f} "
-                    f"[{100 * inferior:.1f}-{100 * superior:.1f}]"
+                    f"[{100 * inferior:.1f}-"
+                    f"{100 * superior:.1f}] "
+                    f"(n={len(valores)})"
                 )
 
             imprimir(
                 f"{modelo:<16}{condicion:<10}"
-                f"{len(palabras):>12}"
-                + "".join(f"{celda:>25}" for celda in celdas)
+                + "".join(
+                    f"{celda:>31}"
+                    for celda in celdas
+                )
             )
 
 
 def analizar_mcnemar(datos, imprimir):
-    """Compara pares de sistemas mediante McNemar para cada métrica."""
+    """Compara pares de sistemas mediante McNemar para cada metrica."""
     sistemas = sorted(
-        clave for clave in datos
+        clave
+        for clave in datos
         if clave[0] != BASE
     )
 
     pares = []
-    modelos = sorted({modelo for modelo, _ in sistemas})
+    modelos = sorted({
+        modelo
+        for modelo, _ in sistemas
+    })
 
-    # Mínima vs. reglas dentro de cada modelo.
+    # Minima vs. reglas dentro de cada modelo.
     for modelo in modelos:
         if (
             (modelo, "minima") in datos
@@ -340,7 +398,7 @@ def analizar_mcnemar(datos, imprimir):
                 ((modelo, "minima"), (modelo, "reglas"))
             )
 
-    # Gemma vs. Qwen dentro de cada condición.
+    # Gemma vs. Qwen dentro de cada condicion.
     for condicion in ("minima", "reglas"):
         for i, modelo_a in enumerate(modelos):
             for modelo_b in modelos[i + 1:]:
@@ -349,7 +407,10 @@ def analizar_mcnemar(datos, imprimir):
                     and (modelo_b, condicion) in datos
                 ):
                     pares.append(
-                        ((modelo_a, condicion), (modelo_b, condicion))
+                        (
+                            (modelo_a, condicion),
+                            (modelo_b, condicion)
+                        )
                     )
 
     for sin_conflictos in (False, True):
@@ -363,7 +424,7 @@ def analizar_mcnemar(datos, imprimir):
         imprimir("=" * 110)
 
         imprimir(
-            f"{'Métrica':<24}"
+            f"{'Metrica':<24}"
             f"{'A':<27}{'B':<27}"
             f"{'Solo A':>9}{'Solo B':>9}"
             f"{'Ambas':>9}{'Ninguna':>10}"
@@ -386,13 +447,21 @@ def analizar_mcnemar(datos, imprimir):
                     ):
                         continue
 
-                    # Para McNemar se requieren las tres respuestas
-                    # disponibles en ambos grupos.
+                    # Se requieren las tres respuestas en ambos grupos.
                     if not all(
                         fila["respondida"] == "1"
                         for fila in filas_a + filas_b
                     ):
                         continue
+
+                    # Para la pretonica condicionada, las seis respuestas
+                    # deben ser evaluables para incluir la palabra.
+                    if campo == CAMPO_PRETONICA:
+                        if not all(
+                            fila.get(campo, "").strip() != ""
+                            for fila in filas_a + filas_b
+                        ):
+                            continue
 
                     comunes.append(palabra)
 
@@ -407,19 +476,23 @@ def analizar_mcnemar(datos, imprimir):
                 ]
 
                 solo_a = sum(
-                    x and not y for x, y in zip(va, vb)
+                    x and not y
+                    for x, y in zip(va, vb)
                 )
 
                 solo_b = sum(
-                    y and not x for x, y in zip(va, vb)
+                    y and not x
+                    for x, y in zip(va, vb)
                 )
 
                 ambas = sum(
-                    x and y for x, y in zip(va, vb)
+                    x and y
+                    for x, y in zip(va, vb)
                 )
 
                 ninguna = sum(
-                    not x and not y for x, y in zip(va, vb)
+                    not x and not y
+                    for x, y in zip(va, vb)
                 )
 
                 p = mcnemar_exacto(solo_a, solo_b)
@@ -444,11 +517,13 @@ def analizar(datos, boot, semilla):
 
     rng = random.Random(semilla)
 
-    cantidad_total = len(next(
-        palabras
-        for (modelo, _), palabras in datos.items()
-        if modelo != BASE
-    ))
+    cantidad_total = len(
+        next(
+            palabras
+            for (modelo, _), palabras in datos.items()
+            if modelo != BASE
+        )
+    )
 
     conflictivas = {
         palabra
@@ -458,8 +533,8 @@ def analizar(datos, boot, semilla):
         if es_conflictiva(filas)
     }
 
-    imprimir("ANÁLISIS DE SIGNIFICANCIA ESTADÍSTICA")
-    imprimir(f"Palabras únicas en el análisis: {cantidad_total}")
+    imprimir("ANALISIS DE SIGNIFICANCIA ESTADISTICA")
+    imprimir(f"Palabras unicas en el analisis: {cantidad_total}")
     imprimir(f"Palabras conflictivas: {len(conflictivas)}")
     imprimir(
         f"Palabras sin conflictos: "
@@ -468,34 +543,62 @@ def analizar(datos, boot, semilla):
     imprimir(f"Remuestreos bootstrap: {boot}")
     imprimir(f"Semilla: {semilla}")
 
-    analizar_bootstrap(datos, boot, rng, imprimir)
-    analizar_mcnemar(datos, imprimir)
+    analizar_bootstrap(
+        datos,
+        boot,
+        rng,
+        imprimir
+    )
 
-    imprimir("\nNOTAS METODOLÓGICAS")
+    analizar_mcnemar(
+        datos,
+        imprimir
+    )
+
+    imprimir("\nNOTAS METODOLOGICAS")
+
     imprimir(
         "En el bootstrap, la unidad de remuestreo es la palabra. "
-        "Las respuestas disponibles se promedian por palabra."
+        "Las respuestas evaluables se promedian por palabra."
     )
+
     imprimir(
-        "En el análisis sin conflictos se excluyen las palabras "
+        "El valor n que aparece en cada metrica indica la cantidad "
+        "de palabras con al menos una respuesta evaluable para esa "
+        "metrica."
+    )
+
+    imprimir(
+        "En el analisis sin conflictos se excluyen las palabras "
         "marcadas como conflictivas en las tres referencias de silabeo."
     )
+
     imprimir(
         "En McNemar se utiliza el voto mayoritario de las tres "
         "respuestas y solamente se incluyen palabras con las tres "
         "respuestas disponibles en ambos grupos."
     )
+
     imprimir(
-        "Las respuestas faltantes se excluyen de los cálculos."
+        "Para la pretonica condicionada, McNemar incluye solamente "
+        "palabras con las seis respuestas evaluables en ambos grupos."
     )
+
     imprimir(
-        "Se realizan múltiples comparaciones sobre las mismas palabras. "
-        "No se aplica corrección por comparaciones múltiples; "
-        "los valores p deben interpretarse teniendo en cuenta esta limitación."
+        "Las respuestas faltantes y las metricas no evaluables "
+        "se excluyen de los calculos; no se consideran errores."
     )
+
     imprimir(
-        "Los análisis se calculan por separado para cada corrida "
-        "y versión de prompts."
+        "Se realizan multiples comparaciones sobre las mismas palabras. "
+        "No se aplica correccion por comparaciones multiples; "
+        "los valores p deben interpretarse teniendo en cuenta "
+        "esta limitacion."
+    )
+
+    imprimir(
+        "Los analisis se calculan por separado para cada corrida "
+        "y version de prompts."
     )
 
     return "\n".join(salida)
@@ -503,20 +606,22 @@ def analizar(datos, boot, semilla):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Bootstrap y McNemar para una corrida del proyecto."
+        description=(
+            "Bootstrap y McNemar para una corrida del proyecto."
+        )
     )
 
     parser.add_argument(
         "--corrida",
         required=True,
         choices=["03", "04", "05", "06"],
-        help="Número de corrida."
+        help="Numero de corrida."
     )
 
     parser.add_argument(
         "--detalle",
         default=None,
-        help="Ruta opcional al CSV de comparación."
+        help="Ruta opcional al CSV de comparacion."
     )
 
     parser.add_argument(
@@ -544,9 +649,10 @@ def main():
     )
 
     print(f"Corrida: {args.corrida}")
-    print(f"Archivo de comparación: {ruta}")
+    print(f"Archivo de comparacion: {ruta}")
 
     datos = leer(ruta)
+
     validar(datos)
 
     informe = analizar(
@@ -555,15 +661,27 @@ def main():
         args.semilla
     )
 
-    marca_tiempo = datetime.now().strftime("%Y%m%d_%H%M%S")
+    marca_tiempo = datetime.now().strftime(
+        "%Y%m%d_%H%M%S"
+    )
 
     destino = (
         CARPETA_SIGNIFICANCIA
-        / f"significancia_corrida_{args.corrida}_{marca_tiempo}.txt"
+        / (
+            f"significancia_corrida_{args.corrida}_"
+            f"{marca_tiempo}.txt"
+        )
     )
 
-    destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(informe + "\n", encoding="utf-8")
+    destino.parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    destino.write_text(
+        informe + "\n",
+        encoding="utf-8"
+    )
 
     print(f"\nInforme guardado en: {destino}")
 

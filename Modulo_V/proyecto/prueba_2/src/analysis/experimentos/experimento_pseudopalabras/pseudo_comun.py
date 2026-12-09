@@ -15,12 +15,12 @@ from pathlib import Path
 
 import pandas as pd
 
-RAIZ = Path(__file__).resolve().parents[2]
+RAIZ = Path(__file__).resolve().parents[4]
 
 RUTA_PSEUDO = RAIZ / "data" / "processed" / "corpus_pseudopalabras.xlsx"
 RUTA_REAL = RAIZ / "data" / "processed" / "corpus_tres_referencias.xlsx"
 
-CARPETA_COMPARACIONES = RAIZ / "data" / "processed" / "comparaciones"
+CARPETA_COMPARACIONES = RAIZ / "data" / "processed" / "pseudopalabras"
 CARPETA_TABLAS = RAIZ / "reports" / "tables"
 
 PROMPTS_PLANTILLA = RAIZ / "prompts" / "04_json_id_no_alterar"

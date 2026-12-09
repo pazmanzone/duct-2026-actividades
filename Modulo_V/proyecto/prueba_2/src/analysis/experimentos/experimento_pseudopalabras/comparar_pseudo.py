@@ -23,10 +23,10 @@ from pathlib import Path
 
 import pandas as pd
 
-RAIZ = Path(__file__).resolve().parents[2]
+RAIZ = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(RAIZ))
 
-from proyecto.prueba_2.src.analysis.experimentos.experimento_pseudopalabras.pseudo_comun import (
+from src.analysis.experimentos.experimento_pseudopalabras.pseudo_comun import (
     BASE,
     CARPETA_COMPARACIONES,
     CARPETA_CORRIDA_PSEUDO,
@@ -158,38 +158,82 @@ def interpretar_respuesta(texto):
 # ============================================================
 # EVALUACIÓN
 # ============================================================
+def posicion_tonica(silabeo, tonica):
+    silabas = [
+        normalizar(s)
+        for s in str(silabeo).split("-")
+        if s.strip()
+    ]
 
+    tonica = normalizar(tonica)
+
+    if not silabas or not tonica:
+        return None
+
+    try:
+        posicion_desde_inicio = (
+            len(silabas) - 1 - silabas[::-1].index(tonica)
+        )
+        return len(silabas) - 1 - posicion_desde_inicio
+    except ValueError:
+        return None
+    
 def evaluar(ref, respuesta):
     """
-    Compara con el oro de la pseudopalabra.
-    Exactitud estricta = silabeo idéntico al oro, carácter por carácter.
-    estricta_ok = silabeo, tónica y pretónica correctos (como en comparar.py).
+    Evalúa silabeo, tónica, posición de la tónica y pretónica.
+    La pretónica condicionada solo se evalúa cuando el silabeo
+    y la tónica son correctos.
     """
     if respuesta is None:
         return {
             "respondida": 0,
             "silabeo_ok": None,
             "tonica_ok": None,
+            "tonica_pos_ok": None,
             "pretonica_ok": None,
+            "pretonica_evaluable": 0,
+            "pretonica_condicionada_ok": None,
             "estricta_ok": None,
             "silabeo_pylabeador_ok": None,
         }
 
-    silabeo = normalizar_campo(respuesta.get("silabeo", ""))
-    tonica = normalizar_campo(respuesta.get("tonica", ""))
+    silabeo = normalizar(respuesta.get("silabeo", ""))
+    tonica = normalizar(respuesta.get("tonica", ""))
     pretonica = normalizar_campo(respuesta.get("pretonica", ""))
 
-    silabeo_ok = int(silabeo == ref["silabeo"])
-    tonica_ok = int(tonica == normalizar_campo(ref["tonica"]))
-    pretonica_ok = int(pretonica == ref["pretonica"])
+    silabeo_ok = int(silabeo == normalizar(ref["silabeo"]))
+    tonica_ok = int(tonica == normalizar(ref["tonica"]))
+    pretonica_ok = int(
+        pretonica == normalizar_campo(ref["pretonica"])
+    )
+
+    posicion_modelo = posicion_tonica(silabeo, tonica)
+    posicion_oro = posicion_tonica(ref["silabeo"], ref["tonica"])
+
+    tonica_pos_ok = int(
+        posicion_modelo == posicion_oro
+    ) if posicion_modelo is not None and posicion_oro is not None else 0
+
+    pretonica_evaluable = int(silabeo_ok == 1 and tonica_ok == 1)
+
+    pretonica_condicionada_ok = (
+        pretonica_ok if pretonica_evaluable else None
+    )
 
     return {
         "respondida": 1,
         "silabeo_ok": silabeo_ok,
         "tonica_ok": tonica_ok,
+        "tonica_pos_ok": tonica_pos_ok,
         "pretonica_ok": pretonica_ok,
-        "estricta_ok": int(silabeo_ok and tonica_ok and pretonica_ok),
-        "silabeo_pylabeador_ok": int(silabeo == ref["pylabeador"]),
+        "pretonica_evaluable": pretonica_evaluable,
+        "pretonica_condicionada_ok": pretonica_condicionada_ok,
+        "estricta_ok": int(
+            silabeo_ok == 1 and tonica_ok == 1 and pretonica_ok == 1
+        ),
+        "silabeo_pylabeador_ok": int(
+            silabeo == normalizar(ref["pylabeador"])
+        ),
     }
 
 
@@ -329,19 +373,55 @@ def agregar_linea_base(pseudo, categorias):
 # ============================================================
 
 def mostrar_resumen(df):
-    for columna in ("respondida", "silabeo_ok", "tonica_ok", "pretonica_ok",
-                    "estricta_ok", "silabeo_pylabeador_ok", "palabra_coincide"):
+    columnas_numericas = (
+        "respondida",
+        "silabeo_ok",
+        "tonica_ok",
+        "tonica_pos_ok",
+        "pretonica_ok",
+        "pretonica_evaluable",
+        "pretonica_condicionada_ok",
+        "estricta_ok",
+        "silabeo_pylabeador_ok",
+        "palabra_coincide",
+    )
+
+    for columna in columnas_numericas:
         df[columna] = pd.to_numeric(df[columna], errors="coerce")
+
+    def porcentaje(grupo, columna):
+        return round(grupo[columna].mean() * 100, 1)
 
     def resumir(grupo):
         return pd.Series({
             "casos": len(grupo),
             "respondidas": int(grupo["respondida"].sum()),
-            "silabeo %": round(grupo["silabeo_ok"].mean() * 100, 1),
-            "tonica %": round(grupo["tonica_ok"].mean() * 100, 1),
-            "pretonica %": round(grupo["pretonica_ok"].mean() * 100, 1),
-            "estricta %": round(grupo["estricta_ok"].mean() * 100, 1),
-            "palabra alterada": int((grupo["palabra_coincide"] == 0).sum()),
+
+            "n silabeo": grupo["silabeo_ok"].count(),
+            "silabeo %": porcentaje(grupo, "silabeo_ok"),
+
+            "n tónica": grupo["tonica_ok"].count(),
+            "tónica %": porcentaje(grupo, "tonica_ok"),
+
+            "n tónica posición": grupo["tonica_pos_ok"].count(),
+            "tónica posición %": porcentaje(grupo, "tonica_pos_ok"),
+
+            "n pretónica": grupo["pretonica_ok"].count(),
+            "pretónica %": porcentaje(grupo, "pretonica_ok"),
+
+            "pretónica evaluable": int(
+                grupo["pretonica_evaluable"].sum()
+            ),
+            "pretónica condicionada %": porcentaje(
+                grupo, "pretonica_condicionada_ok"
+            ),
+
+            "n estricta": grupo["estricta_ok"].count(),
+            "estricta %": porcentaje(grupo, "estricta_ok"),
+
+            "palabra alterada": int(
+                (grupo["palabra_coincide"] == 0).sum()
+            ),
         })
 
     general = (
@@ -349,30 +429,28 @@ def mostrar_resumen(df):
         .apply(resumir, include_groups=False)
         .reset_index()
     )
-    for columna in ("casos", "respondidas", "palabra alterada"):
-        general[columna] = general[columna].astype(int)
 
     print("\nRESUMEN GENERAL (pseudopalabras)")
-    print("-" * 100)
+    print("-" * 140)
     print(general.to_string(index=False))
 
     por_categoria = (
         df.groupby(["sistema", "condicion", "categoria"], dropna=False)
         .apply(
             lambda g: pd.Series({
-                "n": len(g),
-                "silabeo %": round(g["silabeo_ok"].mean() * 100, 1),
+                "n": g["silabeo_ok"].count(),
+                "silabeo %": porcentaje(g, "silabeo_ok"),
             }),
             include_groups=False,
         )
         .reset_index()
     )
+
     por_categoria["n"] = por_categoria["n"].astype(int)
 
     print("\nSILABEO CORRECTO (%) POR CATEGORÍA")
     print("-" * 100)
     print(por_categoria.to_string(index=False))
-
 
 def main():
     pseudo = leer_pseudo()

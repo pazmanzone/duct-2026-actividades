@@ -32,7 +32,7 @@ from src.analysis import silabeador_compacto as base
 # ============================================================
 
 CARPETA_API = RAIZ / "outputs" / "api"
-CARPETA_PROCESADOS = RAIZ / "data" / "processed" / "comparaciones"
+CARPETA_PROCESADOS = RAIZ / "data" / "processed" / "comparaciones_corregidas"
 
 CORPUS_DEFAULT = RAIZ / "data" / "processed" / "corpus_tres_referencias.xlsx"
 
@@ -364,14 +364,16 @@ def posicion_tonica(silabeo, tonica):
         return None
 
     try:
-        return silabas.index(tonica)
+        posicion_desde_inicio = len(silabas) - 1 - silabas[::-1].index(tonica)
+        return len(silabas) - 1 - posicion_desde_inicio
     except ValueError:
         return None
 
 
 
+
 def evaluar_campos(oro, respuesta):
-    """Compara la respuesta con el oro y las referencias automáticas."""
+    """Compara la respuesta con el oro y las referencias."""
 
     if respuesta is None:
         return {
@@ -381,6 +383,8 @@ def evaluar_campos(oro, respuesta):
             "pretonica_ok": None,
             "estricta_ok": None,
             "tonica_pos_ok": None,
+            "pretonica_condicionada_ok": None,
+            "pretonica_evaluable": 0,
             "silabeo_pylabeador_ok": None,
             "silabeo_silabeador_ok": None,
             "tonica_pylabeador_ok": None,
@@ -390,7 +394,9 @@ def evaluar_campos(oro, respuesta):
 
     silabeo = normalizar(respuesta.get("silabeo", ""))
     tonica = normalizar(respuesta.get("tonica", ""))
-    pretonica = normalizar_campo(respuesta.get("pretonica", ""))
+    pretonica = normalizar_campo(
+        respuesta.get("pretonica", "")
+    )
 
     silabeo_ok = int(
         normalizar_campo(silabeo)
@@ -407,26 +413,6 @@ def evaluar_campos(oro, respuesta):
         == normalizar_campo(oro["pretonica"])
     )
 
-    silabeo_pylabeador_ok = int(
-        normalizar_campo(silabeo)
-        == normalizar_campo(oro["silabeo_pylabeador"])
-    )
-
-    silabeo_silabeador_ok = int(
-        normalizar_campo(silabeo)
-        == normalizar_campo(oro["silabeo_silabeador"])
-    )
-
-    tonica_pylabeador_ok = int(
-        normalizar_campo(tonica)
-        == normalizar_campo(oro["tonica_pylabeador"])
-    )
-
-    tonica_silabeador_ok = int(
-        normalizar_campo(tonica)
-        == normalizar_campo(oro["tonica_silabeador"])
-    )
-
     posicion_modelo = posicion_tonica(silabeo, tonica)
     posicion_oro = posicion_tonica(
         oro["silabeo"],
@@ -435,8 +421,21 @@ def evaluar_campos(oro, respuesta):
 
     tonica_pos_ok = (
         int(posicion_modelo == posicion_oro)
-        if posicion_modelo is not None and posicion_oro is not None
+        if posicion_modelo is not None
+        and posicion_oro is not None
         else 0
+    )
+
+    # La pretónica solo se evalúa si el modelo acertó
+    # tanto el silabeo como la sílaba tónica.
+    pretonica_evaluable = int(
+        silabeo_ok == 1 and tonica_ok == 1
+    )
+
+    pretonica_condicionada_ok = (
+        pretonica_ok
+        if pretonica_evaluable
+        else None
     )
 
     return {
@@ -445,21 +444,41 @@ def evaluar_campos(oro, respuesta):
         "tonica_ok": tonica_ok,
         "pretonica_ok": pretonica_ok,
         "estricta_ok": int(
-            silabeo_ok and tonica_ok and pretonica_ok
+            silabeo_ok == 1
+            and tonica_ok == 1
+            and pretonica_ok == 1
         ),
         "tonica_pos_ok": tonica_pos_ok,
-        "silabeo_pylabeador_ok": silabeo_pylabeador_ok,
-        "silabeo_silabeador_ok": silabeo_silabeador_ok,
-        "tonica_pylabeador_ok": tonica_pylabeador_ok,
-        "tonica_silabeador_ok": tonica_silabeador_ok,
+        "pretonica_condicionada_ok":
+            pretonica_condicionada_ok,
+        "pretonica_evaluable": pretonica_evaluable,
+        "silabeo_pylabeador_ok": int(
+            normalizar_campo(silabeo)
+            == normalizar_campo(oro["silabeo_pylabeador"])
+        ),
+        "silabeo_silabeador_ok": int(
+            normalizar_campo(silabeo)
+            == normalizar_campo(oro["silabeo_silabeador"])
+        ),
+        "tonica_pylabeador_ok": int(
+            normalizar_campo(tonica)
+            == normalizar_campo(oro["tonica_pylabeador"])
+        ),
+        "tonica_silabeador_ok": int(
+            normalizar_campo(tonica)
+            == normalizar_campo(oro["tonica_silabeador"])
+        ),
         "conflictiva": oro["conflictiva"],
     }
+
 
 
 
 # ============================================================
 # PROCESAMIENTO DE UNA CORRIDA
 # ============================================================
+
+
 
 def procesar_corrida(numero, oro):
     consultas, errores_api = obtener_consultas(numero)
@@ -541,6 +560,28 @@ def procesar_corrida(numero, oro):
 
                 mapa_respuestas[palabra_devuelta] = respuesta
 
+            # Detectar palabras modificadas por el modelo.
+            conjunto_palabras_esperadas = {
+                elemento["palabra"] for elemento in esperadas
+            }
+
+            sobran = [
+                p for p in mapa_respuestas
+                if p not in conjunto_palabras_esperadas
+            ]
+
+            faltan = [
+                p for p in conjunto_palabras_esperadas
+                if p not in mapa_respuestas
+            ]
+
+            if sobran or faltan:
+                advertencias.append(
+                    f"{nombre_modelo}/{condicion}/lote{lote}/"
+                    f"rep{repeticion}: faltan {faltan} / "
+                    f"el modelo devolvió {sobran}"
+                )
+
         if len(esperadas) != 50:
             advertencias.append(
                 f"El prompt de {nombre_modelo}/{condicion}/"
@@ -614,6 +655,7 @@ def procesar_corrida(numero, oro):
     return filas, advertencias
 
 
+
 # ============================================================
 # LÍNEA BASE DEL SILABEADOR
 # ============================================================
@@ -668,6 +710,7 @@ def agregar_linea_base(oro):
 # ============================================================
 
 
+
 def mostrar_resumen(df):
     print("\nRESUMEN GENERAL DE COINCIDENCIAS (%)")
     print("-" * 90)
@@ -685,6 +728,9 @@ def mostrar_resumen(df):
         "tonica_ok": "Tónica oro",
         "tonica_pylabeador_ok": "Tónica pylabeador",
         "tonica_silabeador_ok": "Tónica silabeador",
+        "estricta_ok": "Exactitud estricta",
+        "tonica_pos_ok": "Tónica por posición desde el final",
+        "pretonica_condicionada_ok": "Pretónica condicionada",
     }
 
     def resumir(grupo):
@@ -710,6 +756,10 @@ def mostrar_resumen(df):
                 if not sin_conflictos.empty
                 else None
             )
+
+        resultado["casos_evaluables_pretonica"] = int(
+            grupo["pretonica_evaluable"].sum()
+        )
 
         return pd.Series(resultado)
 
@@ -754,6 +804,7 @@ def mostrar_resumen(df):
             conflictivas.drop(columns=["conflictiva"])
             .to_string(index=False)
         )
+
 
 
 def main():

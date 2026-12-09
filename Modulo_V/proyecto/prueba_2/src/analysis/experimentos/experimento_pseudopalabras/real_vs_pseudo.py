@@ -40,10 +40,10 @@ from pathlib import Path
 
 import pandas as pd
 
-RAIZ = Path(__file__).resolve().parents[2]
+RAIZ = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(RAIZ))
 
-from proyecto.prueba_2.src.analysis.experimentos.experimento_pseudopalabras.pseudo_comun import (
+from src.analysis.experimentos.experimento_pseudopalabras.pseudo_comun import (
     BASE,
     CARPETA_COMPARACIONES,
     CARPETA_TABLAS,
@@ -55,7 +55,13 @@ from proyecto.prueba_2.src.analysis.experimentos.experimento_pseudopalabras.pseu
 
 # "silabeo": el silabeo coincide con el oro (definición de la hoja Comparación).
 # "estricta": silabeo, tónica y pretónica correctos a la vez.
-METRICAS = {"silabeo": "silabeo_ok", "estricta": "estricta_ok"}
+METRICAS = {
+    "silabeo": "silabeo_ok",
+    "tonica_pos": "tonica_pos_ok",
+    "pretonica": "pretonica_ok",
+    "pretonica_condicionada": "pretonica_condicionada_ok",
+    "estricta": "estricta_ok",
+}
 
 
 # ============================================================
@@ -64,11 +70,17 @@ METRICAS = {"silabeo": "silabeo_ok", "estricta": "estricta_ok"}
 
 def buscar_detalle(corrida):
     patron = f"comparacion_detalle_corrida_{corrida}_*.csv"
-    archivos = sorted(CARPETA_COMPARACIONES.glob(patron))
+
+    if str(corrida) == "07":
+        carpeta = RAIZ / "data" / "processed" / "pseudopalabras"
+    else:
+        carpeta = RAIZ / "data" / "processed" / "comparaciones_corregidas"
+
+    archivos = sorted(carpeta.glob(patron))
 
     if not archivos:
         raise SystemExit(
-            f"No se encontró ningún archivo {patron} en {CARPETA_COMPARACIONES}"
+            f"No se encontró ningún archivo {patron} en {carpeta}"
         )
 
     return archivos[-1]
@@ -321,10 +333,36 @@ def main():
     medias_pseudo = medias_por_palabra(df_pseudo, columna)
 
     if args.sin_conflictivas:
+        # Excluir palabras reales conflictivas.
         for clave_sistema in medias_real:
             for palabra in list(medias_real[clave_sistema]):
                 if palabra in conflictivas:
                     del medias_real[clave_sistema][palabra]
+
+        # Excluir pseudopalabras cuya base sea conflictiva.
+        pseudo_excluidas = {
+            palabra
+            for palabra, base in base_de.items()
+            if base in conflictivas
+        }
+
+        for clave_sistema in medias_pseudo:
+            for palabra in list(medias_pseudo[clave_sistema]):
+                if palabra in pseudo_excluidas:
+                    del medias_pseudo[clave_sistema][palabra]
+
+        # Mantener coherentes las categorías y las bases.
+        cat_pseudo = {
+            palabra: categoria
+            for palabra, categoria in cat_pseudo.items()
+            if palabra not in pseudo_excluidas
+        }
+
+        base_de = {
+            palabra: base
+            for palabra, base in base_de.items()
+            if palabra not in pseudo_excluidas
+        }
 
     sistemas = sorted(set(medias_real) & set(medias_pseudo))
     solo_real = sorted(set(medias_real) - set(medias_pseudo))

@@ -1,7 +1,7 @@
 EXACTITUD EN PALABRAS REALES VS PSEUDOPALABRAS
-Fecha: 2026-12-08 20:15
-Palabras reales: comparacion_detalle_corrida_06_20261208_172255.csv
-Pseudopalabras:  comparacion_detalle_corrida_07_20261208_201431.csv
+Fecha: 2026-12-09 14:23
+Palabras reales: comparacion_detalle_corrida_06_20261209_134125.csv
+Pseudopalabras:  comparacion_detalle_corrida_07_20261209_140230.csv
 Métrica: silabeo (silabeo_ok)
 Remuestreos bootstrap: 2000 | semilla: 1
 Palabras reales únicas: 200 | pseudopalabras: 100 | bases distintas: 77
