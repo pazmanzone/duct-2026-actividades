@@ -14,7 +14,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[4]
 CAMPOS = ("silabeo", "tonica", "pretonica")
 VOCALES = set("aeiouü")
 
@@ -276,8 +276,8 @@ def main() -> None:
 
     corpus = localizar_corpus(args.corpus)
     oro = cargar_oro(corpus)
-    firmas = firma_ejemplos(ROOT / "data" / "prompts" / "ejemplos_fewshot.json")
-    carpeta = ROOT / "respuestas" / "api"
+    firmas = firma_ejemplos(Path(__file__).resolve().parent / "ejemplos_fewshot.json")
+    carpeta = ROOT / "outputs" / "api" / "corrida_08_fewshot"
     archivos = [Path(args.archivo)] if args.archivo else sorted(carpeta.glob("fewshot_*.jsonl"))
     if not archivos:
         raise SystemExit(f"No hay archivos fewshot_*.jsonl en {carpeta}")
