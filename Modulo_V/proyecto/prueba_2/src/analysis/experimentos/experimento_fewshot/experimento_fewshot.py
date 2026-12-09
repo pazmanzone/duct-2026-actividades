@@ -325,7 +325,7 @@ def main() -> None:
     out_prompts = ROOT / "data" / "processed" / "fewshot" / "prompts"
     out_prompts.mkdir(parents=True, exist_ok=True)
 
-    out_api = ROOT / "respuestas" / "api"
+    out_api = ROOT / "outputs" / "api"
     out_api.mkdir(parents=True, exist_ok=True)
 
     # Preparar el archivo de resultados.
