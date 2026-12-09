@@ -43,7 +43,7 @@ def localizar_corpus(ruta: str | None) -> Path:
         return p
     candidatos = [
         ROOT / "data" / "processed" / "corpus_tres_referencias.xlsx",
-        ROOT / "data" / "raw" / "prueba_2" / "corpus_tres_referencias.xlsx",
+        ROOT / "data" / "processed" /"corpus_tres_referencias.xlsx",
         ROOT / "corpus_tres_referencias.xlsx",
         ROOT / "data" / "raw" / "corpus_silabeo_204_prueba2_rae_h.xlsx",
     ]
