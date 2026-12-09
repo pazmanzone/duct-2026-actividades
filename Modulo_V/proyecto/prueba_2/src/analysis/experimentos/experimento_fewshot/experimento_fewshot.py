@@ -1,15 +1,15 @@
+
 #!/usr/bin/env python3
 """
 Experimento few-shot para prueba_2.
 
-Condiciones:
-  V0  = línea base, sin ejemplos
-  V1  = un ejemplo (se rota equilibradamente entre los cinco ejemplos)
-  V5  = cinco ejemplos, con orden aleatorio por repetición
-  V5R = cinco ejemplos + reglas declarativas de la primera ronda
+V0  = sin ejemplos
+V1  = un ejemplo rotativo
+V5  = cinco ejemplos en orden aleatorio
+V5R = cinco ejemplos + reglas declarativas
 
-Por defecto ejecuta 5 repeticiones, 2 modelos y 4 condiciones (40 consultas).
-Cada consulta se guarda inmediatamente en JSONL. No modifica corridas anteriores.
+Guarda cada respuesta inmediatamente en JSONL.
+Permite reanudar una corrida sin repetir consultas exitosas.
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ import argparse
 import json
 import os
 import random
-import re
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
@@ -26,34 +26,54 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 
+# ---------------------------------------------------------
+# RUTAS Y CONFIGURACIÓN
+# ---------------------------------------------------------
+
 ROOT = Path(__file__).resolve().parents[4]
 EXAMPLES_PATH = Path(__file__).resolve().parent / "ejemplos_fewshot.json"
+
+# Permite importar el cliente API del proyecto.
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 MODELOS = {
     "gemma4-26b": "vllm/gemma4-26b",
     "qwen4-35b": "vllm/qwen4-35b",
 }
+
 CONDICIONES = ("V0", "V1", "V5", "V5R")
 TEMPERATURA = 0.0
 SEMILLA_BASE = 7319
-EXTRA = {"chat_template_kwargs": {"enable_thinking": False}}
+
+EXTRA = {
+    "chat_template_kwargs": {
+        "enable_thinking": False
+    }
+}
+
 
 REGLAS = """REGLAS DE SILABEO
 1. Vocales abiertas: a, e, o. Vocales cerradas átonas: i, u, ü. Vocales cerradas tónicas (con tilde): í, ú.
-2. Diptongo (una sola sílaba): vocal abierta + cerrada átona (ai, au, ei, eu, oi, ia, ie, io, ua, ue, uo), o dos cerradas distintas (iu, ui).
-3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona (uai, uei, iai, iei, uau). La "y" al final de palabra cuenta como cerrada átona (Paraguay, guay, voy).
-4. Hiato (dos sílabas): dos vocales abiertas (ae, ao, ea, eo, oa, oe), dos vocales iguales (ee, oo) y cualquier combinación con cerrada tónica con tilde (í, ú): ca-í-da, re-í-do, mí-o.
-5. La h intercalada no influye en la formación de diptongos ni hiatos. Para determinar si dos vocales forman diptongo o hiato, se considera la secuencia vocálica como si la h no estuviera. La h debe conservarse en la representación escrita de la palabra: ahu-ma-do (diptongo con h), a-hín-co (hiato con h).
-6. Una consonante entre vocales va con la vocal siguiente (ca-sa).
-7. Dos consonantes se separan (al-to), salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente (a-pro-bar). Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos (que-so, gui-tar).
-8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman uno de los grupos inseparables, y el resto va con la vocal anterior (ins-truir, obs-tá-cu-lo).
+2. Diptongo (una sola sílaba): vocal abierta + cerrada átona, o dos cerradas distintas.
+3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona. La "y" al final de palabra cuenta como cerrada átona.
+4. Hiato (dos sílabas): dos vocales abiertas, dos vocales iguales y cualquier combinación con cerrada tónica con tilde.
+5. La h intercalada no influye en la formación de diptongos ni hiatos. Se conserva en la representación escrita.
+6. Una consonante entre vocales va con la vocal siguiente.
+7. Dos consonantes se separan, salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente. Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos.
+8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman un grupo inseparable; el resto va con la vocal anterior.
 
 REGLAS DE ACENTUACIÓN
 9. Si la palabra tiene tilde, la sílaba con tilde es la tónica.
-10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves (tónica en la penúltima sílaba); el resto son agudas (tónica en la última). Las terminadas en "y" son agudas.
+10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves; el resto son agudas. Las terminadas en "y" son agudas.
 11. Los monosílabos tienen una sola sílaba, que es la tónica.
-12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—"."""
+12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—".
+"""
 
+
+# ---------------------------------------------------------
+# CORPUS Y EJEMPLOS
+# ---------------------------------------------------------
 
 def localizar_corpus(ruta_indicada: str | None) -> Path:
     if ruta_indicada:
@@ -70,40 +90,60 @@ def localizar_corpus(ruta_indicada: str | None) -> Path:
         ROOT / "corpus_tres_referencias.xlsx",
         ROOT / "data" / "raw" / "prueba_2" / "corpus_silabeo_204_prueba2_rae_h.xlsx",
     ]
+
     for p in candidatos:
         if p.exists():
             return p
+
     raise FileNotFoundError(
-        "No encontré el corpus. Usá --corpus con la ruta a "
-        "corpus_tres_referencias.xlsx."
+        "No encontré el corpus. Usá --corpus con la ruta al Excel."
     )
 
 
 def cargar_muestra(ruta: Path) -> list[dict]:
     wb = load_workbook(ruta, read_only=True, data_only=True)
     ws = wb["Corpus"] if "Corpus" in wb.sheetnames else wb.active
+
     filas = ws.iter_rows(values_only=True)
-    encabezados = [str(x).strip() if x is not None else "" for x in next(filas)]
+    encabezados = [
+        str(x).strip() if x is not None else ""
+        for x in next(filas)
+    ]
+
     idx = {nombre: i for i, nombre in enumerate(encabezados)}
+
     if "Palabra" not in idx:
         raise ValueError("El corpus no contiene una columna 'Palabra'.")
 
-    salida, vistos = [], set()
+    salida = []
+    vistos = set()
+
     for fila in filas:
         palabra = fila[idx["Palabra"]] if idx["Palabra"] < len(fila) else None
+
         if not palabra:
             continue
+
         palabra = str(palabra).strip()
         clave = palabra.casefold()
+
         if clave in vistos:
             continue
+
         vistos.add(clave)
         salida.append({
-            "id": f"{len(salida)+1:03d}",
+            "id": f"{len(salida) + 1:03d}",
             "palabra": palabra,
         })
+
+    wb.close()
+
     if len(salida) != 200:
-        print(f"ADVERTENCIA: se encontraron {len(salida)} palabras únicas; se esperaba 200.")
+        print(
+            f"ADVERTENCIA: se encontraron {len(salida)} palabras únicas; "
+            "se esperaban 200."
+        )
+
     return salida
 
 
@@ -115,12 +155,14 @@ def cargar_ejemplos() -> list[dict]:
 def validar_ejemplos(muestra: list[dict], ejemplos: list[dict]) -> None:
     palabras_prueba = {x["palabra"].casefold() for x in muestra}
     ids = [x["id"] for x in ejemplos]
+
     if len(ids) != len(set(ids)):
         raise ValueError("Hay identificadores repetidos en los ejemplos.")
+
     for e in ejemplos:
         if e["palabra"].casefold() in palabras_prueba:
             raise ValueError(
-                f"El ejemplo {e['palabra']!r} aparece en la muestra de evaluación."
+                f"El ejemplo {e['palabra']!r} aparece en la muestra."
             )
 
 
@@ -134,7 +176,16 @@ def salida_ejemplo(e: dict) -> dict:
     }
 
 
-def construir_prompt(muestra: list[dict], condicion: str, ejemplos: list[dict]) -> str:
+# ---------------------------------------------------------
+# PROMPTS
+# ---------------------------------------------------------
+
+def construir_prompt(
+    muestra: list[dict],
+    condicion: str,
+    ejemplos: list[dict],
+) -> str:
+
     lineas = [
         "Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica.",
         "Seguí la convención ortográfica de la RAE para separar sílabas.",
@@ -147,27 +198,48 @@ def construir_prompt(muestra: list[dict], condicion: str, ejemplos: list[dict]) 
     if ejemplos:
         lineas.extend(["", "EJEMPLOS RESUELTOS"])
         lineas.append(
-            "Los siguientes ejemplos muestran el formato y la aplicación del criterio. "
-            "Usalos como demostraciones; resolvé cada palabra de evaluación según sus propias características."
+            "Los siguientes ejemplos muestran el formato y la aplicación "
+            "del criterio. Usalos como demostraciones; resolvé cada palabra "
+            "de evaluación según sus propias características."
         )
+
         for e in ejemplos:
-            entrada = {"id": e["id"], "palabra": e["palabra"]}
-            lineas.append("Entrada: " + json.dumps(entrada, ensure_ascii=False))
-            lineas.append("Salida: " + json.dumps(salida_ejemplo(e), ensure_ascii=False))
+            entrada = {
+                "id": e["id"],
+                "palabra": e["palabra"],
+            }
+            lineas.append(
+                "Entrada: " + json.dumps(entrada, ensure_ascii=False)
+            )
+            lineas.append(
+                "Salida: " + json.dumps(
+                    salida_ejemplo(e),
+                    ensure_ascii=False
+                )
+            )
 
     entrada = {"palabras": muestra}
+
     lineas.extend([
         "",
         "Entrada (JSON):",
         json.dumps(entrada, ensure_ascii=False, indent=2),
         "",
-        "Respondé únicamente con una línea JSON por palabra, sin texto adicional ni explicaciones.",
-        'Cada línea debe tener exactamente los campos "id", "palabra", "silabeo", "tonica" y "pretonica".',
-        'Copiá el "id" y la "palabra" exactamente como aparecen en la entrada, sin modificar letras ni tildes.',
+        "Respondé únicamente con una línea JSON por palabra, "
+        "sin texto adicional ni explicaciones.",
+        'Cada línea debe tener exactamente los campos "id", "palabra", '
+        '"silabeo", "tonica" y "pretonica".',
+        'Copiá el "id" y la "palabra" exactamente como aparecen en la entrada, '
+        "sin modificar letras ni tildes.",
         'Si no hay sílaba pretónica, escribí "—".',
     ])
+
     return "\n".join(lineas)
 
+
+# ---------------------------------------------------------
+# JSONL Y REANUDACIÓN
+# ---------------------------------------------------------
 
 def guardar_jsonl(ruta: Path, registro: dict) -> None:
     with ruta.open("a", encoding="utf-8") as f:
@@ -176,16 +248,70 @@ def guardar_jsonl(ruta: Path, registro: dict) -> None:
         os.fsync(f.fileno())
 
 
+def cargar_exitos(ruta: Path) -> tuple[set, str | None]:
+    exitos = set()
+    run_id = None
+
+    if not ruta.exists():
+        raise FileNotFoundError(
+            f"No existe el archivo para reanudar: {ruta}"
+        )
+
+    with ruta.open("r", encoding="utf-8") as f:
+        for linea in f:
+            try:
+                registro = json.loads(linea)
+            except json.JSONDecodeError:
+                print("ADVERTENCIA: se ignoró una línea JSONL dañada.")
+                continue
+
+            if run_id is None:
+                run_id = registro.get("run_id")
+
+            if registro.get("estado") == "exito":
+                clave = (
+                    registro.get("modelo"),
+                    registro.get("condicion"),
+                    registro.get("repeticion"),
+                )
+                exitos.add(clave)
+
+    return exitos, run_id
+
+
+# ---------------------------------------------------------
+# EXPERIMENTO
+# ---------------------------------------------------------
+
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Ejecuta el experimento few-shot de prueba_2.")
+
+    ap = argparse.ArgumentParser(
+        description="Experimento few-shot de prueba_2."
+    )
+
     ap.add_argument("--corpus", help="Ruta al corpus xlsx.")
     ap.add_argument("--repeticiones", type=int, default=5)
-    ap.add_argument("--modelos", nargs="+", choices=MODELOS.keys(), default=list(MODELOS))
-    ap.add_argument("--condiciones", nargs="+", choices=CONDICIONES, default=list(CONDICIONES))
+    ap.add_argument(
+        "--modelos",
+        nargs="+",
+        choices=MODELOS.keys(),
+        default=list(MODELOS),
+    )
+    ap.add_argument(
+        "--condiciones",
+        nargs="+",
+        choices=CONDICIONES,
+        default=list(CONDICIONES),
+    )
     ap.add_argument("--semilla-base", type=int, default=SEMILLA_BASE)
     ap.add_argument("--pausa", type=float, default=2.0)
-    ap.add_argument("--dry-run", action="store_true", help="Genera los prompts sin llamar a la API.")
-    ap.add_argument("--si", action="store_true", help="Confirma el envío sin pedir confirmación interactiva.")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--si", action="store_true")
+    ap.add_argument(
+        "--reanudar",
+        help="Ruta de un JSONL anterior para continuar la corrida.",
+    )
+
     args = ap.parse_args()
 
     if args.repeticiones < 1:
@@ -198,32 +324,69 @@ def main() -> None:
 
     out_prompts = ROOT / "data" / "processed" / "fewshot" / "prompts"
     out_prompts.mkdir(parents=True, exist_ok=True)
+
     out_api = ROOT / "respuestas" / "api"
     out_api.mkdir(parents=True, exist_ok=True)
-    run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
-    archivo_salida = out_api / f"fewshot_{run_id}.jsonl"
 
-    # V1 distribuye los cinco ejemplos de manera equilibrada entre las repeticiones.
+    # Preparar el archivo de resultados.
+    if args.reanudar:
+        archivo_salida = Path(args.reanudar).expanduser()
+
+        if not archivo_salida.is_absolute():
+            archivo_salida = ROOT / archivo_salida
+
+        exitos_guardados, run_id = cargar_exitos(archivo_salida)
+
+        if not run_id:
+            run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
+
+        print(f"REANUDANDO: {archivo_salida}")
+        print(f"Consultas exitosas ya guardadas: {len(exitos_guardados)}")
+
+    else:
+        run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
+        archivo_salida = out_api / f"fewshot_{run_id}.jsonl"
+        exitos_guardados = set()
+
+    # V1: distribuir los cinco ejemplos entre las repeticiones.
     orden_v1 = list(ejemplos)
     random.Random(args.semilla_base).shuffle(orden_v1)
 
     plan = []
+
     for nombre_modelo in args.modelos:
         for condicion in args.condiciones:
             for rep in range(1, args.repeticiones + 1):
+
                 rng = random.Random(args.semilla_base + rep)
+
                 if condicion == "V0":
                     seleccion = []
+
                 elif condicion == "V1":
-                    seleccion = [orden_v1[(rep - 1) % len(orden_v1)]]
+                    seleccion = [
+                        orden_v1[(rep - 1) % len(orden_v1)]
+                    ]
+
                 else:
                     seleccion = list(ejemplos)
                     rng.shuffle(seleccion)
-                prompt = construir_prompt(muestra, condicion, seleccion)
+
+                prompt = construir_prompt(
+                    muestra,
+                    condicion,
+                    seleccion,
+                )
+
                 semilla = args.semilla_base + rep - 1
-                nombre_prompt = f"{nombre_modelo}_{condicion}_rep{rep:02d}.txt"
+
+                nombre_prompt = (
+                    f"{nombre_modelo}_{condicion}_rep{rep:02d}.txt"
+                )
+
                 ruta_prompt = out_prompts / nombre_prompt
                 ruta_prompt.write_text(prompt, encoding="utf-8")
+
                 plan.append({
                     "nombre_modelo": nombre_modelo,
                     "modelo": MODELOS[nombre_modelo],
@@ -235,59 +398,94 @@ def main() -> None:
                     "ruta_prompt": ruta_prompt,
                 })
 
+    pendientes = [
+        p for p in plan
+        if (
+            p["modelo"],
+            p["condicion"],
+            p["repeticion"],
+        ) not in exitos_guardados
+    ]
+
     print(f"Corpus: {corpus}")
     print(f"Palabras únicas de evaluación: {len(muestra)}")
     print("Ejemplos:", ", ".join(e["palabra"] for e in ejemplos))
     print(f"Consultas planificadas: {len(plan)}")
+    print(f"Consultas pendientes: {len(pendientes)}")
     print(f"Prompts guardados en: {out_prompts}")
+    print(f"Archivo de resultados: {archivo_salida}")
+
     if args.dry_run:
         print("DRY RUN: no se llamó a la API.")
         return
 
-    from dotenv import load_dotenv
-    from openai import OpenAI
-
-    load_dotenv(ROOT / ".env")
-    base_url = os.getenv("CCAD_BASE_URL")
-    api_key = os.getenv("CCAD_API_KEY")
-    if not base_url or not api_key:
-        raise RuntimeError("Falta CCAD_BASE_URL o CCAD_API_KEY en el .env del proyecto.")
+    if not pendientes:
+        print("No quedan consultas pendientes.")
+        return
 
     if not args.si:
         confirmacion = input(
-            f"\nSe enviarán {len(plan)} consultas a la API. Escribí SI para continuar: "
+            f"\nSe enviarán {len(pendientes)} consultas a la API. "
+            "Escribí SI para continuar: "
         )
+
         if confirmacion.strip().upper() != "SI":
             print("Experimento cancelado. Los prompts quedaron guardados.")
             return
 
-    cliente = OpenAI(base_url=base_url, api_key=api_key, timeout=300.0, max_retries=0)
+    # Se reutiliza el cliente API del proyecto.
+    from src.api.cliente_api import consultar
+
     max_intentos = 3
-    for n, p in enumerate(plan, start=1):
+
+    for n, p in enumerate(pendientes, start=1):
+
         print(
-            f"\n[{n}/{len(plan)}] {p['nombre_modelo']} | {p['condicion']} "
-            f"| rep {p['repeticion']} | semilla {p['semilla']}"
+            f"\n[{n}/{len(pendientes)}] "
+            f"{p['nombre_modelo']} | {p['condicion']} "
+            f"| rep {p['repeticion']} | semilla {p['semilla']}",
+            flush=True,
         )
-        respuesta_raw, error, finish_reason, usage = None, None, None, None
+
+        respuesta_raw = None
+        error = None
+        finish_reason = None
+        usage = None
+
         for intento in range(1, max_intentos + 1):
+
             try:
-                r = cliente.chat.completions.create(
-                    model=p["modelo"],
-                    messages=[{"role": "user", "content": p["prompt"]}],
-                    temperature=TEMPERATURA,
-                    seed=p["semilla"],
-                    extra_body=EXTRA,
+                r = consultar(
+                    modelo=p["modelo"],
+                    prompt=p["prompt"],
+                    temperatura=TEMPERATURA,
+                    semilla=p["semilla"],
+                    extra=EXTRA,
                 )
+
                 respuesta_raw = r.choices[0].message.content
+
                 if respuesta_raw is None:
                     raise ValueError("La API devolvió contenido vacío.")
+
                 finish_reason = r.choices[0].finish_reason
-                usage = r.usage.model_dump() if r.usage is not None else None
+                usage = (
+                    r.usage.model_dump()
+                    if r.usage is not None
+                    else None
+                )
+
                 error = None
                 break
+
             except Exception as exc:
                 error = f"{type(exc).__name__}: {exc}"
-                print(f"  Intento {intento}/{max_intentos}: {error}")
+
+                print(
+                    f"  Intento {intento}/{max_intentos}: {error}",
+                    flush=True,
+                )
+
                 if intento < max_intentos:
                     time.sleep(10 * intento)
 
@@ -302,8 +500,12 @@ def main() -> None:
             "temperatura": TEMPERATURA,
             "semilla": p["semilla"],
             "extra_body": EXTRA,
-            "orden_ejemplos": [e["id"] for e in p["ejemplos"]],
-            "palabras_ejemplo": [e["palabra"] for e in p["ejemplos"]],
+            "orden_ejemplos": [
+                e["id"] for e in p["ejemplos"]
+            ],
+            "palabras_ejemplo": [
+                e["palabra"] for e in p["ejemplos"]
+            ],
             "prompt_file": str(p["ruta_prompt"].relative_to(ROOT)),
             "prompt": p["prompt"],
             "respuesta_raw": respuesta_raw,
@@ -312,9 +514,13 @@ def main() -> None:
             "estado": "exito" if respuesta_raw is not None else "error",
             "error": error,
         }
+
+        # Guardado inmediato, incluso si la consulta terminó en error.
         guardar_jsonl(archivo_salida, registro)
-        print("  Guardado:", registro["estado"])
-        if n < len(plan):
+
+        print(f"  Guardado: {registro['estado']}", flush=True)
+
+        if n < len(pendientes):
             time.sleep(args.pausa)
 
     print("\nExperimento finalizado.")
