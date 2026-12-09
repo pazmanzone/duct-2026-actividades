@@ -7,7 +7,7 @@ import silabeador
 
 
 # Rutas
-entrada = Path("data/raw/prueba_2/corpus_silabeo_204_prueba2_rae_h.xlsx")
+entrada = Path("data/raw/corpus_silabeo_204_prueba2_rae_h.xlsx")
 salida = Path("data/processed/corpus_tres_referencias.xlsx")
 
 # Abrir el corpus
