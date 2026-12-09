@@ -322,10 +322,10 @@ def main() -> None:
     ejemplos = cargar_ejemplos()
     validar_ejemplos(muestra, ejemplos)
 
-    out_prompts = ROOT / "data" / "processed" / "fewshot" / "prompts"
+    out_prompts = ROOT / "prompts" / "06_fewshot"
     out_prompts.mkdir(parents=True, exist_ok=True)
 
-    out_api = ROOT / "outputs" / "api"
+    out_api = ROOT / "outputs" / "api" / "corrida_08_fewshot"
     out_api.mkdir(parents=True, exist_ok=True)
 
     # Preparar el archivo de resultados.
