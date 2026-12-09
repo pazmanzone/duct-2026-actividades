@@ -3,3 +3,8 @@ python-dotenv==1.2.4
 pandas==3.0.6
 requests==2.34.2
 openpyxl==3.1.5
+scipy
+statsmodels
+pylabeador
+silabeador
+wordfreq
