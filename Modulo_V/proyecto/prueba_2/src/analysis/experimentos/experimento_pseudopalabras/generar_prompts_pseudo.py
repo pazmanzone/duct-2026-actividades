@@ -30,7 +30,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from src.analysis.pseudo_comun import (
+from proyecto.prueba_2.src.analysis.experimentos.experimento_pseudopalabras.pseudo_comun import (
     CONDICIONES,
     PROMPTS_PLANTILLA,
     PROMPTS_PSEUDO,

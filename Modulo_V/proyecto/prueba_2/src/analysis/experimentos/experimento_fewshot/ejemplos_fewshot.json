@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "convencion_h": "Se sigue la convención ortográfica de la RAE: la h intercalada no impide la formación de diptongos ni hiatos. Se conserva en la representación escrita y se asigna a la sílaba que corresponda.",
+  "ejemplos": [
+    {
+      "id": "FE01",
+      "fenomeno": "diptongo creciente",
+      "palabra": "hiena",
+      "silabeo": "hie-na",
+      "tonica": "hie",
+      "pretonica": "—",
+      "justificacion": "La secuencia ie forma diptongo creciente."
+    },
+    {
+      "id": "FE02",
+      "fenomeno": "diptongo decreciente",
+      "palabra": "caudal",
+      "silabeo": "cau-dal",
+      "tonica": "dal",
+      "pretonica": "cau",
+      "justificacion": "La secuencia au forma diptongo decreciente."
+    },
+    {
+      "id": "FE03",
+      "fenomeno": "hiato",
+      "palabra": "caótico",
+      "silabeo": "ca-ó-ti-co",
+      "tonica": "ó",
+      "pretonica": "ca",
+      "justificacion": "La secuencia de vocales abiertas a-ó forma hiato."
+    },
+    {
+      "id": "FE04",
+      "fenomeno": "hiato acentual",
+      "palabra": "reúne",
+      "silabeo": "re-ú-ne",
+      "tonica": "ú",
+      "pretonica": "re",
+      "justificacion": "La vocal cerrada tónica ú forma hiato con la vocal abierta anterior."
+    },
+    {
+      "id": "FE05",
+      "fenomeno": "h intercalada",
+      "palabra": "ahogar",
+      "silabeo": "a-ho-gar",
+      "tonica": "gar",
+      "pretonica": "ho",
+      "justificacion": "La h no impide el hiato entre a y o; se conserva escrita al comienzo de la sílaba ho."
+    }
+  ]
+}
