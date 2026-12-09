@@ -26,8 +26,8 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 
-ROOT = Path(__file__).resolve().parents[2]
-EXAMPLES_PATH = ROOT / "data" / "prompts" / "ejemplos_fewshot.json"
+ROOT = Path(__file__).resolve().parents[4]
+EXAMPLES_PATH = Path(__file__).resolve().parent / "ejemplos_fewshot.json"
 
 MODELOS = {
     "gemma4-26b": "vllm/gemma4-26b",

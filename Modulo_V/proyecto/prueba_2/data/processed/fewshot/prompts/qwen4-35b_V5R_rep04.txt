@@ -1,0 +1,843 @@
+Separá en sílabas cada una de las palabras de la lista e indicá su sílaba tónica y su sílaba pretónica.
+Seguí la convención ortográfica de la RAE para separar sílabas.
+Separá las sílabas con guiones. Si no hay sílaba pretónica, escribí "—".
+
+REGLAS DE SILABEO
+1. Vocales abiertas: a, e, o. Vocales cerradas átonas: i, u, ü. Vocales cerradas tónicas (con tilde): í, ú.
+2. Diptongo (una sola sílaba): vocal abierta + cerrada átona (ai, au, ei, eu, oi, ia, ie, io, ua, ue, uo), o dos cerradas distintas (iu, ui).
+3. Triptongo (una sola sílaba): cerrada átona + abierta + cerrada átona (uai, uei, iai, iei, uau). La "y" al final de palabra cuenta como cerrada átona (Paraguay, guay, voy).
+4. Hiato (dos sílabas): dos vocales abiertas (ae, ao, ea, eo, oa, oe), dos vocales iguales (ee, oo) y cualquier combinación con cerrada tónica con tilde (í, ú): ca-í-da, re-í-do, mí-o.
+5. La h intercalada no influye en la formación de diptongos ni hiatos. Para determinar si dos vocales forman diptongo o hiato, se considera la secuencia vocálica como si la h no estuviera. La h debe conservarse en la representación escrita de la palabra: ahu-ma-do (diptongo con h), a-hín-co (hiato con h).
+6. Una consonante entre vocales va con la vocal siguiente (ca-sa).
+7. Dos consonantes se separan (al-to), salvo los grupos pr, pl, br, bl, fr, fl, gr, gl, cr, cl, tr, dr, que van juntos con la vocal siguiente (a-pro-bar). Los dígrafos ch, ll y rr no se separan. "qu" y "gu" antes de e/i son dígrafos (que-so, gui-tar).
+8. Con tres o cuatro consonantes, se agrupan las dos últimas con la vocal siguiente si forman uno de los grupos inseparables, y el resto va con la vocal anterior (ins-truir, obs-tá-cu-lo).
+
+REGLAS DE ACENTUACIÓN
+9. Si la palabra tiene tilde, la sílaba con tilde es la tónica.
+10. Si no tiene tilde: las palabras terminadas en vocal, n o s son graves (tónica en la penúltima sílaba); el resto son agudas (tónica en la última). Las terminadas en "y" son agudas.
+11. Los monosílabos tienen una sola sílaba, que es la tónica.
+12. La sílaba pretónica es la inmediatamente anterior a la tónica. Si la tónica es la primera sílaba, no hay pretónica: escribí "—".
+
+EJEMPLOS RESUELTOS
+Los siguientes ejemplos muestran el formato y la aplicación del criterio. Usalos como demostraciones; resolvé cada palabra de evaluación según sus propias características.
+Entrada: {"id": "FE01", "palabra": "hiena"}
+Salida: {"id": "FE01", "palabra": "hiena", "silabeo": "hie-na", "tonica": "hie", "pretonica": "—"}
+Entrada: {"id": "FE03", "palabra": "caótico"}
+Salida: {"id": "FE03", "palabra": "caótico", "silabeo": "ca-ó-ti-co", "tonica": "ó", "pretonica": "ca"}
+Entrada: {"id": "FE04", "palabra": "reúne"}
+Salida: {"id": "FE04", "palabra": "reúne", "silabeo": "re-ú-ne", "tonica": "ú", "pretonica": "re"}
+Entrada: {"id": "FE02", "palabra": "caudal"}
+Salida: {"id": "FE02", "palabra": "caudal", "silabeo": "cau-dal", "tonica": "dal", "pretonica": "cau"}
+Entrada: {"id": "FE05", "palabra": "ahogar"}
+Salida: {"id": "FE05", "palabra": "ahogar", "silabeo": "a-ho-gar", "tonica": "gar", "pretonica": "ho"}
+
+Entrada (JSON):
+{
+  "palabras": [
+    {
+      "id": "001",
+      "palabra": "Aéreo"
+    },
+    {
+      "id": "002",
+      "palabra": "Aire"
+    },
+    {
+      "id": "003",
+      "palabra": "Ahora"
+    },
+    {
+      "id": "004",
+      "palabra": "Auto"
+    },
+    {
+      "id": "005",
+      "palabra": "Real"
+    },
+    {
+      "id": "006",
+      "palabra": "Veinte"
+    },
+    {
+      "id": "007",
+      "palabra": "León"
+    },
+    {
+      "id": "008",
+      "palabra": "Deuda"
+    },
+    {
+      "id": "009",
+      "palabra": "Piano"
+    },
+    {
+      "id": "010",
+      "palabra": "Hielo"
+    },
+    {
+      "id": "011",
+      "palabra": "Diosa"
+    },
+    {
+      "id": "012",
+      "palabra": "Ciudad"
+    },
+    {
+      "id": "013",
+      "palabra": "Almohada"
+    },
+    {
+      "id": "014",
+      "palabra": "Cohete"
+    },
+    {
+      "id": "015",
+      "palabra": "Boina"
+    },
+    {
+      "id": "016",
+      "palabra": "Suave"
+    },
+    {
+      "id": "017",
+      "palabra": "Pueblo"
+    },
+    {
+      "id": "018",
+      "palabra": "Huida"
+    },
+    {
+      "id": "019",
+      "palabra": "Acuoso"
+    },
+    {
+      "id": "020",
+      "palabra": "Saeta"
+    },
+    {
+      "id": "021",
+      "palabra": "Caimán"
+    },
+    {
+      "id": "022",
+      "palabra": "Aorta"
+    },
+    {
+      "id": "023",
+      "palabra": "Ausente"
+    },
+    {
+      "id": "024",
+      "palabra": "Fea"
+    },
+    {
+      "id": "025",
+      "palabra": "Seis"
+    },
+    {
+      "id": "026",
+      "palabra": "Reo"
+    },
+    {
+      "id": "027",
+      "palabra": "Reuma"
+    },
+    {
+      "id": "028",
+      "palabra": "Diario"
+    },
+    {
+      "id": "029",
+      "palabra": "Viola"
+    },
+    {
+      "id": "030",
+      "palabra": "Diurno"
+    },
+    {
+      "id": "031",
+      "palabra": "Proa"
+    },
+    {
+      "id": "032",
+      "palabra": "Roedor"
+    },
+    {
+      "id": "033",
+      "palabra": "Oigo"
+    },
+    {
+      "id": "034",
+      "palabra": "Cuatro"
+    },
+    {
+      "id": "035",
+      "palabra": "Suelo"
+    },
+    {
+      "id": "036",
+      "palabra": "Buitre"
+    },
+    {
+      "id": "037",
+      "palabra": "Ambiguo"
+    },
+    {
+      "id": "038",
+      "palabra": "Paella"
+    },
+    {
+      "id": "039",
+      "palabra": "Baile"
+    },
+    {
+      "id": "040",
+      "palabra": "Ahogo"
+    },
+    {
+      "id": "041",
+      "palabra": "Cauto"
+    },
+    {
+      "id": "042",
+      "palabra": "Leal"
+    },
+    {
+      "id": "043",
+      "palabra": "Reina"
+    },
+    {
+      "id": "044",
+      "palabra": "Peón"
+    },
+    {
+      "id": "045",
+      "palabra": "Seudo"
+    },
+    {
+      "id": "046",
+      "palabra": "Viaje"
+    },
+    {
+      "id": "047",
+      "palabra": "Miedo"
+    },
+    {
+      "id": "048",
+      "palabra": "Rioja"
+    },
+    {
+      "id": "049",
+      "palabra": "Viudo"
+    },
+    {
+      "id": "050",
+      "palabra": "Boato"
+    },
+    {
+      "id": "051",
+      "palabra": "Poeta"
+    },
+    {
+      "id": "052",
+      "palabra": "Troica"
+    },
+    {
+      "id": "053",
+      "palabra": "Cuadro"
+    },
+    {
+      "id": "054",
+      "palabra": "Nuevo"
+    },
+    {
+      "id": "055",
+      "palabra": "Duodeno"
+    },
+    {
+      "id": "056",
+      "palabra": "Maestra"
+    },
+    {
+      "id": "057",
+      "palabra": "Braile"
+    },
+    {
+      "id": "058",
+      "palabra": "Mahoma"
+    },
+    {
+      "id": "059",
+      "palabra": "Paula"
+    },
+    {
+      "id": "060",
+      "palabra": "Leandro"
+    },
+    {
+      "id": "061",
+      "palabra": "Habéis"
+    },
+    {
+      "id": "062",
+      "palabra": "Meollo"
+    },
+    {
+      "id": "063",
+      "palabra": "Rehúsa"
+    },
+    {
+      "id": "064",
+      "palabra": "Diamante"
+    },
+    {
+      "id": "065",
+      "palabra": "Quiero"
+    },
+    {
+      "id": "066",
+      "palabra": "Camión"
+    },
+    {
+      "id": "067",
+      "palabra": "Croacia"
+    },
+    {
+      "id": "068",
+      "palabra": "Bohemio"
+    },
+    {
+      "id": "069",
+      "palabra": "Moira"
+    },
+    {
+      "id": "070",
+      "palabra": "Huevo"
+    },
+    {
+      "id": "071",
+      "palabra": "Cuidar"
+    },
+    {
+      "id": "072",
+      "palabra": "Antiguo"
+    },
+    {
+      "id": "073",
+      "palabra": "Maestro"
+    },
+    {
+      "id": "074",
+      "palabra": "Aislado"
+    },
+    {
+      "id": "075",
+      "palabra": "Caos"
+    },
+    {
+      "id": "076",
+      "palabra": "Audaz"
+    },
+    {
+      "id": "077",
+      "palabra": "Peaje"
+    },
+    {
+      "id": "078",
+      "palabra": "Aceite"
+    },
+    {
+      "id": "079",
+      "palabra": "Leopardo"
+    },
+    {
+      "id": "080",
+      "palabra": "Neurona"
+    },
+    {
+      "id": "081",
+      "palabra": "Diablo"
+    },
+    {
+      "id": "082",
+      "palabra": "Cierre"
+    },
+    {
+      "id": "083",
+      "palabra": "Piola"
+    },
+    {
+      "id": "084",
+      "palabra": "Triunfo"
+    },
+    {
+      "id": "085",
+      "palabra": "Boa"
+    },
+    {
+      "id": "086",
+      "palabra": "Enmohecido"
+    },
+    {
+      "id": "087",
+      "palabra": "Zoilo"
+    },
+    {
+      "id": "088",
+      "palabra": "Guante"
+    },
+    {
+      "id": "089",
+      "palabra": "Abuela"
+    },
+    {
+      "id": "090",
+      "palabra": "Ruido"
+    },
+    {
+      "id": "091",
+      "palabra": "Amortiguo"
+    },
+    {
+      "id": "092",
+      "palabra": "Aeropuerto"
+    },
+    {
+      "id": "093",
+      "palabra": "Zaino"
+    },
+    {
+      "id": "094",
+      "palabra": "Zanahoria"
+    },
+    {
+      "id": "095",
+      "palabra": "Austral"
+    },
+    {
+      "id": "096",
+      "palabra": "Pelea"
+    },
+    {
+      "id": "097",
+      "palabra": "Treinta"
+    },
+    {
+      "id": "098",
+      "palabra": "Trofeo"
+    },
+    {
+      "id": "099",
+      "palabra": "Europa"
+    },
+    {
+      "id": "100",
+      "palabra": "Siamesa"
+    },
+    {
+      "id": "101",
+      "palabra": "Cierto"
+    },
+    {
+      "id": "102",
+      "palabra": "Silencio"
+    },
+    {
+      "id": "103",
+      "palabra": "Diurético"
+    },
+    {
+      "id": "104",
+      "palabra": "Loa"
+    },
+    {
+      "id": "105",
+      "palabra": "Poema"
+    },
+    {
+      "id": "106",
+      "palabra": "Mohín"
+    },
+    {
+      "id": "107",
+      "palabra": "Guapo"
+    },
+    {
+      "id": "108",
+      "palabra": "Juego"
+    },
+    {
+      "id": "109",
+      "palabra": "Suizo"
+    },
+    {
+      "id": "110",
+      "palabra": "Infructuoso"
+    },
+    {
+      "id": "111",
+      "palabra": "novia"
+    },
+    {
+      "id": "112",
+      "palabra": "aula"
+    },
+    {
+      "id": "113",
+      "palabra": "buey"
+    },
+    {
+      "id": "114",
+      "palabra": "país"
+    },
+    {
+      "id": "115",
+      "palabra": "ahijado"
+    },
+    {
+      "id": "116",
+      "palabra": "heroico"
+    },
+    {
+      "id": "117",
+      "palabra": "jesuita"
+    },
+    {
+      "id": "118",
+      "palabra": "rabia"
+    },
+    {
+      "id": "119",
+      "palabra": "causa"
+    },
+    {
+      "id": "120",
+      "palabra": "estudiéis"
+    },
+    {
+      "id": "121",
+      "palabra": "maíz"
+    },
+    {
+      "id": "122",
+      "palabra": "gracia"
+    },
+    {
+      "id": "123",
+      "palabra": "pausa"
+    },
+    {
+      "id": "124",
+      "palabra": "Uruguay"
+    },
+    {
+      "id": "125",
+      "palabra": "raíz"
+    },
+    {
+      "id": "126",
+      "palabra": "tiempo"
+    },
+    {
+      "id": "127",
+      "palabra": "jaula"
+    },
+    {
+      "id": "128",
+      "palabra": "baúl"
+    },
+    {
+      "id": "129",
+      "palabra": "hierro"
+    },
+    {
+      "id": "130",
+      "palabra": "viento"
+    },
+    {
+      "id": "131",
+      "palabra": "claustro"
+    },
+    {
+      "id": "132",
+      "palabra": "oído"
+    },
+    {
+      "id": "133",
+      "palabra": "reír"
+    },
+    {
+      "id": "134",
+      "palabra": "pie"
+    },
+    {
+      "id": "135",
+      "palabra": "fiesta"
+    },
+    {
+      "id": "136",
+      "palabra": "neutro"
+    },
+    {
+      "id": "137",
+      "palabra": "feudo"
+    },
+    {
+      "id": "138",
+      "palabra": "europeo"
+    },
+    {
+      "id": "139",
+      "palabra": "río"
+    },
+    {
+      "id": "140",
+      "palabra": "tío"
+    },
+    {
+      "id": "141",
+      "palabra": "cielo"
+    },
+    {
+      "id": "142",
+      "palabra": "premio"
+    },
+    {
+      "id": "143",
+      "palabra": "reino"
+    },
+    {
+      "id": "144",
+      "palabra": "peine"
+    },
+    {
+      "id": "145",
+      "palabra": "estoico"
+    },
+    {
+      "id": "146",
+      "palabra": "búho"
+    },
+    {
+      "id": "147",
+      "palabra": "día"
+    },
+    {
+      "id": "148",
+      "palabra": "poesía"
+    },
+    {
+      "id": "149",
+      "palabra": "teatro"
+    },
+    {
+      "id": "150",
+      "palabra": "idioma"
+    },
+    {
+      "id": "151",
+      "palabra": "serio"
+    },
+    {
+      "id": "152",
+      "palabra": "lluvia"
+    },
+    {
+      "id": "153",
+      "palabra": "energía"
+    },
+    {
+      "id": "154",
+      "palabra": "creer"
+    },
+    {
+      "id": "155",
+      "palabra": "agua"
+    },
+    {
+      "id": "156",
+      "palabra": "cuando"
+    },
+    {
+      "id": "157",
+      "palabra": "construir"
+    },
+    {
+      "id": "158",
+      "palabra": "geografía"
+    },
+    {
+      "id": "159",
+      "palabra": "leer"
+    },
+    {
+      "id": "160",
+      "palabra": "zoológico"
+    },
+    {
+      "id": "161",
+      "palabra": "alcohol"
+    },
+    {
+      "id": "162",
+      "palabra": "prohibir"
+    },
+    {
+      "id": "163",
+      "palabra": "vehículo"
+    },
+    {
+      "id": "164",
+      "palabra": "aeronave"
+    },
+    {
+      "id": "165",
+      "palabra": "ateo"
+    },
+    {
+      "id": "166",
+      "palabra": "héroe"
+    },
+    {
+      "id": "167",
+      "palabra": "cuenta"
+    },
+    {
+      "id": "168",
+      "palabra": "fuego"
+    },
+    {
+      "id": "169",
+      "palabra": "abuelo"
+    },
+    {
+      "id": "170",
+      "palabra": "oasis"
+    },
+    {
+      "id": "171",
+      "palabra": "puerta"
+    },
+    {
+      "id": "172",
+      "palabra": "puerto"
+    },
+    {
+      "id": "173",
+      "palabra": "fuente"
+    },
+    {
+      "id": "174",
+      "palabra": "cuota"
+    },
+    {
+      "id": "175",
+      "palabra": "cuarto"
+    },
+    {
+      "id": "176",
+      "palabra": "cuerpo"
+    },
+    {
+      "id": "177",
+      "palabra": "continuo"
+    },
+    {
+      "id": "178",
+      "palabra": "individuo"
+    },
+    {
+      "id": "179",
+      "palabra": "huir"
+    },
+    {
+      "id": "180",
+      "palabra": "fluido"
+    },
+    {
+      "id": "181",
+      "palabra": "coordinar"
+    },
+    {
+      "id": "182",
+      "palabra": "poseer"
+    },
+    {
+      "id": "183",
+      "palabra": "cooperar"
+    },
+    {
+      "id": "184",
+      "palabra": "estatua"
+    },
+    {
+      "id": "185",
+      "palabra": "vacío"
+    },
+    {
+      "id": "186",
+      "palabra": "oblicuo"
+    },
+    {
+      "id": "187",
+      "palabra": "rehén"
+    },
+    {
+      "id": "188",
+      "palabra": "rehusar"
+    },
+    {
+      "id": "189",
+      "palabra": "bahía"
+    },
+    {
+      "id": "190",
+      "palabra": "oriundo"
+    },
+    {
+      "id": "191",
+      "palabra": "farmacia"
+    },
+    {
+      "id": "192",
+      "palabra": "paisaje"
+    },
+    {
+      "id": "193",
+      "palabra": "aceituna"
+    },
+    {
+      "id": "194",
+      "palabra": "hoy"
+    },
+    {
+      "id": "195",
+      "palabra": "idea"
+    },
+    {
+      "id": "196",
+      "palabra": "área"
+    },
+    {
+      "id": "197",
+      "palabra": "toalla"
+    },
+    {
+      "id": "198",
+      "palabra": "egoísta"
+    },
+    {
+      "id": "199",
+      "palabra": "paraíso"
+    },
+    {
+      "id": "200",
+      "palabra": "cruel"
+    }
+  ]
+}
+
+Respondé únicamente con una línea JSON por palabra, sin texto adicional ni explicaciones.
+Cada línea debe tener exactamente los campos "id", "palabra", "silabeo", "tonica" y "pretonica".
+Copiá el "id" y la "palabra" exactamente como aparecen en la entrada, sin modificar letras ni tildes.
+Si no hay sílaba pretónica, escribí "—".
